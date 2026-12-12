@@ -1,0 +1,1091 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>First Crossing · East Pier Operations</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#103541;background:#f6f4eb;font:18px/1.55 system-ui,sans-serif;overflow-y:scroll}header,footer,.row,nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header,footer{background:#0c3441;color:white;padding:16px 5%;justify-content:space-between}header strong{font: bold 23px Georgia}header b{color:#ffbc72}main,nav{width:min(1120px,90%);margin:auto}nav{padding:20px 0;justify-content:space-between;border-bottom:1px solid #bdc9c3}progress{accent-color:#09796f;width:150px}button,select,textarea{font:inherit;color:inherit;background:#fffef9;border:1px solid #728d88;border-radius:7px;padding:11px 16px;max-width:100%}button,summary,select{cursor:pointer}button{font-weight:650;font-size:16px}button:where(:enabled):hover,summary:hover{background:#e0efe8;color:#113e46}button:disabled{opacity:.55;cursor:default}button[aria-pressed=true],.primary{background:#00675f;color:white;border-color:#00675f}.primary:hover{background:#10454a;color:white}:focus-visible{outline:4px solid #dd7422;outline-offset:3px}h1,h2,h3,p{margin:0 0 16px}h1,h2{font:normal clamp(38px,5vw,64px)/1.07 Georgia;letter-spacing:-.035em}h2{font-size:32px}h3{font-size:20px}small,.tag{font:700 13px/1.6 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}.tag{color:#08685e;display:block;margin-bottom:12px}main{padding:32px 0 48px;min-height:75vh}.hero,.grid,.brief{display:grid;gap:24px;grid-template-columns:repeat(2,minmax(0,1fr))}.hero{align-items:center;gap:5%}.hero h1{font-size:clamp(55px,7vw,95px)}.hero svg{width:100%;border-radius:48% 48% 6px 6px}.box,details,.brief{padding:22px;background:#fffef9;border:1px solid #c7d2c9;border-radius:9px;margin:15px 0}.brief{background:#e1ece5;font-size:16px;gap:16px}.brief b{display:block;color:#006057}.slip{background:#103c49;color:white;padding:22px;border-left:6px solid #ffb66f;margin:24px 0}.slip small{color:#ffc083}.slip p{margin:6px 0}.line{border-top:1px solid #c1cdc6;padding:18px 0}.deck{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,305px),1fr))}.card{min-height:210px;text-align:left;padding:22px;border-top:5px solid #0c766c}.card strong{display:block;font:26px Georgia;margin:15px 0}.back{background:#dceee7;animation:flip .3s;font-weight:400}@keyframes flip{from{transform:rotateY(75deg)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}.actions{margin-top:32px;padding-top:22px;border-top:1px solid #b8c7c3;justify-content:space-between}.note{font-size:15px;color:#45616a}.good,.miss{padding:15px;background:#e0f1e8;border-left:5px solid #08755e;margin:12px 0}.miss{background:#ffead8;border-color:#b45425}.ticket{border:2px dashed #99aca7;padding:20px;background:#fff;margin:15px 0}textarea{width:100%;min-height:110px;display:block;margin:8px 0 24px}footer button,header button{background:transparent;color:white}summary{font-weight:650}label{display:block}input:is([type=checkbox],[type=radio]){width:21px;height:21px;vertical-align:middle;accent-color:var(--sea);margin:3px 7px 3px 0}#msg{color:#963e0a}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.rail{padding-left:24px;border-left:4px solid #168179}.rail .line{padding-left:0}select{white-space:normal}.map{text-align:center;background:#e0ede9;padding:15px}.map button{margin:4px 0}
+@media(max-width:760px){.hero,.grid,.brief{grid-template-columns:1fr;gap:16px}.hero svg{max-width:360px;justify-self:center}body{font-size:17px}progress{width:90px}.box,.brief{padding:15px}header strong{font-size:19px}main{padding-top:20px}}
+@media print{header,nav,footer,button,.actions{display:none!important}main{width:100%}.box{break-inside:avoid}}
+
+body{padding-left:284px}body.fold{padding-left:0}
+#menu{position:fixed;top:0;bottom:0;left:0;width:min(284px,90vw);overflow-y:auto;background:#0c3441;color:white;z-index:5;border-right:1px solid #47707a;overscroll-behavior:contain;padding:0 12px 25px}
+#menu button{width:100%;text-align:left;color:white;background:transparent;border:0;font-size:15px;padding:10px;display:flex;gap:10px;align-items:baseline}
+#menu button:hover,#menu button[aria-current=step]{background:#205961}
+#menu button[aria-current=step]{box-shadow:inset 4px 0 #ffbc72}
+#menu small{display:block;color:#ffca89;margin:18px 10px 5px}
+#menu span{color:#9fe4d4;min-width:22px;font:15px monospace}
+#menu #collapse{position:sticky;top:0;background:#0c3441;border-bottom:1px solid #59818a;padding:18px 10px;font-size:17px}
+#expand{position:absolute;left:8px;top:9px;z-index:3;background:#00675f;color:white;border-color:white}
+.fold header{padding-left:137px}
+[hidden]{display:none!important}
+#shade{position:fixed;top:0;bottom:0;left:0;right:0;background:#092f3ca8;z-index:4}
+@media(max-width:1000px){body{padding-left:0}.fold header{padding-left:130px}body:not(.fold){overflow:hidden}}
+@media print{body{padding:0}#menu,#shade,#expand{display:none}}
+.console{margin:20px 0;background:#092836;color:#eaf7f8;border-radius:10px;overflow:hidden;border:1px solid #204758;font:15px/1.6 ui-monospace,Consolas,monospace}
+.console>section{padding:16px}.console small{color:#9be3d9}.console p{margin:10px 0}.console button{background:#183f50;color:#fff;border-color:#547380;font:600 15px system-ui}.console button:where(:enabled):hover,.console button[aria-pressed=true]{background:#b6eee1;color:#072b37}
+.instrument{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;font-weight:bold;background:#163f51;border-bottom:1px solid #467082;padding:13px 16px}
+.meter{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:1px;background:#315464}.meter div{background:#103746;padding:14px;overflow-wrap:anywhere}.meter b{display:block;font-size:17px}.up{color:#92f0cc}.down{color:#ffc28e}
+.readout{overflow:auto;max-height:420px}.console table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:left;font-size:14px}.console th,.console td{padding:9px 13px;border-bottom:1px solid #2c5261}.console th{background:#244d5e;color:#cffaf6}.console tr.active{background:#145859}
+.console pre{margin:0;color:#cdf9ea}.console svg{display:block;width:100%;min-width:650px;background:radial-gradient(#224956 1px,transparent 1px);background-size:17px 17px}.console svg text{font:15px monospace;fill:white}.console svg .sub{font-size:13px;fill:#a6d9da}.console svg .edge{fill:none;stroke:#78a4ad;stroke-width:3}.console svg .route{stroke:#ffbf75;stroke-width:5;fill:none}.console svg .selected rect:first-child{stroke:#ffbd65;stroke-width:3}
+.console .row{gap:8px}.console .explain{font:16px/1.5 system-ui;color:#e2f3ef;border-left:3px solid #f5b369;padding-left:12px}.console section{overflow-wrap:anywhere}
+@media(max-width:1100px){.hero h1{font-size:clamp(44px,6vw,68px)}}
+@media(max-width:600px){.console>section{padding:12px}.console button{font-size:14px;padding:10px}.meter b{font-size:15px}}
+.console .cli{background:#071c25;color:#def3ef;border-color:#365660;padding:14px}.console .cli pre{white-space:pre;overflow:auto;padding:12px 0}.console .cli summary:hover{background:#215566;color:white}.console .readout{scrollbar-color:#74a59f #123341}.console th{position:sticky;top:0}.console tr.active td:first-child{box-shadow:inset 4px 0 #ffbf75}.console b{line-height:1.35}.console .meter>div{min-width:0}
+@media(max-width:540px){.console small{font-size:12px}}
+body,button,textarea,select,.console button,.console .explain{font-family:Arial,DejaVu Sans,sans-serif}.console,small,.tag{font-family:DejaVu Sans Mono,monospace}.carry{background:#fffdf7;border-left:4px solid #c57435;padding:12px 16px;font-size:16px}.carry button{margin:4px}.journal article{padding:18px 0;border-top:1px solid #abc1be;break-inside:avoid}.journal p{margin:8px 0}.journal ul{padding-left:20px;font-size:15px}.repair{color:#943f10}.anchor{margin:26px 0 16px;padding:16px 0;border-top:3px solid #0b786e;scroll-margin-top:65px}.anchor h2{margin-bottom:5px}.anchor:focus,#review:focus{outline:none}#tally{display:block;color:#07655a;font-weight:bold;margin:15px 0 5px}#warn{color:#953a06}#review{scroll-margin-top:65px}.brief{gap:12px 22px}.journal{overflow-wrap:anywhere}.journal summary{color:#095c55}#work>details{margin:10px 0;padding:12px 18px}.slip input{color:#092836}.journal button{text-align:left}#page:focus{outline:none}
+@media(max-width:760px){.brief{font-size:16px}.carry{padding:12px}.journal{padding:14px}.anchor h2{font-size:27px}.row{gap:8px}}
+@media print{.journal article{font-size:13px}.journal h2{break-after:avoid}.slip{color:black;background:white}.slip small{color:#103541}}
+#storage{margin:0 auto 24px;width:90%;max-width:1120px}#storage textarea{font:14px monospace;width:100%}#bench input,#bench select{width:100%;height:auto;color:#0c3441;background:#fff;padding:10px;font:16px monospace;border-radius:5px}#bench form{margin:12px 0}#bench input{flex:1;min-width:130px}#history{max-height:230px;overflow:auto;background:#001822;padding:15px}#history pre{border-bottom:1px solid #244855;padding:10px 0;overflow-wrap:anywhere}#decision{color:#ffd397}.wire{display:flex;gap:12px;align-items:center;justify-content:space-between;margin:18px 0}.wire button{flex:1;line-height:1.5;border-width:3px}.wire button.cut{border-color:#ffad71;border-style:dashed}.wire button.linked{border-color:#7fe6c7}[draggable=true]{cursor:grab}.dropzone{border:2px dashed #477e78;padding:15px;margin:10px 0}.dropzone:hover{background:#e1f1ea}.console .row button{overflow-wrap:anywhere}#backup{overflow-wrap:anywhere}#saved{font-size:13px}#history:focus-visible{outline:2px solid orange}.port{padding:16px;background:#e1eee9;border-left:4px solid #07756e;margin:14px 0}
+@media(max-width:600px){.wire{font-size:13px;gap:5px}.wire button{padding:7px}.console .row button{padding:10px}.dropzone{padding:10px}}
+@media print{#storage{display:none}}
+/* Shared visual language for the pier log, terminals and printed handoff */
+:root{--sea:#00665e;--ink:#0d3140;--rule:#c8d6d4;--paper:#fffefa}
+body{background:#f3f5f1;font:17px/1.55 "Segoe UI",Arial,sans-serif;color:var(--ink)}
+header{background:#fffefa;color:var(--ink);padding:15px 5%;border-bottom:1px solid var(--rule)}header b{color:var(--sea)}header button{color:#07574e;border:1px solid #a9cdc5;background:#eff9f4}
+#menu{background:#092c3b;padding:0 14px 30px}#menu #collapse{background:#092c3b;color:#bde3dc;letter-spacing:.02em}#menu small{font-size:12px;margin-top:22px}#menu button{font-weight:500;line-height:1.32;padding:10px;font-size:15px}#menu button[aria-current=step]{background:#125661;color:white;font-weight:700}#menu span{font-size:13px;line-height:1.4}
+main,nav{width:91%;max-width:1140px}nav{padding:13px 0}main{padding-top:26px}
+h1{font:600 clamp(31px,3.4vw,48px)/1.12 Georgia,serif;letter-spacing:-.035em;margin-bottom:12px}h2{font:500 clamp(24px,2.5vw,31px)/1.16 Georgia,serif}
+button,select{font-size:16px;min-height:43px}button{transition:background .12s}button:disabled{cursor:default}details,section,article,.row>*{min-width:0}
+.brief{background:#fffefa;border:1px solid var(--rule);border-left:5px solid var(--sea);padding:18px 20px;gap:16px 28px;line-height:1.4}.brief b,.clue b{color:#00665e;font-weight:700}.brief b{font:700 13px/1.8 "Segoe UI",sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.carry{font-size:16px;background:#fcf0df}.tag{margin-bottom:9px}.journal{padding:13px 18px}.row.tools{margin:12px 0}.tools .note{font-size:14px}
+.console{border-radius:10px;border:1px solid #0c4757}.instrument{background:#153f50;letter-spacing:.04em}.console .readout:focus-visible{outline:3px solid #f4bd77;outline-offset:-3px}
+.reviewItem{padding:20px 24px;border-radius:0 9px 9px 0;margin:20px 0;background:#fffefa;box-shadow:0 2px 8px #083b4610;overflow-wrap:anywhere}.reviewItem small{color:var(--sea)}.reviewItem.miss small{color:#98400a}.reviewItem .clue{padding:12px 15px;background:#e5f2ef}.reviewItem h3{margin:9px 0 13px}.reviewItem details{margin:8px 0 0;padding:12px 0 0;border:0;border-top:1px solid var(--rule)}.reviewItem p:last-child{margin-bottom:0}
+.caseGrid{display:grid;grid-template-columns:1.1fr 1fr;gap:24px}.event{width:100%;text-align:left;display:block;font:15px/1.5 monospace;margin:0 0 10px;overflow-wrap:anywhere}.event:disabled{opacity:1}.event[aria-pressed=true]{border-left:6px solid #f7b16c}.slot{background:var(--paper);padding:17px;margin-bottom:10px;border:1px solid var(--rule);border-left:4px solid var(--sea)}
+fieldset{border:1px solid var(--rule);background:var(--paper);margin:22px 0;padding:12px 20px;min-width:0}fieldset label{padding:13px 0;cursor:pointer}fieldset label+label{border-top:1px solid var(--rule)}legend{font-weight:bold;background:#e1efeb;padding:6px 12px}
+.console svg .hot{cursor:pointer}.console svg .hot:hover rect:first-child,.console svg .hot:focus rect:first-child{stroke:#fff;stroke-width:3}
+#work>.rail{background:var(--paper);padding-right:15px}#work>.rail label{display:flex;justify-content:space-between;align-items:center;gap:15px}#work>.rail label select{min-width:180px}
+.ticket{border:1px solid #b8ccc7;border-top:4px solid #00665e;border-radius:5px}.ticket[open]{background:#e6f0ec}.ticket label{padding-top:17px}#answers~.box .row button{width:100%;text-align:left}
+#work>.slip.row{background:#0a3746}.caseGrid button,.row button{white-space:normal}
+#work>.map{background:#dfeae6}.map button{flex:1 1 185px}
+#work .dropzone{border-radius:8px}.dropzone [disabled]{background:#edf2ef}
+#work .line[draggable=true]{background:#fffefa;border:1px solid #c5d6d0;margin:9px 0;padding:16px}
+#work .line .row{margin-top:12px}.hero h1{font:normal clamp(56px,7vw,94px)/.96 Georgia,serif}
+#case{margin-top:18px}.port{border-radius:0 8px 8px 0}.caseGrid .primary{margin-bottom:6px}
+#history{white-space:normal}.slip input{margin-top:8px}
+@media(max-width:760px){.caseGrid{grid-template-columns:1fr;gap:8px}#work>.rail label{display:block}#work>.rail label select{display:block;margin-top:9px;min-width:0;width:100%}#work>.rail{padding:0 14px}.reviewItem{padding:15px}.brief{padding:14px;gap:12px}.tools button{flex:auto}.hero h1{font-size:53px}header strong{font-size:18px}#saved{padding:5px 8px}#page{overflow-wrap:anywhere}.console button{overflow-wrap:anywhere}#case .row button{max-width:100%}}
+@media print{#labs,.tools,#expand{display:none}body{background:white}.reviewItem{break-inside:avoid}}
+
+.row{gap:9px}.row>*{margin:4px 0}.row>.tag{margin:0 18px 0 0}.row.tools{gap:10px}.console .row{gap:5px}.row .note{max-width:100%}.row .tag{margin-bottom:5px}
+.console .cli{font-size:15px}.console .cli summary{padding:6px}.console .cli .meter{margin:14px 0}.console svg .hot rect:first-child{stroke:#92ead4;stroke-width:2}
+#milestone{color:#00665e;border-left:1px solid #8fa8a6;padding-left:14px}
+#menu :is(#links,#labs) button{gap:8px}#menu :is(#links,#labs) span{min-width:24px}
+#deskMemo{background:#fffefa;border-top:5px solid #0e4151;padding:20px 24px;box-shadow:0 4px 18px #153e4f0c}#deskMemo .ticket{border:0;border-top:1px solid #ccdcd6;border-radius:0;padding:16px 0;margin:0;background:transparent}#deskMemo label{display:flex;gap:6px;align-items:baseline;padding:9px 0;cursor:pointer}#deskMemo label:hover{background:#e5f3ea}#deskMemo input{flex-shrink:0;margin-right:8px;align-self:flex-start}#deskMemo blockquote{font:21px/1.4 Georgia;margin:12px 0;color:#13485a}.memoLine{padding:10px 0;border-top:1px solid #457481}
+#review p{margin-bottom:10px}.reviewItem p{max-width:80ch}.reviewItem p:last-child{margin-bottom:0}
+@media(max-width:760px){#deskMemo{padding:12px}.tools .note{width:100%}#saved{font-size:12px}#page .caseGrid section{min-width:0}}
+/* Layout constraints apply to both initial and re-rendered evidence. */
+:root{--edge:#c2d2cf;--sand:#ffd197}
+#content,main,nav,.hero>*,.grid>*,.brief>*,.deck>*,.console,fieldset,details,.line,.row,section,article,form{min-width:0}
+main{overflow-wrap:anywhere}main h1,main h2,button,label,legend,summary,.instrument{overflow-wrap:break-word;word-break:normal}
+button,select,input,textarea,legend{max-width:100%}button{line-height:1.35}input[type=radio],input[type=checkbox]{flex-shrink:0}
+#menu{scroll-padding:76px 0 32px}#menu button{font-family:Arial,sans-serif}#menu #collapse{z-index:1}
+#menu button:focus-visible,.console button:focus-visible{outline:3px solid var(--sand);outline-offset:-3px}
+#content .row{row-gap:4px}#content nav{gap:8px}#content nav .row{flex-wrap:wrap}
+.hero{gap:26px}.hero svg{height:auto;display:block;max-height:530px}
+.waypoints,.phaseRail,.compactSteps,.runbook,.roleTable,.evidenceList{list-style:none;padding:0;margin:16px 0}
+.waypoints,.compactSteps,.runbook,.evidenceList{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.waypoints>*,.compactSteps>*,.runbook>*,.evidenceList>*{min-width:0;padding:16px;background:var(--paper);border:1px solid var(--edge);border-radius:7px}
+.waypoints strong,.compactSteps strong,.runbook strong,.evidenceList b{display:block;margin:4px 0;font-size:18px}
+.waypoints small,.compactSteps small,.evidenceList small,.phaseRail time,.roleTable small{font:700 12px/1.6 'DejaVu Sans Mono',monospace;letter-spacing:.04em;color:#14685e}
+.waypoints>li{border-top:4px solid #0c786d}.waypoints p,.evidenceList p{margin:0;color:#39515b;font-size:16px}.waypoints>li:last-child{border-top-color:#b85a21}
+.phaseRail{border-left:2px solid #91bdb7;margin:8px 0 8px 12px;padding:0 0 0 20px}
+.phaseRail button{display:block;position:relative;text-align:left;width:100%;margin:10px 0;padding:12px 14px;border-color:var(--edge)}
+.phaseRail button:before{position:absolute;content:"";background:#ffba73;width:11px;height:11px;left:-28px;top:24px;border-radius:50%;border:1px solid #533d2c}
+.phaseRail span,.phaseRail time{display:block}.phaseRail span{font-size:14px;color:#385768;font-weight:400}.phaseRail button:hover{background:#e3f3ec}
+.brief{grid-template-columns:1fr 1fr;gap:0;padding:0;border-radius:7px}.brief>div{padding:13px 17px}.brief>div:nth-child(even){border-left:1px solid var(--edge)}.brief>div:nth-child(n+3){border-top:1px solid var(--edge);background:#f1f7f5;font-size:15px}
+.brief>div:nth-child(2){background:#e4f3ef}.carry{font-size:15px}
+.console{line-height:1.5}.console .instrument{padding:13px 16px;gap:10px;font:700 15px/1.5 'DejaVu Sans Mono',monospace}
+.console summary{color:#c9f7f1}.console details{background:#102f3d;color:#f3f9fa;border-color:#3b606c}.console summary:hover{color:white;background:#245461}
+.console .readout{max-height:none}.console .diagram{max-width:100%;overscroll-behavior-x:contain}.console table{white-space:normal;overflow-wrap:anywhere}.console th,.console td{vertical-align:top;text-align:left;padding:11px 13px;line-height:1.45}
+.console th{background:#244c59;color:#e4ffff}.console tr.active td{color:#fff}.console tr.active td:first-child{font-weight:bold;color:#ffe1ad}
+.console .clip,.console .cli pre{display:block;overflow:auto;white-space:pre;word-break:normal;overflow-wrap:normal;max-width:100%;padding:12px 8px;color:#c8f6df;background:#061f29}
+.console .meter{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(158px,100%),1fr))}.meter b{font-size:16px}.console .meter div{padding:12px}
+.console .explain{font:16px/1.5 Arial,sans-serif}.console .diagram svg{min-width:750px}.console svg g.hot:focus-visible rect:first-child{stroke:#ffe499;stroke-width:4px}
+.console .cli{margin:12px;padding:12px}.console .cli section{padding:10px 0}.console .cli details{margin:12px 0}
+.console .controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:8px 0}
+.console .controls button{margin:0;padding:11px 6px;font:600 15px/1.4 Arial,sans-serif}
+
+
+.logRail{list-style:none;padding:14px 18px;margin:0}
+.logRail li{display:grid;grid-template-columns:100px 1fr;gap:12px;position:relative;padding:12px 0;align-items:start}
+.logRail time{font-size:14px;color:var(--sand)}.logRail li div{border-left:2px solid #488687;padding:0 0 0 18px;position:relative}
+.logRail li div:before{content:"";background:#8de1ca;position:absolute;left:-6px;top:6px;width:10px;height:10px;border-radius:50%}
+.logRail b,.logRail span{display:block}.logRail span{color:#c2d8df;font:15px/1.5 Arial,sans-serif}
+.flowBox{padding:14px 16px;background:#0c3040;border-bottom:1px solid #466575}
+.flowRow{display:grid;grid-template-columns:minmax(0,1fr) minmax(118px,.85fr) minmax(0,1fr);align-items:center;gap:14px;margin:9px 0}
+.flowRow>div{min-width:0}.endpoint{border:1px solid #4f7986;padding:10px 12px;background:#102432;border-radius:6px}.endpoint b,.endpoint span{display:block}.endpoint b{color:white}.endpoint span{font:14px/1.6 monospace;color:#ceedee}
+.direction{text-align:center;color:var(--sand);font-size:14px}.direction i{display:block;height:2px;background:currentColor;position:relative;margin:8px 3px}.direction i:after{content:'';position:absolute;right:0;top:-4px;width:8px;height:8px;border-top:2px solid;border-right:2px solid;transform:rotate(45deg)}.direction.reverse i{transform:rotate(180deg)}
+
+.compactMap{display:none}.pathNode{border-left:3px solid #68949f;background:#103747;padding:10px 14px}.pathNode b{display:block;font-size:15px}.pathNode span{color:#cbebed}.pathNode.pathEnd{border-color:#ffb967}.pathNode+ .pathNode{margin-top:7px}
+.probeGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:10px 0}.probeGrid>div{padding:10px;border:1px solid #426373;border-radius:5px}.probeGrid>div.live{border-color:#ffbd76;box-shadow:inset 0 3px #ffbd76}.probeGrid b,.probeGrid span{display:block;font-size:14px}.probeGrid span{color:#cee6ea}
+.probeBar{height:7px;background:#425663;margin:10px 0;border-radius:6px}.probeBar i{background:#76dfbd;display:block;height:100%;border-radius:6px}.probeBar.zero{background:repeating-linear-gradient(125deg,#94582e 0px,#94582e 4px,#573b2b 4px,#573b2b 7px)}
+.roleTable{display:grid;border:1px solid var(--edge);border-radius:8px;background:#fff}.roleLine{display:grid;grid-template-columns:1.15fr 1.2fr .75fr .75fr;align-items:center;gap:10px;padding:14px}.roleLine+.roleLine{border-top:1px solid var(--edge)}.roleLine label{font-weight:bold}.roleLine select{width:100%;min-width:0;font-size:15px;padding:9px}.roleLine small{display:block}.permit,.refuse,.waitState{border-radius:4px;display:block;font:700 14px/1.5 Arial,sans-serif;padding:5px 7px;text-align:center}
+.permit{background:#d9efe5;color:#105749}.refuse{background:#ffead9;color:#843913}.waitState{background:#e9eef2;color:#3c5361}
+.runbook>li{background:#143b4b;border-color:#47707a;color:#e3f3f5;font:16px/1.45 Arial,sans-serif}
+.runbook strong{color:#fcce98;font-size:16px}.evidenceList li{display:flex;flex-direction:column}.evidenceList p{flex:1;padding:8px 0 16px}
+#case .slot{position:relative;margin:0 0 12px;overflow-wrap:anywhere}.slot span{display:block;font-size:15px;margin-top:5px;color:#355664}.slot small{color:#096759}
+#case .event{font:15px/1.5 'DejaVu Sans Mono',monospace}.event[aria-pressed=true] small{color:white}
+#case .wire{padding:12px;background:#061f29;border:1px solid #28586b;border-radius:8px}
+textarea{font:17px/1.55 Arial,sans-serif}.summaryGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}
+.summaryGrid>div{background:white;border:1px solid var(--edge);border-radius:7px;padding:14px}.summaryGrid b{font-size:23px;display:block}.summaryGrid small{color:#2e625e;font-size:12px}
+.summaryGrid progress{display:block;width:100%;height:10px;margin-top:10px}
+#deck .card{overflow-wrap:anywhere}.deck .card.back{font:16px/1.5 Arial,sans-serif}.deck .card.back strong{margin:7px 0}
+.statusLine{display:grid;grid-template-columns:1fr auto;align-items:center;gap:15px;padding:14px 0;border-bottom:1px solid var(--edge)}.statusLine label{margin:0}.statusLine button{justify-self:start}.statusLine .ready{color:#076555;font-weight:700}
+#review,.journal article,.reviewItem{overflow-wrap:anywhere}.reviewItem h3{font-size:19px}.journal article>button{margin-bottom:8px}
+@media(max-width:1100px){.roleLine{grid-template-columns:1fr 1fr}.roleLine select{font-size:16px}.probeGrid,.console .controls{grid-template-columns:1fr 1fr}}
+@media(max-width:860px),(min-width:1001px) and (max-width:1160px){
+ .compactMap{display:block;padding:12px}.flowRow{grid-template-columns:1fr;gap:6px}.direction{display:flex;align-items:center;justify-content:center;gap:16px}.direction i{width:26px;transform:rotate(90deg);margin:18px 0}.direction.reverse i{transform:rotate(-90deg)}
+ .console .stackable table,.console .stackable tbody,.console .stackable tr{display:block;width:100%}.console .stackable thead{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+ .console .stackable tr{padding:10px 14px;border-bottom:1px solid #4c7079}.console .stackable td{display:grid;grid-template-columns:minmax(78px,34%) minmax(0,1fr);gap:10px;align-items:baseline;padding:4px 2px;border:0;font-size:14px}.console .stackable td:before{content:attr(data-label);overflow-wrap:anywhere;color:#9fcecf;font:bold 13px Arial,sans-serif}.console .stackable tr.active{border-left:4px solid #ffbc72}.console .stackable tr.active td:first-child{box-shadow:none}
+ .waypoints,.runbook,.compactSteps,.evidenceList{grid-template-columns:1fr}.evidenceList li{display:block}.evidenceList p{padding-bottom:10px}
+}
+@media(max-width:760px){.hero,.brief,.grid{grid-template-columns:minmax(0,1fr)}.brief>div:nth-child(even){border-left:0}.brief>div+div{border-top:1px solid var(--edge)}.brief>div{padding:12px 14px}.statusLine{grid-template-columns:1fr}.logRail li{grid-template-columns:1fr;gap:3px}.deck{grid-template-columns:1fr}.hero svg{max-width:310px}.console .cli{margin:7px;padding:9px}.console .cli .meter{grid-template-columns:1fr}.console .instrument{font-size:14px}.roleLine{padding:12px}.roleLine select,.roleLine label{grid-column:1/-1}.summaryGrid{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.console .meter,.probeGrid,.console .controls{grid-template-columns:repeat(2,minmax(0,1fr))}.console .meter div{padding:10px}.console .meter b{font-size:14px}.wire{flex-wrap:wrap}#bench .wire button{min-width:100px}.instrument small,.console small{font-size:12px}#case .event{font-size:14px}.summaryGrid{gap:7px}.summaryGrid>div{padding:9px}.summaryGrid b{font-size:19px}.summaryGrid small{letter-spacing:0}.row button{white-space:normal}}
+@media(max-width:390px){.console .meter,.console .controls{grid-template-columns:1fr}.console .meter div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px}.console .meter b{padding-left:5px}.console .meter small{margin-right:4px}#bench .wire{display:grid;grid-template-columns:1fr;text-align:center}.probeGrid>div{padding:6px}.probeGrid b,.probeGrid span{font-size:13px}.instrument small{display:block;width:100%}.fold header{padding-left:125px}header button#saved{white-space:normal}.console .cli .stackable td{display:block}.console .cli .stackable td:before{display:block}.caseGrid button{max-width:100%}}
+@media print{#menu,#shade,#expand,#storage,.actions,header,nav,footer,button{display:none!important}.console,.console *,.slip,.slip *{color:#103541!important;background:white!important}.console,.readout{overflow:visible}.summaryGrid,.roleTable,.reviewItem,.statusLine{break-inside:avoid}.hero{display:block}.console svg{min-width:0}body{padding:0;margin:0}#page{width:100%}}
+
+.console svg g.hot.selected rect:first-child{stroke:#ffbd65;stroke-width:4}
+.console svg g.hot:focus:not(:focus-visible) rect:first-child{stroke:white;stroke-width:4}
+button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex="0"]:focus-visible{outline:3px solid #c05812;outline-offset:2px}
+#menu button:focus-visible,.console button:focus-visible,.console summary:focus-visible{outline:3px solid var(--sand);outline-offset:-3px}
+.slip input.protocol{width:min(100%,43ch);height:46px;padding:8px 10px;font:inherit;border:2px solid #85b9bf;border-radius:6px;background:#fff;color:#103541}
+#case .event[aria-pressed=true]:hover,.slip button[aria-pressed=true]:hover{background:#10454a;color:white}
+#case .event:disabled{cursor:default}
+#case .event:disabled:not([aria-pressed=true]):hover{background:#fffef9;color:var(--ink)}
+#bench input,#bench select{border:1px solid #85b9bf}
+@media print{.fold header{padding:0}.console .diagram svg{min-width:0;width:100%}#history,.diagram,.console .readout{max-height:none;overflow:visible}body:not(.fold){overflow:visible}#content{margin:0}#page button.card,#page button.event{display:block!important;color:black;background:white;break-inside:avoid}#page button.event small{color:black}}
+@supports not (accent-color:teal){progress::-webkit-progress-value{background:#09796f}progress::-webkit-progress-bar{background:#dae7e3}}
+@supports not (scrollbar-color:auto){.console .readout::-webkit-scrollbar{height:14px;width:14px}.console .readout::-webkit-scrollbar-thumb{background:#74a59f;border:2px solid #123341;border-radius:7px}.console .readout::-webkit-scrollbar-track{background:#123341}}
+
+#context{margin:16px auto;width:min(1120px,90%);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#e6efec;border:1px solid #c4d6d1;border-radius:8px}
+#context div{padding:10px 15px;border-left:1px solid #c4d6d1;overflow-wrap:anywhere}
+#context small,#context b{display:block}#context small{font-size:11px;color:#23615a}#context b{font:600 15px/1.4 Arial,sans-serif}
+.face{padding:14px;background:#1b3744;border:1px solid #507280;border-radius:8px;margin:16px 0}
+.jacks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px}
+.jacks>div{background:#0d2531;padding:9px 3px;text-align:center;border-radius:5px;font:13px/1.5 monospace}
+.jacks span,.jacks strong{display:block;overflow-wrap:anywhere}.jack{position:relative;width:48px;height:34px;border:3px solid #879da4;background:#07141a;margin:9px auto 14px;box-shadow:0 2px 0 #526a74}
+.jack:before{content:"";display:block;margin:1px auto;width:32px;height:10px;background:repeating-linear-gradient(90deg,#eab875 0 2px,transparent 2px 4px)}
+.jack:after{content:"";position:absolute;background:#07141a;bottom:-5px;left:12px;width:18px;height:8px}
+.jack i{position:absolute;border-radius:2px;right:0;bottom:1px;width:7px;height:5px;background:currentColor}
+.onLine,.onLine~span:last-child{color:#8eead0}.offLine,.offLine~span:last-child{color:#ffb591}
+@media(max-width:760px){#context,.jacks{grid-template-columns:repeat(2,minmax(0,1fr))}#context div{padding:7px 9px}.face{padding:6px}.jacks{gap:4px}.jacks>div{font-size:12px}}
+@page{margin:14mm}
+/* Shared response surfaces and keyboard feedback */
+.probeBar.zero i{width:0}
+.traceFlow{margin:14px 0;padding:16px;border-radius:8px;background:#103747;color:#fff}
+.traceFlow .endpoint{font-family:Arial,sans-serif}
+.endpoint span{overflow-wrap:anywhere}
+.slip button:where(:not([aria-pressed=true])){color:var(--ink)}
+.slip.row small{flex-basis:100%}
+.slip button:focus-visible,.console button[aria-pressed=true]:focus-visible,.console button:hover:focus-visible{
+ outline:3px solid #923e00;outline-offset:-5px;box-shadow:0 0 0 3px #fff}
+.slip button[aria-pressed=true]:focus-visible{outline-color:white}
+.console .controls button[aria-pressed=true]:focus-visible{outline-color:#713400}
+.console button[aria-pressed=true]{box-shadow:inset 0 -4px #f3aa5b}
+.console :is(input,select,pre):focus-visible,#history:focus-visible{outline:3px solid var(--sand);outline-offset:2px}
+#menu #collapse:hover,#expand:hover{background:#145562}
+#menu button:focus-visible{outline-offset:-4px}
+#page :is(.anchor,#review,#caseResult,#finalNote):focus-visible{outline:3px solid #ad500f;outline-offset:3px}
+#caseResult,#finalNote,.console .readout{scroll-margin-block:16px}
+#storage button,.port>button,.miss>button{margin-block:5px}
+#storage label{margin-top:14px}
+#storageMsg:not(:empty),#signMsg:not(:empty),#caseMsg,#warn:not(:empty),#msg:not(:empty),#roleLab [role=status]:not(:empty){
+ background:#eef6f3;color:#124d48;border-left:4px solid var(--sea);padding:12px 15px;margin:12px 0;overflow-wrap:anywhere}
+#warn:not(:empty),#msg:not(:empty){background:#fff0dd;color:#813707;border-color:#ac4c13}
+#decision:not(:empty){padding:12px 14px;background:#102432;border-left:3px solid var(--sand)}
+#work>.rail label select{flex:0 0 36%;max-width:48%}
+#work>.rail label br{display:none}
+#work>.line>.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}
+#work>.line>.row button{text-align:left;margin:0;padding:13px}
+#work>.dropzone{gap:12px}
+#work>.dropzone button{flex:0 0 min(100%,200px)}
+#work>.dropzone:focus-within{border-color:var(--sea);background:#e1f1ea}
+#work .dropzone button:disabled{opacity:1;color:#435e63}
+#deskMemo label:has(:checked),fieldset label:has(:checked){background:#e2f3ec;box-shadow:inset 3px 0 var(--sea)}
+fieldset label,#deskMemo label{padding-inline:10px}
+#deskMemo input{margin-right:2px}
+.console .cli pre,.readout,#history,#menu{scrollbar-color:#79bcb1 #0b2e3b}
+.console .cli pre{overscroll-behavior-x:contain}
+#history{overscroll-behavior-y:auto}
+#context div:first-child{border-left:0}
+#context{width:91%;max-width:1140px}
+@media(max-width:760px){
+ #work>.rail label select{max-width:100%}
+ #context div:nth-child(odd){border-left:0}
+ #context div:nth-child(n+3){border-top:1px solid #c4d6d1}
+ #work>.dropzone button{flex-basis:100%}
+ .traceFlow{padding:12px}
+}
+@media(max-width:540px){
+ .fold header{display:grid;grid-template-columns:1fr;padding:12px 4%;gap:12px}
+ .fold header strong{justify-self:end;text-align:right;max-width:calc(100% - 124px);min-height:44px;display:flex;align-items:center;line-height:1.2}
+ .fold header strong b{display:none}
+ .fold header #saved{width:100%;min-height:40px;font-size:14px}
+ #expand{left:4%;top:12px;padding:10px 12px}
+ #storage button,.port>button{width:100%}
+ fieldset{padding:10px}.slip{padding:16px}
+ .console .stackable td{grid-template-columns:minmax(85px,35%) minmax(0,1fr)}
+ .console .stackable td span{min-width:0;overflow-wrap:anywhere}
+ .console .stackable tr{padding:10px}
+ .console .cli .stackable td{display:block}
+ .console .cli .stackable td:before{display:block;margin-bottom:2px}
+ #bench .wire{display:grid;grid-template-columns:1fr;text-align:center;gap:9px}
+ .summaryGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+@media print{
+ .fold header{display:none!important}
+ .console .stackable thead{clip-path:none;position:static;width:auto;height:auto;white-space:normal}
+ .console .stackable table{display:table;table-layout:fixed}.console .stackable tr{display:table-row}.console .stackable tbody{display:table-row-group}.console .stackable td,.console .cli .stackable td{display:table-cell;padding:5px;font-size:11px}.console .stackable th{padding:5px;font-size:11px;position:static}.console .stackable td:before,.console .cli .stackable td:before{display:none}
+ #page h1,#page h2,#page h3{break-after:avoid}
+ .console .cli pre,#history pre,.console .clip{white-space:pre-wrap;overflow-wrap:anywhere;overflow:visible}
+ .console svg text,.console svg .sub{fill:#103541}
+ .console svg rect{fill:white;stroke:#103541}
+ .console svg .route{stroke:#98400a}
+ .console .direction i,.traceFlow .direction i{background:currentColor!important}
+ .traceFlow,.traceFlow *{background:white;color:#103541}
+ .traceFlow .endpoint b,.traceFlow .endpoint span{color:#103541}
+ .console .compactMap{display:block}
+ .console .stackable td:before{color:#103541}
+ .console .probeBar,.console .probeBar i{border:1px solid #103541}
+ #page button.event[aria-pressed=true]{border-left:5px solid #103541}
+ #page .phaseRail button,#page #work button[aria-pressed=true],#page #bench #cable{display:block!important;color:#103541;background:white;break-inside:avoid}
+ #page .phaseRail button:before{background:#103541}
+ #page .roleLine,.console tr,.console .face,.flowRow,.slip,.ticket{break-inside:avoid}
+}
+@media print{
+ .direction i{border-top:2px solid currentColor}
+ #page #work .line .row button,#page #answers~.box .row button,#page .dropzone button{
+  display:block!important;text-align:left;break-inside:avoid;font-size:13px;min-height:0;padding:5px 8px;color:var(--ink);background:white}
+ #page #work button[aria-pressed=true]{border-left:5px solid var(--sea)}
+ #page #work .line .row{display:block}
+ .console .instrument,.console .controls,.anchor,.line:has(.row){break-after:avoid}
+ .console .instrument,.console .controls,.anchor,.line:has(.row),.console section,.console .flowBox{break-inside:avoid}
+ #tally{display:none}
+}
+
+/* Page scrollbar follows the document, independently of the navigation and evidence panes. */
+#pageScroll{display:none}
+@media screen and (forced-colors:none){
+ html.pageRail{--rail-width:22px;scrollbar-width:none}
+ html.pageRail::-webkit-scrollbar{width:0}
+ .pageRail body{padding-right:var(--rail-width)}
+ .pageRail #pageScroll{position:fixed;display:flex;flex-direction:column;right:0;inset-block:0;width:var(--rail-width);z-index:3;background:#d9e6e3;border-left:1px solid #9db9b4;user-select:none}
+ #pageScroll button{display:grid;place-items:center;width:100%;padding:0;min-height:32px;border:none;border-radius:0;color:#103747;background:#c8ded9;font:700 12px Arial}
+ #pageScroll button:hover{background:#a8d0c8}
+ #scrollTrack{flex:1;position:relative;touch-action:none;cursor:pointer}
+ #scrollThumb{position:absolute;top:0;left:3px;right:3px;height:42px;border-radius:12px;background:#08685e;cursor:grab}
+ #scrollThumb:hover,#scrollTrack:active #scrollThumb{background:#103747}
+ #scrollTrack:active #scrollThumb{cursor:grabbing}
+ #pageScroll :focus-visible{outline:3px solid #b45113;outline-offset:-3px}
+ #pageScroll [aria-disabled=true] #scrollThumb{background:#8baaa5;cursor:default}
+ @media(max-width:1000px){body:not(.fold) #pageScroll{visibility:hidden}}
+ @media(max-width:540px){html.pageRail{--rail-width:18px}#pageScroll button{min-height:40px}#scrollThumb{left:2px;right:2px}}
+}
+</style>
+<div id="pageScroll" role="group" aria-label="Page scrolling">
+<button type="button" aria-label="Scroll page up" title="Scroll up">▲</button>
+<div id="scrollTrack" tabindex="0" role="scrollbar" aria-label="Application page" aria-controls="content" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="scrollThumb"></div></div>
+<button type="button" aria-label="Scroll page down" title="Scroll down">▼</button>
+</div>
+<aside id="menu" aria-label="Section navigation"><button id=collapse aria-controls=menu aria-expanded=true onclick="sidebar(false,true)">‹ &nbsp; Collapse journey</button><div id=links></div><small>Practitioner · Optional</small><div id=labs></div></aside>
+<div hidden id=shade onclick="sidebar(false,true)"></div>
+<button id=expand hidden aria-controls=menu aria-expanded=false onclick="sidebar(true,true)">☰ Journey</button>
+<div id=content><header><strong><b>◒ ≋</b> &nbsp; Soundline Ferries</strong><button id=saved onclick="$('storage').open=true;$('storage').scrollIntoView()">Progress</button></header>
+<nav><small id="place"></small><div class=row><progress id="bar" max=16></progress><span id="count"></span></div></nav>
+<div id=context></div><main tabindex="-1" id="page"></main>
+<details id=storage><summary>Progress · Backup, restore or reset</summary>
+<p>This browser keeps one learner’s work for this file, including written reflections. On shared computers, export your work and reset before leaving. Reopening in a different browser or moving the file can require a backup.</p>
+<button onclick="backup()">Prepare backup</button> <button onclick="downloadBackup()">Download JSON</button>
+<label>To restore, paste the backup text below or open the JSON file in a text editor and copy its contents here. Restoring replaces current work.<textarea id=backup spellcheck=false></textarea></label>
+<button onclick="loadBackup()">Restore from text</button> <button onclick="$('confirmReset').hidden=false">Reset all progress</button>
+<div id=confirmReset hidden class=miss>Erase the saved session, including all notes and tests? <button onclick="resetAll()">Yes, erase everything</button> <button onclick="$('confirmReset').hidden=true">Cancel</button></div><p id=storageMsg role=status></p></details>
+<footer><small>First Crossing · Offline practice</small><button onclick="window.print()">Print current screen</button><button onclick="window.scrollTo(0,0)">Back to top</button></footer>
+</div>
+<script>
+// Original terminal illustration
+const art=`<svg viewBox="0 0 500 500" role="img" aria-label="A double-deck ferry arriving at a lighthouse at sunrise" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#81c8c2"/><stop offset=".65" stop-color="#ffe2a5"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0H500V500H0Z"/><circle fill="#ff9053" cx="300" cy="176" r="99"/>
+<path fill="#68a9a1" d="M0 190L108 245 216 203 321 252 449 188 500 196V350H0"/>
+<path fill="#285b61" d="M0 228L122 282 254 256 335 272 500 217V350H0"/>
+<path fill="#087976" d="M0 297H500V500H0Z"/>
+<path stroke="#fff4ce" stroke-width="4" d="M45 156h136m-94 12h70m180 41h130M8 317h84m328 1h61M36 440h135m32 15h140m-30-25h160m-360 48h90"/>
+<path fill="#fff2cc" d="M391 273l11-120h22l12 120Z"/><path fill="#cf5128" d="M398 198h30l3 30h-36ZM391 151l22-17 23 17v7h-45Z"/>
+<g fill="#103541"><path d="M399 158h28v20h-28zm-6 20h40v6h-40zm-48 100 67-23 88 9v34H328Z"/><path fill="#ffb553" d="M405 161h16v14h-16Z"/>
+<path d="M180 278v-58h43v58m34-60v-61h5v61m-18-44h34v4h-34Z"/><path fill="#ec6238" d="M180 233h43v24h-43zm82-75 38 10-38 5Z"/>
+<path fill="#fffae4" d="M76 336v-70h147v-56h114l20 56h21l16 70Z"/>
+<path d="M213 206h132v8H213zm-150 57h322v7H63zm174-38h37v25h-37zm44 0h46l9 25h-55Z"/>
+${Array.from({length:9},(_,i)=>'<rect x="'+(91+i*32)+'" y="285" width="21" height="25" rx="3"/>').join('')}
+<path d="M37 326h391l-49 72H99Z"/><path fill="#ec6238" d="M80 376h314l-15 22H99Z"/>
+<text x="276" y="357" fill="white" font-family="monospace" letter-spacing="3">SOUNDLINE</text></g>
+<path stroke="#103541" stroke-width="4" fill="none" d="M111 104q13-4 21 7 8-14 23-12m16 26q9-6 20 3 5-13 16-11"/>
+<path stroke="#90d9bf" stroke-width="6" fill="none" d="M0 395q24-12 48 0t48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0M61 413h113m77 2h150"/></svg>`
+// Term, meaning and workplace distinction
+const terms=`Asset|Something the company values and protects.|A passenger list is as much an asset as the server holding it.
+Vulnerability|A weakness that could allow harm.|An unlocked records room is a weakness even if nobody enters.
+Threat|A possible cause of harm to an asset.|A flood threatens the records room. The low doorway is a vulnerability.
+Risk|The possibility of loss, considering likelihood and impact.|Two equally exposed kiosks can carry different risks if only one holds private records.
+Defense in depth|Several protections work together so one failure need not expose everything.|A locked room, account permissions and access logs serve different purposes.
+Baseline|An approved reference for normal settings.|A saved kiosk configuration lets staff recognize later changes. Current settings may differ.
+Event log|A record of events a system is set up to capture.|A badge reader can record entry times. Missing records alone cannot prove nobody entered.
+Packet analyzer|A tool that displays captured network traffic.|A capture shows communications. An application log may instead describe what a user did.
+BYOD|Bring your own device allows personal equipment at work under policy.|A crew member owns the phone. The ferry company still sets rules for work data.
+Biometrics|Identity checks based on bodily or behavioral traits.|A fingerprint reader checks a trait. A badge reader checks something carried.
+Input validation|Checking whether submitted data meets expected rules.|A booking form can reject negative passenger counts even from a signed-in agent.
+Hash|A digest calculated from data to help detect change.|Compare a release with a trusted digest. A matching digest alone cannot prove the software is safe.
+DHCP|Dynamic Host Configuration Protocol supplies network settings such as an IP address.|A tablet can receive an address without gaining access to payroll.
+DNS|Domain Name System connects names to records such as IP addresses.|A kiosk looks up a booking host by name. This differs from receiving its own address.
+NTP|Network Time Protocol synchronizes clocks.|Aligned clocks help staff compare records from a gate and a kiosk.
+SSH|Secure Shell protects remote command sessions with encryption.|A captured SSH session conceals command text that Telnet would expose.
+VLAN|A virtual local area network groups switch ports into a logical broadcast domain.|Ticket desks on two switches can share a group. Rules still govern routed traffic.
+DMZ|A separate network zone for services exposed to outside users.|The public timetable can sit apart from internal crew records.
+Zero Trust|Network location alone grants no automatic trust.|A staff device inside the terminal still needs authorization for a resource.
+WPA3|A wireless security standard with stronger protections than earlier generations.|It protects the radio link. A booking account still requires its own sign-in.
+Mutual authentication|Each side verifies the other’s identity.|With EAP-TLS, the crew tablet and authentication server can check each other’s certificates.
+MDM|Mobile device management lets staff administer enrolled devices.|IT can enforce screen locks on work tablets. BYOD describes ownership and use.
+Redundancy|Extra capacity or components can take over after a failure.|A standby gateway can keep traffic moving. It cannot recover a deleted manifest.
+Backup|A separately retained copy for restoration.|A tested copy can recover yesterday’s bookings even if a deletion affected every live disk.
+Embedded system|A computer built into equipment for a specific task.|A ramp controller has a narrow purpose even if it works without an internet connection.
+IoT|The Internet of Things connects physical devices that exchange data.|A connected door sensor reports status. Its controller can be both embedded and networked.`.split('\n').map(s=>s.split('|'))
+
+// Each record holds a prompt, possible interpretations and specific evidence for each.
+// Asterisk marks the keyed interpretation and is stripped before display.
+const jobs=[
+['The passenger register','1 · 4–17, 30','Mira Chen · Records lead','Before the east terminal reopens, I need everyone using the same language for passenger records.','Tag each highlighted entry using its dropdown. Read the complete register before checking.','Recall the names for a valuable item, a weakness, a possible event and exposure to loss.','You can name each part of the records team’s risk statement.',
+`01 / The digital list of everyone on board|Threat~A harmful event might affect the list. The list itself has value.|*Asset~Staff need the list to account for passengers. Something worth protecting is an asset.|Risk~Risk describes possible loss if the list is exposed.
+02 / Shared folder permissions include every employee|*Vulnerability~Overly broad access is an existing weakness that makes disclosure possible.|Impact~Impact describes consequences like lost passenger trust after disclosure.|Threat~A person misusing that access would be a threat. The setting is the opening.
+03 / A visitor might photograph an unattended manifest|Asset~The printed sheet is valuable. The highlighted phrase describes an event.|Vulnerability~Leaving paper unattended is the weakness that enables the event.|*Threat~The possible act of photographing private details is a potential cause of harm.
+04 / Frequent exposure could cause serious privacy losses|Impact~Serious loss gives only the consequence. Frequency adds likelihood.|*Risk~The entry combines how likely exposure is with how much harm it could cause.|Baseline~A baseline would specify approved settings for protecting the file.`],
+['The watch desk','1 · 19–22   /   2 · 28–37','Sol Reyes · Shift coordinator','We have the records for opening day. The overnight desk left four labels off its printouts.','Type the short protocol name for each line. Use the word bank if the initials escape you.','Recall the distinct jobs of address assignment, name lookup, clock synchronization and remote access.','You can retrieve each abbreviation from a familiar record.',
+`05:40   LEASE   10.8.4.22/24   gateway 10.8.4.1|DHCP~A lease supplies the device with its own address and gateway.
+05:41   timetable.example   A   192.0.2.16|DNS~An A record associates a host name with an IPv4 address.
+05:42   time server · stratum 2 · clock synchronized|NTP~Clock corrections keep events from different systems comparable.
+05:43   encrypted remote shell   TCP 22|SSH~An encrypted command session distinguishes Secure Shell from plaintext Telnet.`],
+['Behind the gate','1 · 24–29   /   2 · 4–11, 47–63','Jules Bell · Crew services','The staff network is up. New crew members have questions about the terms on their entry passes.','Inspect each pass and stamp the two phrases that name a physical identity or possession check. Leave the other passes unmarked.','Recall the difference between a person, a carried item, a wireless standard and device administration.','You recognize what the front desk can check at a door.',
+`Fingerprint reader|*Mark~The reader compares a bodily trait with an enrolled template. This is a biometric check.|Leave~A fingerprint is a physical characteristic even when software compares it.
+WPA3 connection|Mark~A wireless association protects a radio link. It does not check a person at a doorway.|*Leave~WPA3 belongs to wireless security. Door entry is a separate control.
+Managed screen lock|Mark~A screen lock protects a device session. The pass describes no entry check.|*Leave~The lock is a device policy that MDM can enforce on enrolled equipment.
+RFID badge reader|*Mark~The reader detects a carried radio-frequency identification badge. Possession is the check.|Leave~A badge may be electronic, but the gate still checks a physical item.`],
+['Release labels','2 · 13–25','Nia Brooks · Ticketing lead','The crew can enter. Our booking team needs the four labels on its software release board restored.','Pick a label from the tray, then tap its destination. You can move a label by choosing it again.','Recall where the software runs and which checks concern data, permissions or file changes.','You can recognize each release term from its definition.',
+`A rehearsal environment resembling live ticketing|Staging~Staging mirrors production closely enough to rehearse a release before passengers depend on it.
+Only supervisors may approve refunds|Authorization~The user is already identified. The rule defines a permitted action.
+Booking count must be a positive whole number|Input validation~This checks a value against a rule regardless of who typed it.
+Release digest compared with a trusted copy|Integrity check~A changed digest signals different bytes. It says nothing about who can approve refunds.`],
+['A line across the harbor','1 · 12–17   /   2 · 41–45','Mira Chen · Records lead','Our public timetable and internal manifest now share a building. The pier team wants to know what the boundaries mean.','Compare the traffic paths, then use the four location buttons below the map. Pick the sentence that accurately explains its boundary.','Compare grouping devices, limiting routed traffic, separating public services and verifying access.','You can explain why two systems in one building can have different access rules.',
+`Public timetable · DMZ|The timetable shares the private records zone.|*The public service has a separate network zone.|The timetable requires a private crew account.
+Ticket desks · VLAN 12|*Desks can share broadcasts across linked switches.|Every desk must attach to the same switch.|The group encrypts all traffic between desks.
+Routed boundary · access rules|The boundary gives each tablet its address.|The boundary checks each passenger’s identity.|*Rules limit traffic between the routed groups.
+Crew records · Zero Trust|A terminal address confirms the user’s role.|*Internal requests still need permission checks.|A private cable establishes account ownership.`],
+['What the capture tells us','2 · 29, 33–39, 48–55','Sol Reyes · Shift coordinator','The pier team can read the map. Now they want plain language for the two training captures.','Move between the two transcripts. For each claim, mark whether the displayed evidence supports it or goes beyond it.','Separate what an observer can read from what the exchange proves about identity or permission.','You can explain why privacy and permission answer different questions.',
+`A · The command is readable in transit.|*Supported~The displayed Telnet session carries the command in plain text.|Overreach~The words are visible in the captured payload, so no inference about the user is needed.
+A · The operator had permission to run the command.|Supported~Seeing a command sent does not reveal account permissions or the server’s response.|*Overreach~An authorization record would describe privileges. This excerpt only shows a request.
+B · The remote command text is concealed.|Overreach~The transcript explicitly identifies an encrypted SSH payload. The remote command is inside it.|*Supported~SSH encrypts the command data while connection details can remain visible.
+B · The server’s IP address is hidden as well.|*Overreach~The destination address remains visible in the packet header even though SSH protects the payload.|Supported~Encryption here covers command content. The visible destination contradicts the claim.`],
+['Two kinds of protection','2 · 65–90','Nia Brooks · Ticketing lead','A rehearsal kept the booking desk online, but a deleted practice booking stayed missing. The team needs a clear explanation.','File each rehearsal note under the outcome it describes. Watch the two columns fill, then check the distinction.','Compare continuity of live service with retrieval of earlier data. Consider what each mechanism preserves.','You can explain how a system can stay available and still lose a record.',
+`A standby router carries traffic when the main gateway fails.|*Keep service running~A second gateway supplies a live path so clients can keep communicating.|Recover earlier data~The router forwards packets. It stores no previous booking for restoration.
+Staff retrieve a deleted booking from last night’s copy.|Keep service running~The booking desk might already be online. The missing item is a past record.|*Recover earlier data~A separate copy preserves older information that the current database no longer contains.
+A test restores a saved database to an isolated system.|Keep service running~The isolated test is separate from live traffic. It checks whether saved data can be read.|*Recover earlier data~A successful restore gives evidence that the saved copy can be used again.
+A disk mirror serves current bookings after one drive fails.|*Keep service running~Mirroring duplicates current writes. A surviving disk can keep serving the same data.|Recover earlier data~A deletion can be mirrored too. The second disk is not a historical version.`],
+['The captain’s briefing','1 · 16–17, 25–29   /   2 · 51–63, 92–107','Jules Bell · Crew services','The captain has one last request before boarding. Help the crew distinguish the systems behind the gate.','Complete each spoken handoff by choosing the explanation that preserves the speaker’s meaning. Read the assembled message aloud.','Connect device purpose, connectivity, ownership, identity and layered protection.','You can explain how different safeguards work together without treating them as interchangeable.',
+`“The ramp controller is embedded and the connected sensor is IoT.”|Both names describe who owns the equipment.~Ownership belongs to asset records. Neither term says who bought the equipment.|*One describes a built-in job, the other a connection.~A controller performs a dedicated task. A sensor exchanges data over a network. A device may do both.|Both names describe where the records are kept.~Storage location does not tell us what job the device performs or whether it communicates.
+“The phone is personal and enrolled in MDM.”|*BYOD describes ownership and MDM manages settings.~A crew member may own the phone while IT enforces work settings under an enrollment agreement.|BYOD manages settings and MDM describes ownership.~This reverses the roles. Enrollment allows management even on personally owned phones.|BYOD and MDM both describe the radio connection.~Wireless protection concerns the link. These terms concern policy and administration.
+“Our tablet and server authenticate each other.”|One user presents two different forms of proof.~Multiple factors can verify one person. Here two parties each verify a peer.|One server checks two different user accounts.~Counting accounts misses the direction of verification. The tablet also checks the server.|*Each side checks the identity of its peer.~Mutual authentication works in both directions. EAP-TLS can use certificates for both checks.
+“The gate has a lock, restricted accounts and entry records.”|Each safeguard provides the same type of proof.~A lock restricts entry while logs record events. Their purposes differ.|*Different safeguards cover different kinds of failure.~This is defense in depth. Account limits still matter after entry, and logs support later review.|The entry record grants the account its permissions.~A record describes activity. An authorization rule decides what the account may do.`]
+]
+const zoneReasons=[
+['Sharing the records zone would remove the separation the DMZ provides.','The firewall can publish the timetable while limiting connections from its zone into internal networks.','Placement describes network separation. It does not require a crew login for a public schedule.'],
+['An 802.1Q tag identifies which group a frame belongs to as it crosses a shared link.','Logical membership can span more than one switch using a trunk.','A VLAN defines a logical broadcast domain. Confidentiality requires a separate protection such as encryption.'],
+['Address leasing is DHCP’s job. The boundary evaluates traffic between networks.','Packet rules can restrict a network path without establishing a passenger’s identity.','Routing supplies a possible path. A traffic rule determines which communications may use it.'],
+['An address describes a network location. Different people can use the same desk.','Zero Trust avoids automatic trust based on location. Access still depends on identity and authorization.','A cable connects a device. It cannot establish who owns an account.']]
+const activities=jobs.map(([title,src,who,why,task,focus,success,data],k)=>{
+let rows=data.split('\n').map((line,i)=>{let [q,...opts]=line.split('|');return {q,opts:opts.map((o,j)=>{let [a,r]=o.split('~');return {name:a.replace(/^\*/,''),right:a.startsWith('*')||opts.length===1,why:r||zoneReasons[i][j]}})}})
+return {title,src,who,why,task,focus,success,rows,ans:[],checked:false,at:0}})
+
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')
+const screens=['Welcome','Learning objectives','Essential vocabulary','Reporter brief',...activities.slice(0,4).map(a=>a.title),'Translator brief',...activities.slice(4).map(a=>a.title),'Final reflection','Completion checklist','Practitioner bridge']
+let referenceFrom=-1;let pos=0,visited=new Set(),seen=new Set(),openCards=new Set(),notes=['','','',''],checks=[],held='',filter=false
+const idx=()=>pos>=4&&pos<=7?pos-4:pos>=9&&pos<=12?pos-5:-1
+const questions=['In two sentences, explain what the evidence says about access to the passenger list. What can you explain now that you could only name earlier?','Which concept feels strongest? Give a terminal example.','Use a recorded example to explain how two protections differ. What does each contribute?','Which distinction remains unclear? Write one question to take to class.']
+const list=['I reviewed the welcome and learning objectives.','I explored all 26 vocabulary cards.','I submitted the four Reporter records.','I submitted the four Translator handoffs.','I completed my reflection and identified a question for class.']
+const mobile=matchMedia('(max-width:1000px)')
+function sidebar(on,focus=false){
+ document.body.classList.toggle('fold',!on)
+ $('collapse').setAttribute('aria-expanded',String(on));$('expand').setAttribute('aria-expanded',String(on))
+ $('menu').hidden=!on;$('expand').hidden=on
+ $('shade').hidden=!(mobile.matches&&on);$('content').inert=!$('shade').hidden
+ if(focus)$(on?'collapse':'expand').focus({preventScroll:true})
+ if(on)highlight();if(focus)save()
+}
+function highlight(){if(!$('menu').hidden)$(pos<16?'jump'+pos:'lab'+(pos-16))?.scrollIntoView({block:'nearest'})}
+mobile.addEventListener('change',()=>sidebar(!mobile.matches))
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('menu').hidden)sidebar(false,true)})
+function requirements(){return [visited.has(0)&&visited.has(1),seen.size===terms.length,visited.has(3)&&activities.slice(0,4).every(a=>a.checked),visited.has(8)&&activities.slice(4).every(a=>a.checked),notes.every(x=>x.trim())]}
+function done(i){
+ if(i===2)return seen.size===terms.length
+ if(i>=4&&i<=7||i>=9&&i<=12)return activities[i<8?i-4:i-5].checked
+ if(i===13)return notes.every(x=>x.trim())
+ if(i===14)return requirements().every((v,j)=>v&&checks[j])
+ if(i===15)return done(14)&&visited.has(15)
+ return visited.has(i)
+}
+function progress(){
+ const number=screens.filter((_,i)=>done(i)).length
+ $('bar').max=16;$('bar').value=number;$('bar').ariaLabel='Journey progress'
+ $('count').textContent=number+' / 16 · '+Math.round(number/16*100)+'%'
+ screens.forEach((_,i)=>{$('mark'+i).textContent=done(i)?'✓':String(i+1).padStart(2,'0')})
+}
+function route(){
+ const data=[
+ ['EP-42','Shift intake','East pier','Dispatch'],
+ ['EP-42','Scope','Four departments','Work plan'],
+ ['EP-42','Field reference','26 terms','Reference'],
+ ['MAN-042','Privacy review','Records','Assignment'],
+ ['MAN-042','Permission snapshot','Records','Read only'],
+ ['OPS-22','Host events','05:40–05:43','Archive'],
+ ['E-01','Entry audit','Event 712','Archive'],
+ ['REL-4.8','Release checks','Build 4821','Staging'],
+ ['EP-42','Evidence review','East pier','Assignment'],
+ ['FW-01','Network paths','SW-01','Interactive'],
+ ['OPS-22','Session comparison','SW-01','Lab capture'],
+ ['HSRP-20','Gateway continuity','Separate LAN','Replay'],
+ ['EP-42','Crew briefing','05:59 inventory','Draft'],
+ ['EP-42','Analyst notes','Private workspace','Reflection'],
+ ['EP-42','Readiness','Shift record','Checklist'],
+ ['EP-42','Class handoff','Latest checks','Summary'],
+ ['INC-042','Service recovery','Desk 22','Interactive'],
+ ['INC-042','Trace correlation','Desk 22','Archive'],
+ ['MAN-042','Access review','Three roles','Preview only'],
+ ['EP-42','Decision record','Mira · approver','Review']
+ ][pos]
+ $('context').innerHTML=data.map((t,i)=>'<div><small>'+['Record','Workspace','Scope','Mode'][i]+'</small><b>'+t+'</b></div>').join('')
+
+ const groups={0:'Foundation',3:'Reporter · Remember',8:'Translator · Understand',13:'Handoff'}
+ $('links').innerHTML=screens.map((s,i)=>(groups[i]?'<small>'+groups[i]+'</small>':'')+'<button id=jump'+i+' aria-current="'+(pos===i?'step':'false')+'" onclick="go('+i+')"><span id=mark'+i+'></span>'+s+'</button>').join('')
+ refreshMilestones();progress();highlight()
+}
+function go(i){$('confirmReset').hidden=true;dragId=-1;if(i===2&&idx()>=0)referenceFrom=pos;if(i<0||i>=20)return;if(mobile.matches)sidebar(false);pos=i;held='';render();$('page').focus({preventScroll:true});scrollTo(0,0)}
+function advance(){if(ready())go(pos+1)}
+function ready(){return pos===2?seen.size===terms.length:idx()>=0?activities[idx()].checked:pos===13?notes.every(n=>n.trim()):pos===14?done(14):true}
+function sync() {save();progress();if(pos===13&&document.querySelector(".summaryGrid"))document.querySelector(".summaryGrid").outerHTML=summaryStats();if(pos===15)return;$('next').disabled=!ready();if($('skip'))$('skip').hidden=ready();$('msg').textContent=ready()?'':pos===2?'Reveal every term to complete this stop.':pos===13?'Complete all four reflection fields.':pos===14?'Confirm each item to finish.':'Check responses to complete this stop.'}
+// All visual summaries reuse the same data as the detailed records.
+function counts(items){
+ return '<div class=summaryGrid>'+items.map(([name,n,total])=>`<div><small>${name}</small><b>${n} / ${total}</b><progress aria-label="${name}" value="${n}" max="${total}"></progress></div>`).join('')+'</div>'
+}
+function summaryStats(){return counts([['Terms',seen.size,26],['Reporter',activities.slice(0,4).filter(a=>a.checked).length,4],['Translator',activities.slice(4).filter(a=>a.checked).length,4],['Reflections',notes.filter(n=>n.trim()).length,4]])}
+function strip(steps,style='waypoints'){
+ return '<ol class="'+style+'">'+steps.map(([title,copy],i)=>`<li><small>0${i+1}</small><strong>${title}</strong><p>${copy}</p></li>`).join('')+'</ol>'
+}
+function phaseStops(r){
+ const start=r?0:4
+ return '<ol class=phaseRail>'+activities.slice(start,start+4).map((a,i)=>`<li><button onclick="go(${(r?4:9)+i})"><time>${handoffs[start+i][0]} · ${a.checked?'Checked':'Open'}</time>${a.title}<span>${handoffs[start+i][3]}</span></button></li>`).join('')+'</ol>'
+}
+function eventRail(log){
+ return '<ol class=logRail>'+log.map(([stamp,action,context])=>'<li><time>'+stamp+'</time><div><b>'+action+'</b><span>'+context+'</span></div></li>').join('')+'</ol>'
+}
+function conversation(at,i,client,service,flags,len,time){
+ const reverse=i===1
+ return `<div class=flowBox><small>Selected frame · ${[1,2,3,at?48:26][i]} · +${time} s</small>
+ <div class=flowRow><div class=endpoint><small>${reverse?'Destination':'Source'}</small><b>OPS-22</b><span>10.8.4.22 · ${client}</span></div>
+ <div class="direction ${reverse?'reverse':''}"><b>${flags}</b><i></i>${len} B</div>
+ <div class=endpoint><small>${reverse?'Source':'Destination'}</small><b>SW-01</b><span>10.8.4.2 · ${service}</span></div></div></div>`
+}
+function probeHistory(){
+ return '<div class=probeGrid aria-label="Replies received per test window">'+['00','05','16','30'].map((s,i)=>`<div class="${i===stage?'live':''}"><span>05:56:${s}</span><div class="probeBar ${i===1?'zero':''}"><i></i></div><b>${['12 / 12','0 / 4','4 / 4','8 / 8'][i]}</b><span>${i===stage?'Selected':'replies'}</span></div>`).join('')+'</div>'
+}
+function pathSummary(lost,blocked,src,dst){
+ const points=[
+ [['Visitor',src],['FW-01','Outside to DMZ'],['Timetable',dst]],
+ [['Ticket desk',src],['SW-01','VLAN 12 · trunk '+(trunk?'up':'down')],...(!lost?[['FW-01','P20 · '+(blocked?'drop':'permit')]]:[]),...(!blocked&&!lost?[['Crew records',dst]]:[])],
+ [['OPS-22',src],['SW-01',dst+' · local VLAN 4']],
+ [['Visitor',src],['FW-01',dst+' · P99 drop']],
+ [['Ticket desk',src],['SW-01','VLAN 12 · trunk '+(trunk?'up':'down')],...(!lost?[['FW-01','P11 · permit'],['Timetable',dst]]:[])]
+ ][flow]
+ return '<div class=compactMap><small>Selected path · request order</small>'+points.map(([label,ip],i)=>'<div class="pathNode '+(i===points.length-1?'pathEnd':'')+'"><b>'+(i+1)+' · '+label+'</b><span>'+ip+'</span></div>').join('')+'</div>'
+}
+function permissionMatrix(){
+ return '<div class=roleTable>'+roles.map((role,i)=>`<div class=roleLine><label for=role${i}><small>Role</small>${role}</label><select aria-label="${role} permission" id=role${i} onchange="changeRight(${i},this.selectedIndex)">${['No access','Read only','Read and update'].map((label,n)=>'<option '+(rights[i]===n?'selected':'')+'>'+label+'</option>').join('')}</select>${['Read','Update'].map((action,j)=>'<div><small>'+action+'</small><span class="'+(!audit?'waitState':rights[i]>j?'permit':'refuse')+'">'+(!audit?'Untested':rights[i]>j?'Allowed':'Denied')+'</span></div>').join('')}</div>`).join('')+'</div>'
+}
+function signoffRows(){
+ const ranges=[[0,1],[2],[3,4,5,6,7],[8,9,10,11,12],[13]]
+ return list.map((t,i)=>{
+ let missing=ranges[i].filter(j=>!done(j))
+ return `<div class=statusLine><label><input type=checkbox ${missing.length?'disabled':''} ${checks[i]?'checked':''} onchange="checks[${i}]=this.checked;sync()"> ${t}</label>${missing.length?'<button onclick="go('+missing[0]+')">Open '+screens[missing[0]]+' →</button>':'<span class=ready>Ready to confirm</span>'}</div>`
+ }).join('')
+}
+
+function render(){
+if(pos>=16){practitioner();return}
+visited.add(pos);route()
+$('place').textContent=(pos<3?'Foundation':pos<8?'Reporter · Remember':pos<13?'Translator · Understand':'Handoff')+'  /  '+String(pos+1).padStart(2,'0')+' of 16'
+let h='<h1>'+screens[pos]+'</h1>',next='Continue →'
+if(!pos){h=`<div class=hero><div><span class=tag>Network Defense &nbsp; / &nbsp; Prework</span><h1>First<br>Crossing</h1><h2>The east pier reopens at dawn.</h2><p>One ferry. Four departments. A passenger list that must stay private while the timetable stays public.</p><p>You’re Soundline’s new operations trainee. Sol needs a briefing by 06:15. Explain what protects passenger records, what the evidence proves and what still needs attention.</p><div class=row><b>≈ 45 minutes</b> · 8 activities · Offline</div></div>${art}</div>
+<div class=slip><small>05:30 &nbsp; / &nbsp; From Sol Reyes, shift coordinator</small><p>“Mira flagged the passenger list. We need to know who can read it. Be careful about the difference between what could happen and what the records show.”</p></div>
+<h2>Your shift</h2>${strip([['Reporter','Review 26 terms and label four records.'],['Translator','Explain four sets of evidence and write four reflections.'],['Handoff','Confirm the checklist. Bring one question to class.']])}
+<p class=note>Use Journey to jump between stops. A check marks reviewed or submitted work. You can retry without a perfect score. Progress saves in this browser when available.</p><details><summary>Optional practitioner shift · 15–20 minutes</summary>After prework, restore a service, reconstruct traffic, test permissions and defend a decision. Use Progress below for backup and restore.</details>`;next='Review objectives →'}
+if(pos===1)h+=`<p>Follow the passenger list from its owner to the network, then explain what each control protects.</p><div class=grid>${['Name the exposure|Identify assets, weaknesses and threats. Describe how likelihood and impact shape risk.','Read the watch records|Recognize baselines, logs and packet captures. Distinguish policies, standards and device ownership.','Recognize the controls|Identify physical checks, software safeguards and common network services by their purpose.','Explain boundaries|Describe how VLANs, separate public zones and access rules limit different kinds of exposure.','Explain identity|Compare wireless protection, mutual authentication and management of personal or company devices.','Explain continuity|Distinguish availability from recovery and describe how embedded and connected devices support the pier.'].map((x,i)=>`<div class=line><small>0${i+1} / ${i<3?'Remember':'Understand'}</small><h2>${x.split('|')[0]}</h2>${x.split('|')[1]}</div>`).join('')}</div><div class=slip>Source readings · Cisco Network Defense<br>Module 1 — Understanding Defense, pp. 1–33<br>Module 2 — System and Network Defense, pp. 1–113</div>`
+if(pos===2){if(referenceFrom>=0)h+='<button class=primary onclick="go(referenceFrom)">← Return to '+screens[referenceFrom]+'</button>';h+=`<p>Recall a meaning, flip the card and compare it with the pier example. Reveal all 26 once. Flip again to practice.</p><div class=row><b id=seen></b><progress max=26 id=deckBar aria-label='Cards reviewed'></progress><button id=termFilter onclick="filter=!filter;deck()">${filter?'Show all':'Unreviewed only'}</button></div><br><div class=deck id=deck></div>`;next='Reporter brief →'}
+if(pos===3||pos===8){let r=pos===3;h+=`<div class=hero><div><span class=tag>${r?'05:34 · Remember · 12 minutes':'05:55 · Understand · 17 minutes'}</span><h2>${r?'Give the records their names.':'Put the records into words.'}</h2><p>${r?'You are the shift reporter. Records, IT, crew services and ticketing use different labels. A shared vocabulary lets the next shift read their notes without guessing.':'The captain has requested a briefing on the records. Use the findings in your shift record, or open a missing activity through Journey. As shift translator, connect each fact to its meaning.'}</p><p>${r?'Recall what each term names. Look at the object, action or setting in each entry. You can revisit the cards through Journey.':'Compare boundaries and read the evidence literally. Ask what each protection covers and what remains outside its scope.'}</p><p><b>Ready for handoff when</b> ${r?'you can recognize the same term in a new record.':'you can explain why two similar protections have different jobs.'}</p></div><section><small>Shift schedule · Select any stop</small>${phaseStops(r)}</section></div>`;next=r?'Open the register →':'Read the network map →'}
+if(pos===8)h+=logbook();
+if(idx()>=0){let a=activities[idx()];h+=`${brief(idx())}<div id=work></div>`;next=pos===7?'Translator brief →':pos===12?'Reflect →':screens[pos+1]+' →'}
+if(pos===13){h+=`<p>Use your shift record for four short, ungraded answers. Your notes save with your progress.</p>${summaryStats()}${evidenceLink()}${logbook()}${questions.map((q,i)=>`<label><b>${q}</b><textarea oninput="notes[${i}]=this.value;checks[4]=false;sync()">${esc(notes[i])}</textarea></label>`).join('')}`;next='Review checklist →'}
+if(pos===14){h+=summaryStats()+'<p>Review any unfinished stop, then confirm each completed item.</p>'+signoffRows();next='Finish crossing →'}
+if(pos===15){h+=pending()+`<div class=slip><small>${done(15)?'06:15 · Boarding open · Prework complete':'Preview · Work remaining'}</small><p>${done(15)?'“Your briefing separates access from actual use. The folder still needs Mira’s review. We have no evidence here that a visitor copied the list.” — Sol':'This is a preview. Open the unfinished stops above. This record contains only checked findings and your current notes.'}</p></div><div class=grid><div><h2>Reporter → Operator</h2>Recognizing controls prepares you for the lab. In class, you will apply that vocabulary while working with systems.</div><div><h2>Translator → Detective</h2>Explaining evidence prepares you to investigate. In class, you will analyze how several pieces of evidence fit together.</div></div><br><h2>Practitioner shift</h2><p>Restore the service, reconstruct the request, test access and defend a decision. This optional extension is scored separately.</p><div class=port>${stages.map((t,i)=>'<p>'+(milestones()[i]?'✓ Verified':'○ Open')+' · '+t+'</p>').join('')}${signedOK()?'<b>Handoff · '+findings[verdict][0]+'</b><p>Exhibits · '+justified.map(i=>exhibits[i][0]).join(' · ')+'</p>':''}<button class=primary onclick="practice()">Open incident INC-042 →</button></div><br><br><h2>Your class handoff</h2>${summaryStats()}<button class=primary onclick="window.print()">Print / Save PDF</button>${questions.map((q,i)=>'<div class=box><b>'+q+'</b><pre>'+(esc(notes[i])||'Awaiting reflection')+'</pre></div>').join('')}${logbook(true)}${audit?'<div class=port><b>MAN-042 · Simulated proposal</b><p>'+esc(audit)+'</p>'+roles.map((r,i)=>r+' — '+['No access','Read only','Read and update'][rights[i]]).join('<br>')+'</div>':''}<h2>Review by activity</h2>${activities.map((a,i)=>`<div class=line><b>${a.title}</b> · ${a.checked?score(a)+' of 4 aligned on latest check':'Awaiting submission'} &nbsp; <button onclick="go(${i<4?4+i:5+i})">Review</button></div>`).join('')}`}
+$('page').innerHTML=h+`<div class="row actions">${pos?'<button onclick="go(pos-1)">← Back</button>':'<small>Lessons 1251.1 & 125.2</small>'}<span id=msg role=status></span>${pos<15&&!ready()?'<button id=skip onclick="go(pos+1)">Skip ahead →</button>':''}${pos<15?'<button class=primary id=next onclick="advance()">'+next+'</button>':''}</div>`
+if(pos===2)deck();if(idx()>=0)work();sync()}
+function deck(){$('deckBar').value=seen.size;$('seen').textContent=seen.size+' / 26 reviewed';$('termFilter').textContent=filter?'Show all terms':'Unreviewed only';$('deck').innerHTML=terms.map((t,i)=>filter&&seen.has(i)?'':`<button id=c${i} class=card onclick="flip(${i})"></button>`).join('')||'All reviewed. Use Show all terms to practice again.';terms.forEach((_,i)=>paint(i))}
+function paint(i){let b=$('c'+i);if(!b)return;let [t,m,e]=terms[i],on=openCards.has(i);b.className='card'+(on?' back':'');b.setAttribute('aria-expanded',on);b.innerHTML=`<small>${i+1} / 26 · ${seen.has(i)?'✓ Reviewed':'Recall'}</small><strong>${t}</strong>${on?m+'<br><br>'+e+'<br><small>↶ Flip back</small>':'What does this mean?<br><small>↻ Flip to reveal</small>'}`}
+function flip(i){seen.add(i);if(openCards.has(i))openCards.delete(i);else openCards.add(i);paint(i);$('deckBar').value=seen.size;$('seen').textContent=seen.size+' / 26 reviewed';sync()}
+
+// Interaction and review
+const truth=r=>r.opts.find(o=>o.right)
+const protocolNames=['DYNAMIC HOST CONFIGURATION PROTOCOL','DOMAIN NAME SYSTEM','NETWORK TIME PROTOCOL','SECURE SHELL']
+const correct=(a,i)=>{const v=String(a.ans[i]||'').trim().toUpperCase();return v===truth(a.rows[i]).name.toUpperCase()||(a===activities[1]&&v===protocolNames[i])}
+const score=a=>a.rows.filter((r,i)=>correct(a,i)).length
+const current=()=>activities[idx()]
+function choose(i,v){let a=current();a.ans[i]=v;work()}
+function show(i){frame=3;current().at=i;if(idx()===5)observe();work()}
+function assign(i){if(!held)return;let a=current(),j=a.ans.indexOf(held);if(j>=0)a.ans[j]='';a.ans[i]=held;held='';work()}
+function options(r,i){let a=current();return '<div class=row>'+r.opts.map((o,j)=>`<button aria-pressed="${a.ans[i]===o.name}" onclick="choose(${i},current().rows[${i}].opts[${j}].name)">${o.name}</button>`).join('')+'</div>'}
+const field=[
+'The manifest has a lifecycle. Staff inventory and classify it, name an owner, maintain a standard configuration and eventually dispose of it securely. Limiting access reduces exposure. Different layers add protection if one fails. Simple rules are easier to maintain. Hiding a server banner alone cannot enforce access.',
+'An approved configuration is a baseline. Logs record selected events. A packet capture shows network exchanges. Collection, storage, review and disposal all matter. Compare the source of a record before relying on it.',
+'Policy sets expectations. Standards give consistent requirements. Procedures describe steps, while regulations impose external obligations. A BYOD policy can require updates and screen locks. MDM helps enforce them. At a door, a guard can check an escort record while a camera records entry.',
+'Development builds the change, testing checks behavior, staging rehearses deployment and production serves real users. Version history tracks changes. OWASP organizes application security risks. A trusted hash comparison can reveal file changes but cannot replace testing.',
+'A switch groups local traffic. An 802.1Q trunk can carry several VLANs. A router can connect them and rules can limit that path. The public timetable belongs in a separate zone. Traffic between internal workloads is often called east–west. Traffic crossing the perimeter is north–south.',
+'DHCP leases settings. DNSSEC signs DNS data for validation. ICMP carries diagnostics such as ping. RIP uses hop count for routing. SNMP monitors devices. SNMPv3 authPriv provides authentication and encryption. HTTPS and FTPS use TLS. S/MIME can sign or encrypt a message. None of these names alone establishes a user’s job permissions.',
+'Five nines means about 5¼ minutes of downtime per year. N+1 adds one spare unit beyond required capacity. Spanning Tree prevents switching loops on redundant paths. Backup power, cooling and alternate sites address other dependencies. An available service and a recoverable record are separate outcomes.',
+'A registration server can connect gate sensors to a monitoring service. A VoIP phone carries voice over an IP network. Specialized controllers can affect physical operations. A decoy service instead draws attention to unexpected activity. Each device has a distinct purpose and owner.']
+// Read-only training records and deterministic, isolated replay controls.
+const panel=(title,body,stamp='SIMULATED')=>'<div class=console><div class=instrument>'+title+'<small>'+stamp+'</small></div>'+body+'</div>'
+const meters=items=>'<div class=meter>'+items.map(([label,value,state])=>'<div><small>'+label+'</small><b class="'+(state||'')+'">'+value+'</b></div>').join('')+'</div>'
+const table=(headers,records,active=-1)=>'<div class="readout stackable" tabindex=0><table><thead><tr>'+headers.map(t=>'<th scope=col>'+t+'</th>').join('')+'</tr></thead><tbody>'+records.map((r,i)=>'<tr class="'+(i===active?'active':'')+'">'+r.map((v,j)=>'<td data-label="'+headers[j]+'"><span>'+v+'</span></td>').join('')+'</tr>').join('')+'</tbody></table></div>'
+const rack={
+0:()=>panel('ASSET REGISTER  /  EAST PIER',meters([['ID','MAN-042'],['Owner','Records'],['Class','Restricted'],['Review','Open','down']])+table(['Object','Group','Permission'],[['Boarding list','Records','Modify'],['Boarding list','All employees','Read'],['Public schedule','Visitors','Read']])),
+1:()=>panel('EVENT VIEW  /  OPS-22',meters([['Interface','Ethernet 0'],['Local address','10.8.4.22/24'],['Gateway','10.8.4.1'],['Link','● UP','up']])+table(['Local time','Transport','Peer','Decoded observation'],[['05:40:03','UDP 67 → 68','10.8.4.5','ACK · lease 28,800 s (8 h)'],['05:41:10','UDP 53 → 53010','10.8.4.6','A · timetable.example → 192.0.2.16'],['05:42:17','UDP 123 → 51124','10.8.4.7','Server mode · stratum 2'],['05:43:02','TCP 52110 → 22','10.8.4.2','Encrypted shell · established']])+'<section>Historical host events · peer is the remote endpoint. Ports are shown from sender to receiver. Rows 1–3 show replies. Row 4 shows the client connection.</section>'),
+2:()=>panel('EAST GATE  /  ACCESS EVENTS',meters([['Reader','E-01'],['Event group','712'],['Time zone','Pier local']])+eventRail([['05:44:10','Card presented','Badge recognized'],['05:44:12','Fingerprint sampled','Match recorded'],['05:44:13','Access policy evaluated','Entry granted']])+'<section>One employee · the phone and wireless systems keep separate logs.</section>'),
+3:()=>panel('TICKETING  /  RELEASE 4.8',meters([['Build','4821'],['Target','Preproduction'],['Release','Pending','down']])+table(['Test','Observed result'],[['Refund · agent account','403 Forbidden'],['Passenger count · −1','422 Unprocessable Content'],['SHA-256 · trusted release manifest','Match · 32 bytes compared']])+'<section>Application log and build verification excerpts. The manifest was verified separately. A matching digest establishes byte equality to practical confidence, not that the release is safe.</section>'),
+7:()=>panel('DEVICE REGISTRY  /  PIER EAST',table(['ID','Function','Interface','Last observation'],[['RAMP-1','Embedded controller','Local bus','Ready'],['DOOR-3','Contact sensor','IoT VLAN 44','Closed'],['TAB-8','Crew tablet','Wi-Fi · EAP-TLS','Certificate checks passed'],['BYOD-2','Personal phone','MDM agent','Screen lock enforced']])+'<section>05:59 · Inventory snapshot. Device enrollment and network authentication are separate records.</section>')
+}
+let trunk=1,flow=0, restricted=true,stage=0,frame=3
+const flows=[
+['Visitor → schedule','198.51.100.25','192.0.2.16',443,'Outside → DMZ','P10','Public HTTPS is explicitly published. The firewall forwards this new connection to the timetable service.'],
+['Desk → records','10.8.12.22','10.8.30.10',443,'Ticketing → Records','P20','The desk has a route but lacks a business requirement to reach the records service.'],
+['Operations → switch','10.8.4.22','10.8.4.2',22,'Management VLAN 4','Local','Both endpoints use the same /24 subnet. The switch terminates this connection on its local management interface. The switch management policy accepts SSH from OPS-22.'],
+['Visitor → edge','198.51.100.25','203.0.113.2',22,'Outside → Edge','P99','This destination is the public edge interface, not the switch. No address translation or management service publishes the internal switch.'],
+['Desk → schedule','10.8.12.22','192.0.2.16',443,'Ticketing → DMZ','P11','P11 permits this desk subnet to reach the timetable over HTTPS. P20 covers a different destination.']]
+function retain(root){
+ const a=document.activeElement,inside=root.contains(a),id=inside&&a.id,action=inside&&a.getAttribute('onclick')
+ const details=Array.from(root.querySelectorAll('details'),d=>[d.querySelector('summary')?.textContent,d.open])
+ const x=root.querySelector('.diagram')?.scrollLeft
+ return ()=>{
+ root.querySelectorAll('details').forEach(d=>{let t=details.find(r=>r[0]===d.querySelector('summary')?.textContent);if(t)d.open=t[1]})
+ const graph=root.querySelector('.diagram');if(graph&&x)graph.scrollLeft=x
+ const b=id?$(id):action&&Array.from(root.querySelectorAll('[onclick]')).find(e=>e.getAttribute('onclick')===action)
+ if(b&&!b.disabled)b.focus({preventScroll:true})
+ }}
+function instrument(name,v){
+ if((name==='trunk'&&trunk!==v)||(name==='policy'&&restricted!==!!v))changed()
+ if(name==='flow')flow=v
+ if(name==='policy'){restricted=!!v;if(flow!==4)flow=1}
+ if(name==='trunk')trunk=v
+ if(name==='stage')stage=v
+ if(name==='frame')frame=v
+ if(pos===16){refreshNetwork();return}
+ const resume=retain($("instrument"));observe();const keepPackets=$('packetList')&&$('packetList').open,keepDetail=$('pathDetail')&&$('pathDetail').open;const host=$('instrument');host.innerHTML=devices(idx(),current().at);if($('pathDetail'))$('pathDetail').open=keepDetail||name==='policy'||name==='trunk';if($('packetList'))$('packetList').open=keepPackets;if(document.querySelector){let journal=document.querySelector('details.journal');if(journal){let opened=journal.open;journal.outerHTML=logbook();document.querySelector('details.journal').open=opened}}
+ if(idx()===4)refreshLab();else save()
+ resume();if($("pathDetail")&&(name==="policy"||name==="trunk"))$("pathDetail").open=true
+}
+function tabs(name,labels,value){return '<div class="'+(labels.length===4?'controls':'row')+'">'+labels.map((s,i)=>`<button id="${name+i}" aria-pressed="${i===value}" onclick="instrument('${name}',${i})">${s}</button>`).join('')+'</div>'}
+function inspectZone(id){show(id);jumpTo('answers')}
+function topology(at){
+ let [label,src,dst,port,path,rule,reason]=flows[flow],blocked=flow===3||flow===1&&restricted
+ const lost=(flow===1||flow===4)&&!trunk
+ if(lost){rule='Unreached';path='VLAN 12 → uplink down'}
+ const node=(x,y,title,ip,type,id)=>`<g transform="translate(${x} ${y})" class="${id===at?'selected':''} ${id!=null&&pos===9&&!current().checked?'hot':''}" ${id!=null&&pos===9&&!current().checked?'role="button" tabindex="0" aria-label="Explain '+title+'" onclick="inspectZone('+id+')" onkeydown="if(event.key===&quot;Enter&quot;||event.key===&quot; &quot;){event.preventDefault();inspectZone('+id+');}"':''}><rect width="192" height="66" rx="6" fill="#164657" stroke="#659da7"/><text x="10" y="23">${title}</text><text class="sub" x="10" y="48">${ip}</text>${type==='switch'?'<path stroke="#7befce" stroke-width="7" stroke-dasharray="5 3" d="M135 19h47"/>':type==='fw'?'<path stroke="#ffbc72" stroke-width="6" stroke-dasharray="12 2" d="M143 15h40M136 23h46"/>':'<circle cx="178" cy="17" r="4" fill="#84e6bf"/>'}</g>`
+ let track=['M210 52H539','M115 375V280H635V375','M375 355V281','M210 52H279','M115 355V248H375V52H539'][flow]
+ if(flow===1&&restricted)track='M115 355V248H375V85'
+ if(flow===1&&!restricted)track='M115 355V248H370V85H380V248H635V355'
+ if(lost)track='M115 355V248H279'
+ const result=lost?'Gateway unresolved':blocked?'No SYN-ACK':flow===2?'SSH negotiation':flow===1?'401 Unauthorized':'200 OK'
+ const trace=lost?[['01','ARP','Who has 10.8.12.1? Tell 10.8.12.22'],['02','SW-01','VLAN 12 broadcast cannot reach FW-01'],['03','Client','ARP unresolved · no TCP segment sent']]:[
+ ['01','ARP',flow===2?'OPS-22 resolves the local switch IP directly':flow===1||flow===4?'Desk resolves gateway 10.8.12.1 on VLAN 12':'Visitor resolves its upstream gateway · routed transit omitted'],
+ ['02','TCP',src+':51024 → '+dst+':'+port+' · SYN'],
+ ['03',rule,blocked?'Silent drop':flow===2?'Local switch management plane':'Stateful permit'],
+ ...(blocked?[['04','Client','SYN retries · connection timeout']]:[['04','TCP','Server SYN-ACK → client ACK'],['05',flow===2?'SSH-2':'TLS 1.3',flow===2?'Version exchange · authentication pending':'Handshake complete · certificate validated'],...(flow===2?[]:[['06','Endpoint',flow===1?'GET /records without credentials · 401 · WWW-Authenticate: Bearer':'GET /timetable · 200 OK']])])]
+ return panel('NETMAP  /  EAST PIER',`<section>${tabs('flow',flows.map(f=>f[0]),flow)}<p>Amber traces the selected request. Dashed red marks a failed link. On a narrow screen, scroll the drawing sideways.</p></section>
+ ${pathSummary(lost,blocked,src,dst)}<div class='readout diagram' tabindex=0><svg viewBox="0 0 750 434" role="group" aria-label="Public visitor connects to a firewall with a separate DMZ. A tagged trunk links the firewall to a switch serving ticketing, operations and records.">
+ <path class="edge" d="M210 52H539M375 85V215M279 248H115V355M471 248H635V355M375 281V355"/>
+ ${trunk?'':'<path d="M375 85V215" stroke="#ff826f" stroke-width="6" stroke-dasharray="8 5"/>'}
+ <path class="route" d="${track}"/>
+ ${node(19,19,'Visitor','198.51.100.25')}${node(279,19,'FW-01','WAN 203.0.113.2','fw',2)}${node(539,19,'Timetable','DMZ 192.0.2.16','web',0)}
+ <text x="392" y="123">802.1Q · ${trunk?"UP":"DOWN"}</text><text x="392" y="144" class="sub">VLAN 4 / 12 / 30 / 44</text><text x="392" y="166" class="sub">${trunk?"FW-01 routes between VLANs":"Inter-VLAN path unavailable"}</text>
+ ${node(279,215,'SW-01','Mgmt 10.8.4.2','switch')}${node(19,355,'Ticket desk','10.8.12.22 /24','host',1)}${node(279,355,'OPS-22','10.8.4.22 /24')}${node(539,355,'Crew records','10.8.30.10 /24','host',3)}
+ <text x="127" y="322">VLAN 12</text><text x="386" y="322">VLAN 4</text><text x="645" y="322">VLAN 30</text></svg></div>
+ <details class=cli id=pathDetail ${pos===16?'open':''}><summary>Interface details, rules and traffic timeline</summary><section><small>SW-01 · Gi0/1 to FW-01 · simulated link</small>${tabs('trunk',['Link down','Link up'],trunk)}
+ <p>Each replay starts with a new connection and an empty client ARP cache. An uplink failure leaves local switching and the separate DMZ path intact.</p>
+ <details class=cli><summary>SW-01 · Interface status and switch ports</summary>${portView()}<pre tabindex=0>SW-01# show interfaces status
+Port     Name          Status        Vlan       Duplex  Speed  Type
+Gi0/1    FW-01         ${trunk?'connected     trunk      a-full  a-1000':'notconnect    1            auto    auto'}  10/100/1000BaseTX
+Gi0/2    Ticket-22     connected     12         a-full  a-1000  10/100/1000BaseTX
+Gi0/3    OPS-22        connected     4          a-full  a-1000  10/100/1000BaseTX
+Gi0/4    Records       connected     30         a-full  a-1000  10/100/1000BaseTX
+SW-01# show interfaces Gi0/1 switchport
+Name: Gi0/1
+Switchport: Enabled
+Administrative Mode: trunk
+Operational Mode: ${trunk?'trunk':'down'}
+Administrative Trunking Encapsulation: dot1q
+Trunking Native Mode VLAN: 1 (default)
+Trunking VLANs Enabled: 4,12,30,44</pre><p>Selected Cisco IOS-style fields. The down-state VLAN column can vary by platform. The configured mode remains trunk when the physical link fails.</p></details></section>
+ ${table(['Rule','Source','Destination','TCP','Decision'],[['P10','Outside','192.0.2.16','443','Permit'],['P11','10.8.12.0/24','192.0.2.16','443','Permit'],['P20','10.8.12.0/24','10.8.30.10','443',restricted?'Drop':'Permit'],['P99','Any other new flow','Edge or transit','Any','Drop']],lost?-1:[0,2,-1,3,1][flow])}
+ <section><small>P20 · selects the desk → records path</small>${tabs('policy',['Permit HTTPS','Deny HTTPS'],Number(restricted))}</section>
+ ${meters([['Path',path],['Policy',rule],['New request',lost?'■ NO LINK':blocked?'■ DENY':flow===2?'● LOCAL':'● ALLOW',blocked||lost?'down':'up'],['Client result',result]])}
+ ${table(['Step','Layer / source','Connection timeline'],trace)}
+ <section aria-live="polite"><p class=explain>${pos===9&&!current().checked?'Compare the source and destination addresses with the network drawing. Locate the first device that handles the request.':lost?'The desk cannot resolve its gateway. No firewall rule is evaluated for this attempt. Restore the trunk and repeat the request.':flow===1?(restricted?reason+' P20 silently drops the SYN. The client receives no reply and eventually times out.':'P20 now permits the TCP connection. The service accepts HTTPS but still requires an authorized account. No records are disclosed by this rule alone.'):reason}</p>
+ <small>Lab assumptions</small><p>The timeline combines host, firewall and application logs. HTTP status codes come from the endpoint after decryption. Rules shown cover these TCP examples only. Established replies are statefully permitted. Internal /24 gateways end in .1. All external IPs are documentation examples. A transit router at 203.0.113.1 routes the DMZ prefix to FW-01 without NAT. The outside link uses 203.0.113.0/29 and the routed DMZ uses 192.0.2.0/24.</p></section></details>`)
+}
+function capture(at){
+ const remote='10.8.4.2',local='10.8.4.22',client=at?52110:52109,service=at?22:23
+ const packets=[['0.000',local,remote,client,service,'SYN',0],['0.002',remote,local,service,client,'SYN, ACK',0],['0.003',local,remote,client,service,'ACK',0],[at?'2.210':'1.830',local,remote,client,service,'PSH, ACK',at?64:12]]
+ const [time,s,d,sp,dp,flags,len]=packets[frame]
+ return panel('PACKET INSPECTOR  /  '+(at?'SSH-2':'TELNET'),conversation(at,frame,client,service,flags,len,time)+`<section>${tabs('frame',['SYN','SYN + ACK','ACK','Command data'],frame)}<p>Lab replay · same command on both sessions. Production uses SSH only.</p></section><details class=cli id=packetList><summary>Packet list · four selected frames</summary><p>Times are relative to the first SYN. Bytes count TCP payload only. Frames between the handshake and command include protocol negotiation and login. The payload boundary is known from this controlled replay.</p>`+table(['Frame','Elapsed (s)','Source','Destination','TCP','Flags','Payload (B)'],packets.map(([t,x,y,p,q,f,l],i)=>[[1,2,3,at?48:26][i],t,x,y,p+' → '+q,f,l]),frame)+
+ `</details>
+ <section aria-live="polite"><pre>IPv4   ${s} → ${d}
+TCP    ${flags}   ${['Seq=0','Seq=0 Ack=1','Seq=1 Ack=1','Established session'][frame]}
+${frame<3?'No application data in this segment. Sequence numbers are relative. A SYN consumes one sequence number.':at?'Session metadata from the lab endpoint · SSH-2 after NEWKEYS · AES-128-CTR + HMAC-SHA2-256\nEncrypted packet (32 B) + authentication tag (32 B)\nEndpoint correlation identifies the command. Packet size alone cannot.\nSimulated ciphertext preview   6a 85 3c f0 98 b4 35 d3 …':'Telnet · replays a line in one segment\n73 68 6f 77 20 63 6c 6f 63 6b 0d 0a\nshow clock [CR][LF]'}</pre><p class=explain>${!activities[5].checked?'Use the address fields and data bytes to judge each claim. A claim that exceeds the recorded evidence is an overreach.':['The client requests a TCP connection. A port number alone cannot prove encryption.','The server acknowledges the request. Application authentication has not occurred.','The client acknowledges the server. A TCP connection alone says nothing about account privileges.',at?'The TCP/IP headers remain visible. The capture alone cannot reveal the words typed or confirm whether the command succeeded.':'This excerpt carries a readable command. No server output is included.'][frame]}</p></section>`,'TRAINING TRACE')
+}
+function resilience(){
+ let [time,a,b,status,desc]=[
+ ['05:56:00','Active','Standby','12 / 12','R1 answers for the virtual gateway. R2 receives periodic hello messages.'],
+ ['05:56:05','Offline','Standby','0 / 4','R1 lost power at 05:56:01 after its last hello at 05:56:00. R2 is still within the hold interval. The remote host is unreachable from this client.'],
+ ['05:56:16','Offline','Active','4 / 4','The hold interval has expired. R2 has taken over the virtual address and MAC. The switch has learned the new path. New ICMP probes receive replies. The application has not been tested.'],
+ ['05:56:30','Standby','Active','8 / 8','R1 rejoined at 05:56:20. With preemption disabled, R2 remains active. Gateway recovery cannot restore a deleted booking.']
+ ][stage]
+ return panel('AVAILABILITY  /  REHEARSAL B',`<section>Gateway group 20 · separate network · choose a test window.${probeHistory()}${tabs('stage',['Normal','R1 fails','After failover','R1 returns'],stage)}</section>`+
+ meters([['Local time',time],['Virtual gateway','10.20.0.1'],['Probe replies',status,stage===1?'down':'up']])+table(['Device','Interface','Address','HSRP state'],[['R1','Gi0/0','10.20.0.2',a],['R2','Gi0/0','10.20.0.3',b]])+
+ ` <details class=cli><summary>Router console · R2</summary><p>HSRPv1 group 20 · 3 s hello / 10 s hold · no preemption. Virtual MAC 0000.0c07.ac14. Both routers share the client LAN and can route to the remote subnet.</p><pre class=clip tabindex=0>R2# show standby brief
+Interface   Grp  Pri  P  State    Active       Standby     Virtual IP
+Gi0/0       20   100     ${stage<2?'Standby  10.20.0.2    local       ':stage===2?'Active   local        unknown     ':'Active   local        10.20.0.2   '}10.20.0.1</pre><p>R1 priority 110 · R2 priority 100. Blank P indicates no preemption. During detection, R2 still lists R1 until its hold timer expires.</p></details>
+<section aria-live="polite"><small>Client terminal · Windows · 10.20.0.25/24</small><pre>C:\\&gt; ping -w 500 -n ${status.split(' / ')[1]} 10.21.0.8
+${stage===1?'Request timed out.':'Reply from 10.21.0.8: bytes=32 time=2ms TTL=63'}</pre><p>Each timestamp marks the end of a separate probe window. One representative line is shown. The 12-probe baseline ends before power loss. Later probes use the same virtual IP. Failover timing can vary. The remote host starts with TTL 64 and is one router away. ICMP replies establish reachability only.</p><p class=explain>${desc}</p></section>`,'HSRP REPLAY')
+}
+function devices(k,at){return k===4?topology(at):k===5?capture(at):k===6?resilience():rack[k]()}
+
+// One case record across the entire morning. Findings come from reviewed
+// evidence. A learner's choices and corrections remain distinct from the findings.
+const handoffs=[
+['05:34','Mira needs a common vocabulary for a concern about passenger privacy. Start with the list she sent.','Read the register. Choose one label for each of the four statements below it.','MAN-042','The All employees group has read access to MAN-042. The record shows broad access, but it does not establish that a visitor copied the list.','Sol needs to distinguish records of network activity from evidence of someone opening the list.'],
+['05:40','Sol collected events from the operations desk during the privacy review. He needs their protocol names before comparing them with gate records.','Read the four timestamped entries. Type one protocol abbreviation per line. Open the abbreviation bank if needed.','OPS-22','The desk received an address, resolved the timetable name, synchronized its clock and opened a secure shell. None of those events records a passenger file being read.','Jules has a second timeline from the entry gate. What does a door check establish?'],
+['05:44','Jules wants to separate an employee entering the building from someone signing in to the booking system.','Open the four passes. Stamp exactly two that describe identity or possession checks at the gate. Leave the other two blank.','Gate E-01','The badge and fingerprint belong to one physical entry. Entry does not establish permission to use the booking application.','Nia has a release report that shows where application permissions are checked.'],
+['05:49','Nia rehearsed the ticketing release. Her report distinguishes who can approve refunds from what data the form accepts.','Drag a label onto a description or select a label and then its destination. Place all four. To move one, select it again and choose a new destination.','Build 4821','The agent received a refund denial during staging. The file comparison and passenger-count test answer separate questions. The rehearsal does not certify the live manifest permissions.','The captain wants to understand how the public schedule and private records share the same pier.'],
+['05:55','Mira maps the restricted list to Crew records. A ticket desk needs the public schedule, while access to the list remains a separate question.','Select a highlighted device on the map or use the location buttons below. Explain all four boundaries.','East pier map','The scheduling service sits in the DMZ. Routing, traffic policy and account permissions have separate jobs. A blocked route cannot correct an overly broad folder permission.','Sol wants to show what an observer could read during the operations desk’s remote session.'],
+['05:57','Sol reproduced the operations desk connection in an isolated lab. Two recordings show one task carried over two protocols.','Start with Command data. Classify two claims under A, then open B and classify two more. The other frame buttons let you inspect the handshake.','SW-01 replay','The Telnet command is readable. The SSH capture still shows addresses. Neither trace by itself establishes command authorization or access to the manifest.','Nia has a different concern. If a path returns after a failure, do missing records return too?'],
+['06:00','Nia sent a replay from a separate rehearsal network. Compare what came back after the gateway failure with what happened to a deleted practice booking.','Drag each note into an outcome box or select the outcome under the note. The two lists update as you work. Use the replay to compare gateway states if helpful.','Rehearsal B','A standby gateway restored a path in the rehearsal. Recovering a missing booking requires an earlier copy. The rehearsal did not change the East Pier network.','The captain needs a short explanation of the protections that still matter when the pier is online.'],
+['06:05','Jules is assembling the captain’s briefing. Connect the gate, personal devices, certificates and account checks to the passenger privacy concern.','Complete each of four crew statements. Read the combined explanation before checking. In the optional extension you can test permissions as each employee.','Captain’s brief','A door check, a managed phone and a protected connection each establish different facts. A proposed change still needs Mira’s approval.','Bring the unresolved permission question and your strongest example to class.']
+]
+const replay=new Map()
+function observe(){
+ const k=idx()
+ if(k===4){
+ let result=flow===1?(!trunk?'Gateway unresolved before policy evaluation':restricted?'P20 dropped the connection request':'P20 allowed HTTPS. The application returned 401 without credentials'):['Public timetable returned HTTP 200','','Local SSH negotiation began','Edge blocked the request',trunk?'P11 allowed HTTPS · timetable returned 200':'Gateway unresolved before P11'][flow]
+ let label=flows[flow][0]+' · trunk '+(trunk?'up':'down')+(flow===1?' · P20 '+(restricted?'deny':'permit'):'')
+ replay.delete(label);replay.set(label,[k,result])
+ }else if(k===5){
+ const ssh=current().at===2
+ replay.set((ssh?'SSH':'Telnet')+' · '+['SYN','SYN + ACK','ACK','Command data'][frame],[k,frame===3?(ssh?'64 bytes of protected session data. IP addresses visible.':'12 bytes including the command and line ending.'):['The client requested a connection.','The server acknowledged the request.','The client completed the TCP handshake.'][frame]])
+ }else if(k===6)replay.set('Gateway · '+['normal','R1 offline','failover','R1 returns'][stage],[k,['R1 active, 12 of 12 replies.','Hold timer running, 0 of 4 replies.','R2 active, 4 of 4 replies.','R2 remains active, 8 of 8 replies.'][stage]])
+}
+function logbook(expand=false){
+ const entries=activities.map((a,i)=>{
+ if(!a.checked)return ''
+ let data=handoffs[i],miss=a.rows.filter((r,j)=>!correct(a,j)).map(r=>truth(r).name)
+ let observed=Array.from(replay).filter(([,v])=>v[0]===i).map(([key,v])=>'<li><b>'+esc(key)+'</b> — '+esc(v[1])+'</li>').join('')
+ return '<article><b>'+data[0]+' · '+data[3]+'</b><p>'+data[4]+'</p>'+(observed?'<small>Simulated observations</small><ul>'+observed+'</ul>':'')+(miss.length?'<p class=repair>Review the corrected responses — '+miss.join(' · ')+'</p>':'')+'<button onclick="go('+(i<4?4+i:5+i)+')">Review '+a.title+'</button></article>'
+ }).join('')
+ const heading='Shift record · '+activities.filter(a=>a.checked).length+' of 8 findings'
+ const body=(ticket?'<article><b>INC-042 · Latest rehearsal</b><p>'+esc(decision||'Awaiting verification')+'</p>'+['Gateway','Schedule','Records'].map((t,i)=>t+' — '+esc(results[i]||'Untested')).join(' · ')+'</article>':'')+(entries||'<p>Check an activity to add a verified finding here. You can return to any unfinished stop through Journey.</p>')
+ return expand?'<section class=journal><h2>'+heading+'</h2>'+body+'</section>':'<details class=journal><summary>'+heading+'</summary>'+body+'</details>'
+}
+function pending(){
+ const items=screens.slice(0,15).map((s,i)=>done(i)?'':'<button onclick="go('+i+')">'+s+' →</button>').join('')
+ return items?'<section class=box><h3>Still to finish</h3><div class=row>'+items+'</div></section>':''
+}
+function brief(k){
+ const a=activities[k],d=handoffs[k],prev=activities[k-1]
+ const context=!k?'Case EP-42 · Opening shift':prev.checked?'From '+handoffs[k-1][3]+' · '+handoffs[k-1][4]:'You can start here. The previous stop is still open. <button onclick="go('+(k<4?k+3:k===4?7:k+4)+')">Open '+prev.title+'</button>'
+ return `<span class=tag>${d[0]} · ${a.who} · ${k+1} of 8</span><p class=carry>${context}</p>
+ <section class=brief><div><b>Why</b>${d[1]}</div><div><b>Your task</b>${d[2]}</div><div><b>Focus</b>${a.focus}</div><div><b>Success</b>${a.success}</div></section>
+ <div class="row tools"><button onclick="jumpTo('${a.checked?'review':'answers'}')">${a.checked?'Read review':'Go to responses'} ↓</button><button onclick="go(2)">Vocabulary</button><span class=note>${a.checked?'Checked · review or retry':'Complete four responses, then choose Check responses.'}</span></div>
+ ${k===7?evidenceLink():''}${logbook()}`
+}
+function jumpTo(id){let el=$(id);if(el){el.focus({preventScroll:true});el.scrollIntoView({block:'start'})}}
+function tally(){save();
+ const k=idx();if(k<0||current().checked||!$('tally'))return
+ const n=current().ans.filter(v=>k===2?v==='Mark':String(v||'').trim()).length
+ $('tally').textContent=k===2?n+' of 2 passes stamped':n+' of 4 responses entered'
+ if($('warn'))$('warn').textContent=''
+}
+function evidenceLink(){
+ const observations=Array.from(replay).filter(([,v])=>activities[v[0]].checked)
+ if(!observations.length)return ''
+ const last=observations[observations.length-1]
+ return '<p class=carry><b>From your replay</b> · '+esc(last[0])+' — '+esc(last[1][1])+' <button onclick="go('+(last[1][0]+5)+')">Reopen evidence</button></p>'
+}
+function anchor(k){return '<div id=answers tabindex=-1 class=anchor><h2>'+['Label the register','Name each protocol','Stamp the entry passes','Restore four labels','Explain four boundaries','Compare two recordings','Sort the rehearsal notes','Complete the briefing'][k]+'</h2><span class=note>'+['Use each dropdown to label the entry.','Enter the protocol abbreviation. Full protocol names are accepted.','Leave the two unrelated passes unstamped.','Select a label before choosing a destination.','Choose one explanation per location. Answered locations remain editable.','Use both tabs. Each recording has two claims.','Choose one outcome for each note.','Select the matching explanation for each speaker.'][k]+'</span></div>'}
+
+// The evidence and transfer cues stay hidden until a complete submission.
+const coaching=`The list names everyone aboard.|A manifest is the record used to account for passengers. Classify the thing that would be lost or exposed before naming the danger.
+The group is All employees. The permission is Read.|A permission grants an ability. It cannot establish whether anyone used that ability. Look for a file-access event before claiming someone read a name.
+The visitor might photograph the page.|Separate the condition that made the act possible from the act itself. A camera event might corroborate an incident. The word “might” leaves it unconfirmed.
+Frequent exposure and serious loss describe two dimensions.|Frequency suggests likelihood. Severity describes impact. A risk statement needs both, even when the team has no exact probability.
+The desk acquired 10.8.4.22 for 28,800 seconds.|Dynamic Host Configuration Protocol leases settings. A lease is temporary, here eight hours. The gateway is the next router for traffic leaving this subnet. A lease grants no file privileges.
+The A record pairs timetable.example with 192.0.2.16.|The Domain Name System returned another host’s IPv4 address. A useful distinction is whose address changed. A lookup leaves the desk’s own address intact.
+The server is stratum 2 and the clock reports synchronization.|Network Time Protocol aligns clocks. Stratum indicates distance from a time reference in the synchronization hierarchy. Check time zones too before correlating two logs.
+The session is an encrypted remote shell on TCP port 22.|Secure Shell carries administrative commands in an encrypted channel. Port 22 is customary. Confirm the session type from protocol or host records before drawing a conclusion from the port.
+The reader compares a physical trait with an enrolled sample.|Biometrics measure a trait. A match estimates identity and can be wrong. The gate policy determines whether that match permits entry.
+The connection protects a wireless link.|Wi-Fi Protected Access 3 protects communication with an access point. A successful connection cannot establish that anyone crossed a doorway.
+The policy locks an idle screen.|Mobile device management can require a lock on an enrolled phone. That protects an existing device session. Look for the physical reader ID when checking entry.
+A reader detected a radio badge.|Radio-frequency identification uses a carried token. A reader can detect a borrowed badge too. Pairing it with a fingerprint adds different evidence.
+The release is rehearsed before passengers depend on it.|Staging is a production-like environment. Separate the place where a test runs from the particular safeguard the test examines.
+The account is recognized but the refund is refused.|Authentication establishes who signed in. Authorization checks what that account may do. HTTP 403 is the application’s refusal in this rehearsal.
+The form rejects a negative passenger count.|The value breaks the booking rule even for a supervisor. HTTP 422 here means the application understood the request but could not accept its content.
+A trusted release digest is compared with a fresh one.|SHA-256 produces a 32-byte fingerprint of file content. A match supports byte integrity relative to that reference. It cannot certify safe behavior or correct permissions.
+The timetable sits on a separate firewall interface.|A demilitarized zone (DMZ) keeps public services apart from internal resources. Check both zone membership and the rules that connect zones.
+The desk is in VLAN 12 on an access port.|A virtual LAN groups local broadcast traffic. Two switches can extend the group over a trunk carrying that VLAN. The pictured trunk instead leads to the firewall for routing.
+The two destinations belong to different local networks.|A route makes a path possible. An access rule determines which connections may use it. Check the matching source, destination and service before calling a timeout a denial.
+The records service is internal, but the request still needs permission.|Zero Trust avoids granting trust merely because the device is inside. Check who requested which record and what the application authorized.
+Frame 26 contains readable letters followed by a line ending.|A payload is data carried inside a packet. The ten characters of “show clock” plus two line-ending bytes explain the 12-byte display. The excerpt shows a request, not its result.
+The excerpt contains a client request but no authorization decision.|A command can be transmitted and then refused. Check the device’s authorization or command-accounting record to establish permission.
+Frame 48 follows the SSH key exchange and carries protected bytes.|The endpoints establish keys before sending protected data. The lab tells you the command. Its wording cannot be recovered by reading the displayed ciphertext.
+The destination remains 10.8.4.2 on the SSH command frame.|Routers need destination information to deliver the packet. Read the IP header separately from the protected command payload.
+A different router starts forwarding via the same gateway address.|Hot Standby Router Protocol lets routers share a virtual gateway. Some packets can be lost during takeover. Confirm the role change and retest reachability.
+The missing record comes from last night’s copy.|An independent backup preserves an earlier state. Compare the recovery time with the time of deletion and check for newer changes before relying on that copy.
+Staff load saved data into an isolated system.|A restore test checks that the copy is usable without changing production. Validate expected records after the database opens.
+The surviving disk holds the current version.|A mirror maintains matching live data. It can copy a deletion to both drives. Check for a separate versioned copy to recover yesterday’s record.
+The controller runs the ramp. The sensor reports door status.|Embedded describes a dedicated computing task. Internet of Things describes connected devices exchanging data. A single sensor can satisfy both descriptions.
+The crew member owns the enrolled phone.|Bring your own device describes use of personal equipment. Mobile device management enforces agreed settings. Check enrollment before assuming a policy reaches a phone.
+Both the tablet and server check a peer certificate.|Mutual authentication verifies both parties. Two factors for one person answer a different question. EAP-TLS is the certificate-based method used here.
+A lock blocks entry, account rules limit actions and logs preserve evidence.|Defense in depth combines controls with different jobs. If someone enters, account rules can still limit access. An entry log alone cannot reveal which file was opened.`.split('\n').map(x=>x.split('|'))
+function debrief(a,k,r,i){
+ const key=truth(r),value=a.ans[i],ok=correct(a,i),[clue,lesson]=coaching[4*k+i]
+ const other=r.opts.length===1?a.rows.map(truth).filter(x=>x!==key):r.opts.filter(x=>!x.right)
+ const same=x=>x.name.toLowerCase()===String(value).trim().toLowerCase()||(k===1&&protocolNames[a.rows.findIndex(r=>truth(r)===x)]===String(value).trim().toUpperCase())
+ const selected=other.find(same)
+ const label=v=>k===2?(v==='Mark'?'Stamp for gate entry':'Leave unstamped'):esc(v)
+ const mismatch=x=>r.opts.length!==1?x.why:x.why+' Here the record concerns '+['','device settings|a name lookup|clock alignment|a remote command session','','the rehearsal environment|the user’s permitted actions|the format of a submitted value|a comparison of file contents'][k].split('|')[i]+'.'
+ const comparison=other.filter(x=>!same(x))
+ return `<article class="reviewItem ${ok?'good':'miss'}"><small>${ok?'✓ Correct':'Review'} · Entry 0${i+1}</small><h3>${r.q}</h3>
+ <p class=clue><b>Decisive clue</b> &nbsp; ${clue}</p>
+ ${ok?'':'<p><b>Your response · '+label(value)+'</b><br>'+(selected?mismatch(selected):'That entry does not identify the service described. Match the function in this record to its standard abbreviation.')+'</p>'}
+ <p><b>${ok?'Your response':'Correct response'} · ${label(key.name)}</b><br>${key.why}</p>
+ <p>${lesson}</p>${comparison.length?'<details><summary>Why the other '+(comparison.length===1?'choice does':'choices do')+' not fit</summary>'+comparison.map(o=>'<p><b>'+label(o.name)+'</b> — '+mismatch(o)+'</p>').join('')+'</details>':''}</article>`
+}
+
+function memoText(){return current().rows.map((r,i)=>'<div class=memoLine>'+['Ramp','Phone','Identity','Entry'][i]+' · '+esc(current().ans[i]||'Awaiting wording')+'</div>').join('')}
+function editMemo(i,j){current().ans[i]=current().rows[i].opts[j].name;$('assembled').innerHTML=memoText();tally()}
+function work(){
+let k=idx(),a=current(),{ans,rows,at}=a,h=a.checked?'<details><summary>Field notes · Module '+a.src+'</summary><p>'+field[k]+'</p></details>':'<p class=note>Cisco Network Defense · Module / pages '+a.src+'</p>' 
+if(k!==5){
+ let display='<div id=instrument>'+devices(k,at)+'</div>'
+ h+=k===6?'<details id=replay><summary>Optional replay · compare the four gateway states</summary>'+display+'</details>':display
+}
+if(a.checked){
+if(k===5)h+=`<div class=row><button onclick="show(0)">Review Telnet</button><button onclick="show(2)">Review SSH</button></div><div id=instrument>${capture(at)}</div>`
+h+=`<div id=review tabindex=-1 class=slip><small>Checked · ${score(a)} of 4 correct</small><p>${handoffs[k][4]}</p><small>Next handoff</small><p>${handoffs[k][5]}</p></div>`
+h+=rows.map((r,i)=>debrief(a,k,r,i)).join('')
+h+='<button onclick="$(&quot;tryAgain&quot;).hidden=false">Retry activity</button><div class=port id=tryAgain hidden>Clear these four responses and reopen the phase confirmation? Your notes, observations and later activities stay saved. <button onclick="retry()">Clear responses</button> <button onclick="$(&quot;tryAgain&quot;).hidden=true">Cancel</button></div>'
+}else{
+h+=anchor(k)
+if(k===0)h+='<div class=rail>'+rows.map((r,i)=>`<div class=line><label>${r.q}<br><select onchange="current().ans[${i}]=this.value;tally()"><option value="">Choose a tag</option>${r.opts.map(o=>'<option '+(ans[i]===o.name?'selected':'')+'>'+o.name+'</option>').join('')}</select></label></div>`).join('')+'</div>'
+if(k===1)h+='<details><summary>Show abbreviation bank</summary>SSH · DNS · DHCP · NTP</details>'+rows.map((r,i)=>`<label class=slip><small>${r.q}</small><br><input aria-label="Protocol ${i+1}" class=protocol maxlength=50 placeholder="Protocol" value="${esc(ans[i])}" oninput="current().ans[${i}]=this.value;tally()"></label>`).join('')
+if(k===2)h+='<div class=grid>'+rows.map((r,i)=>`<details class=ticket ${ans[i]?'open':''}><summary>Pass 0${i+1} · ${r.q}</summary><label><input type=checkbox ${ans[i]==='Mark'?'checked':''} onchange="current().ans[${i}]=this.checked?'Mark':'Leave';tally()"> Stamp for gate entry</label></details>`).join('')+'</div>'
+if(k===3)h+='<div class="slip row"><small>Label tray</small>'+[2,0,3,1].map(i=>`<button draggable=true ondragstart="dragStart(event,${i})" aria-pressed="${held===truth(rows[i]).name}" onclick="held=truth(current().rows[${i}]).name;work()">${truth(rows[i]).name}</button>`).join('')+'</div>'+rows.map((r,i)=>`<div class="row line dropzone" ondragover="event.preventDefault()" ondrop="dropItem(event,${i})"><button onclick="assign(${i})" ${held?'':'disabled'}>${ans[i]||'Place label'}</button>${r.q}</div>`).join('')
+if(k===4){let node=i=>`<button aria-pressed="${at===i}" onclick="show(${i})">${i+1}. ${rows[i].q}${ans[i]?' · Answered':''}</button>`;h+=`<div class="row map">${node(0)}${node(1)}${node(2)}${node(3)}</div><div class=box><h3>${rows[at].q}</h3>${options(rows[at],at)}</div>`}
+if(k===5)h+=`<div class=row><button aria-pressed="${!at}" onclick="show(0)">A · Telnet (${ans.slice(0,2).filter(Boolean).length}/2)</button><button aria-pressed="${!!at}" onclick="show(2)">B · SSH (${ans.slice(2).filter(Boolean).length}/2)</button></div><div id=instrument>${capture(at)}</div>`+rows.slice(at,at+2).map((r,j)=>'<div class=line>'+(at+j+1)+'. '+r.q+options(r,at+j)+'</div>').join('')
+if(k===6)h+='<div class=grid>'+rows[0].opts.map((o,j)=>'<div class="box dropzone" ondragover="event.preventDefault()" ondrop="dropItem(event,'+j+')"><h3>'+o.name+'</h3>'+rows.map((r,i)=>ans[i]===o.name?'Note '+(i+1)+' · ':'').join('')+'</div>').join('')+'</div>'+rows.map((r,i)=>'<div class=line draggable=true ondragstart="dragStart(event,'+i+')"><b>⠿ Note '+(i+1)+'</b> · '+r.q+options(r,i)+'</div>').join('')
+if(k===7)h+=`<div id=deskMemo><small>Bridge communications · draft 04</small><h2>Departure memo</h2><p>To the captain • From Crew Services</p>${rows.map((r,i)=>`<section class=ticket><small>${['Ramp operations','Personal devices','Certificate checks','Physical entry'][i]}</small><blockquote>${r.q}</blockquote><fieldset><legend>Insert one explanation</legend>${r.opts.map((o,j)=>`<label><input type=radio name=memo${i} ${ans[i]===o.name?'checked':''} onchange="editMemo(${i},${j})">${o.name}</label>`).join('')}</fieldset></section>`).join('')}</div><div class=slip><small>Outgoing memo · preview only</small><div id=assembled>${memoText()}</div></div>`
+h+='<span id=tally aria-live=polite></span><p id=warn role=alert></p><button class=primary onclick="submitJob()">Check responses</button>'
+}
+const resume=retain($('work'))
+ $('work').innerHTML=h;sync();tally()
+ resume()}
+function submitJob(){let a=current()
+if(idx()===2){if(a.ans.filter(v=>v==='Mark').length!==2){$('warn').textContent='Stamp exactly two passes.';return}a.rows.forEach((_,i)=>a.ans[i]=a.ans[i]||'Leave')}
+let missing=a.rows.map((_,i)=>a.ans[i]?.trim()?'':i+1).filter(Boolean)
+if(missing.length){$('warn').textContent='Unanswered items — '+missing.join(', ')+(idx()===5?' · Items 1–2 are in A and 3–4 in B.':idx()===4?' · Select the location with that number.':'');return}
+if(idx()!==6)observe();a.checked=true;render();jumpTo('review')}
+function retry(){let a=current();a.checked=false;a.ans=[];a.at=0;if(idx()===5)frame=3;checks[idx()<4?2:3]=false;go(pos)}
+// Practice ticket. Commands dispatch only to these simulated fixtures.
+const diagnostics=['ip route','ping -c 2 10.8.12.1','schedule test','records test']
+let ticket=false,labOpen=false,results=[],transcript=[],decision='',dragId=-1
+function changed(){signed=false;if(ticket&&results.length)transcript.push('— Configuration changed. Prior observations are historical. Run fresh tests. —');transcript=transcript.slice(-12);results=[];decision=''}
+function portView(){
+ const ports=[['01','FW-01','802.1Q',trunk],['02','DESK-22','VLAN 12',1],['03','OPS-22','VLAN 4',1],['04','RECORDS','VLAN 30',1]]
+ return '<div class=face><small>SW-01 &nbsp; / &nbsp; Ethernet interfaces · current state</small><div class=jacks>'+ports.map(([n,host,v,up])=>'<div><b>Gi0/'+Number(n)+'</b><div class="jack '+(up?'onLine':'offLine')+'"><i></i></div><strong>'+host+'</strong><span>'+v+'</span><span>'+(up?'● Link up':'× No carrier')+'</span></div>').join('')+'</div></div>'
+}
+function bench(){
+ const state=trunk?'UP':'DOWN'
+ return `<div class=console><div class=instrument>INC-042 · Ticket desk 22<small>Isolated practice</small></div>
+ <section><p>Dispatch cannot open the timetable. Both servers are healthy. Restore timetable access while blocking new HTTPS connections from the desk to crew records.</p>
+ ${strip([['Inspect','Check the route and run all three tests.'],['Change','Adjust the link or rule using evidence.'],['Verify','Retest after each change, then submit.']],'runbook')}
+ <button id=startLab onclick="startLab()">${ticket?'Restart incident':'Start incident'}</button>
+ ${ticket?`${portView()}<p class=explain>Link or rule changes clear test results. Older terminal entries remain for comparison.</p>
+ <div class=wire><b>SW-01<br>Gi0/1</b><button id=cable onclick="instrument('trunk',1-trunk)" class="${trunk?'linked':'cut'}">${state} · ${trunk?'Disconnect':'Reconnect'} trunk</button><b>FW-01<br>LAN</b></div>
+ <label>Rule P20 · Desk to records · TCP 443<select id=rule onchange="instrument('policy',Number(this.value))"><option value=0 ${restricted?'':'selected'}>Permit</option><option value=1 ${restricted?'selected':''}>Drop</option></select></label>
+ <p>P11 permits the schedule. P20 applies to TCP 443 from VLAN 12 to the records host. Each test starts with a fresh neighbor cache. Link changes show settled state after switching convergence.</p>
+ <small>Desk 22 · Linux · Simulated terminal</small>
+ <div id=history tabindex=0 aria-live=polite>${transcript.map(m=>'<pre>'+esc(m)+'</pre>').join('')||'Run a shortcut or type a listed command.'}</div>
+ <form onsubmit="event.preventDefault();runTest($('cmd').value)"><div class=row><input id=cmd autocomplete=off maxlength=64 aria-label="Simulated command" placeholder="Enter a command"><button id=runCmd type=submit>Run</button></div></form>
+ <div class=row>${diagnostics.map((cmd,i)=>'<button id=diag'+i+' onclick="runTest(diagnostics['+i+'])">'+cmd+'</button>').join('')}<button id=clearLog onclick="transcript=[];refreshLab()">Clear terminal</button></div>
+ <p>The two service shortcuts combine application and firewall evidence. They are lab macros. The Linux commands show selected output. A timeout alone cannot identify the device that dropped a packet.</p>
+ ${meters(['Gateway','Timetable','Records'].map((n,i)=>[n,esc(results[i]||'Untested')]))}
+ <p><button id=checkLab onclick="assess()">Submit handoff</button></p><div role=status id=decision>${esc(decision)}</div>`:''}</section></div>`
+}
+function refreshLab(){refreshMilestones();
+ let journal=document.querySelector('details.journal')
+ if(journal){let opened=journal.open;journal.outerHTML=logbook();document.querySelector('details.journal').open=opened}
+ const root=$('bench')
+ if(root){const resume=retain(root),draft=$("cmd")?.value;root.innerHTML=bench();if(draft&&$("cmd"))$("cmd").value=draft;resume();const h=$('history');if(h)h.scrollTop=h.scrollHeight}
+ save()
+}
+function startLab(){
+ if($('cmd'))$('cmd').value='';ticket=true;trunk=0;flow=1;restricted=false;changed();transcript=[];refreshNetwork()
+}
+function refreshNetwork(){
+ const resume=retain($('instrument'));$('instrument').innerHTML=topology(2);refreshLab();resume()
+}
+function runTest(input){
+ let c=input.trim().replace(/\s+/g,' '),i=diagnostics.indexOf(c)
+ let out='Unknown command. Use a shortcut below. No system command was executed.'
+ if(i===0)out='default via 10.8.12.1 dev eth0\n10.8.12.0/24 dev eth0 proto kernel scope link src 10.8.12.22\n[Lab note] A route entry alone does not verify the uplink.'
+ if(i===1){
+ results[0]=trunk?'2/2 replies':'0/2 replies'
+ out=trunk?'64 bytes from 10.8.12.1: icmp_seq=1 ttl=64 time=0.8 ms\n64 bytes from 10.8.12.1: icmp_seq=2 ttl=64 time=0.9 ms\n2 packets transmitted, 2 received, 0% packet loss':'From 10.8.12.22 icmp_seq=1 Destination Host Unreachable\nFrom 10.8.12.22 icmp_seq=2 Destination Host Unreachable\n2 packets transmitted, 0 received, +2 errors, 100% packet loss\n[Lab note] Gateway ARP resolution failed on VLAN 12.'
+ }
+ if(i===2||i===3){
+ let status=!trunk?'No gateway':i===2?'HTTP 200':restricted?'P20 drop':'HTTP 401'
+ results[i-1]=status
+ out='Desk → '+(i===2?'192.0.2.16':'10.8.30.10')+':443\n'+(!trunk?'Gateway unresolved. No SYN reached FW-01.':i===2?'FW-01 P11 PERMIT · TLS established · GET /timetable · HTTP 200 OK':restricted?'Client timed out. FW-01 logged P20 DROP for this SYN.':'FW-01 P20 PERMIT · TLS established · GET /records · HTTP 401 Unauthorized\nWWW-Authenticate: Bearer')
+ }
+ if($('cmd').value.trim().replace(/\s+/g,' ')===c)$('cmd').value='';transcript.push('$ '+c+'\n'+out);transcript=transcript.slice(-12);refreshLab();$('cmd').focus({preventScroll:true})
+}
+function assess(){
+ decision=![0,1,2].every(i=>results[i])?'Run the gateway ping and both service tests after your last change. A route listing alone cannot prove connectivity.':!trunk?'Restore the trunk. The desk has a route but cannot learn the gateway’s hardware address. Both services fail before the firewall can evaluate P20. An outage is not proof of isolation.':!restricted?'The desk reached the records service and received HTTP 401. Authentication stopped the request, but the ticket requires network isolation. Restrict P20, then rerun all three checks to confirm that ticketing still works.':'Verified · Gateway replied, schedule returned HTTP 200 and FW-01 recorded a P20 drop. The log distinguishes intentional filtering from an outage. A firewall controls network paths. Mira still needs to review file permissions for users who can reach the service.'
+ refreshLab()
+}
+function practice(){go(16)}
+// Accessible alternatives to drag and drop remain available in every exercise.
+document.addEventListener('dragend',()=>dragId=-1)
+function dragStart(e,i){dragId=i;e.dataTransfer.setData('text/plain',String(i));e.dataTransfer.effectAllowed='move'}
+function dropItem(e,i){
+ e.preventDefault()
+ if(dragId<0||dragId>3)return
+ if(idx()===3){held=truth(current().rows[dragId]).name;assign(i)}
+ if(idx()===6)choose(dragId,current().rows[0].opts[i].name)
+ dragId=-1
+}
+// A second simulation keeps proposed permissions distinct from the registered baseline.
+let rights=[2,1,0],audit=''
+const roles=['Records supervisor','Ticket agent','Boarding lead']
+function permissionLab(){
+ return `<div class=port><span class=tag>Change preview · MAN-042</span>
+ <p>Set minimum permissions in a preview that replaces the broad group grant. These roles do not overlap.</p>
+ ${strip([['Records','Keep the list up to date.'],['Ticketing','Use the booking app without opening the file.'],['Boarding','Verify names against the list.']],'compactSteps')}
+ ${permissionMatrix()}
+ <button id=testRoles onclick="testRoles()">Test as all three roles</button> <button id=resetRoles onclick="rights=[2,1,0];audit='';updateRoles()">Reset preview</button>
+ <div role=status>${audit?'<p><b>'+esc(audit)+'</b></p>'+roles.map((role,i)=>'<p><b>'+role+'</b><br>'+[
+ ['The owner cannot maintain the list.','Read access cannot correct a passenger entry.','The responsible team can maintain the list.'],
+ ['The booking application remains available without direct file access.','The agent can still open the private file. Removing update rights alone leaves disclosure possible.','The agent can both view and alter records outside the assigned job.'],
+ ['Boarding cannot verify passenger names.','The lead can check names without changing the list.','The lead can alter a record even though the job only requires viewing it.']
+ ][i][rights[i]]+'</p>').join(''):''}</div></div>`
+}
+function changeRight(i,value){rights[i]=value;audit='';updateRoles();$('role'+i).focus({preventScroll:true})}
+function testRoles(){audit=rights.join('')==='201'?'Preview meets all three duties. Mira must still approve the change.':'Revise the proposal. Compare each permission with the assigned duty.';updateRoles()}
+function updateRoles(){signed=false;const resume=retain($('roleLab'));$('roleLab').innerHTML=permissionLab();resume();refreshMilestones();save()}
+
+// Versioned, portable progress. Imported fields are checked before any state changes.
+const key='soundline.ep42.operations.v2'
+let initialized=false
+function snapshot(){
+ return {version:1,picks:[...picks],caseChecked,verdict,justified:[...justified],signed,pos,rights,audit,visited:[...visited],seen:[...seen],notes,checks,referenceFrom,records:activities.map(a=>[a.ans,a.checked,a.at]),replay:[...replay],flow,trunk,restricted,frame,stage,ticket,labOpen,results,transcript,decision,fold:document.body.classList.contains('fold')}
+}
+function save(){
+ if(!initialized)return
+ try{localStorage.setItem(key,JSON.stringify(snapshot()));$('saved').textContent='Saved in this browser'}
+ catch(e){$('saved').textContent='Session only · back up below'}
+}
+function restore(s){
+ const valid=(x,n)=>Number.isInteger(x)&&x>=0&&x<n,arr=(a,n)=>Array.isArray(a)&&a.length<=n,str=x=>typeof x==='string',bool=x=>typeof x==='boolean'
+ function check(ok){if(!ok)throw Error('Invalid progress data')}
+ check(s&&s.version===1&&valid(s.pos,20)&&arr(s.visited,16)&&s.visited.every(i=>valid(i,16))&&arr(s.seen,26)&&s.seen.every(i=>valid(i,26)))
+ check(arr(s.rights,3)&&s.rights.length===3&&s.rights.every(x=>valid(x,3))&&str(s.audit))
+ check(arr(s.notes,4)&&s.notes.length===4&&s.notes.every(str)&&arr(s.checks,5)&&s.checks.every(v=>v===null||bool(v)))
+ check(arr(s.records,8)&&s.records.length===8&&valid(s.flow,5)&&[s.frame,s.stage].every(x=>valid(x,4))&&valid(s.trunk,2)&&[s.restricted,s.ticket,s.labOpen,s.fold].every(bool))
+ check(arr(s.results,3)&&s.results.every(x=>x===null||str(x))&&arr(s.transcript,12)&&s.transcript.every(str)&&str(s.decision))
+ check(arr(s.replay,100)&&s.replay.every(([k,[j,v]])=>str(k)&&str(v)&&valid(j,8)))
+ s.records.forEach(([ans,checked,at],k)=>{
+ check(arr(ans,4)&&bool(checked)&&valid(at,4)&&(k!==5||at===0||at===2))
+ ans.forEach((x,i)=>check(x==null||str(x)&&(!x||k===1|| (k===3?activities[k].rows.map(truth):activities[k].rows[i].opts).some(o=>o.name===x))))
+ if(checked)check(ans.length===4&&ans.every(x=>str(x)&&x.trim())&&(k!==2||ans.filter(x=>x==='Mark').length===2))
+ })
+ const order=s.picks||[],docs=s.justified||[]
+ check(arr(order,4)&&new Set(order).size===order.length&&order.every(i=>valid(i,5))&&arr(docs,4)&&new Set(docs).size===docs.length&&docs.every(i=>valid(i,4)))
+ check(s.verdict==null||s.verdict===-1||valid(s.verdict,3))
+ picks=[...order];justified=[...docs];caseChecked=s.caseChecked===true&&picks.length===4;verdict=s.verdict??-1;signed=s.signed===true
+ rights=[...s.rights];audit=s.audit;pos=s.pos;visited=new Set(s.visited);seen=new Set(s.seen);notes=[...s.notes];checks=[...s.checks];openCards.clear();filter=false;held=''
+ referenceFrom=[4,5,6,7,9,10,11,12].includes(s.referenceFrom)?s.referenceFrom:-1
+ s.records.forEach(([ans,checked,at],k)=>Object.assign(activities[k],{ans:ans.map(v=>v||''),checked,at}))
+ replay.clear();s.replay.forEach(([k,v])=>replay.set(k,v))
+ ;({flow,trunk,restricted,frame,stage,ticket,labOpen,results,transcript,decision}=s);results=[...results];transcript=[...transcript]
+}
+function downloadBackup(){
+ const url=URL.createObjectURL(new Blob([JSON.stringify(snapshot())],{type:'application/json'}))
+ let a=document.createElement('a');a.href=url;a.download='Soundline-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),10000)
+}
+function backup(){
+ $('backup').value=JSON.stringify(snapshot());$('backup').select();$('storageMsg').textContent='Copy this text into a private file. It includes your reflection.'
+}
+function loadBackup(){
+ try{const s=JSON.parse($('backup').value);restore(s);$('confirmReset').hidden=true;render();sidebar(!mobile.matches&&!s.fold);save();$('backup').value='';$('storageMsg').textContent='Restored.';scrollTo(0,0)}
+ catch(e){$('storageMsg').textContent='Invalid backup. Paste the complete progress text.'}
+}
+function resetAll(){
+ dragId=-1;
+ initialized=false;try{localStorage.removeItem(key)}catch(e){}
+ restore(fresh);$('backup').value='';$('storageMsg').textContent='';$('confirmReset').hidden=true;$('storage').open=false;initialized=true;render();sidebar(!mobile.matches);save();scrollTo(0,0)
+}
+// A separately tracked practitioner extension. The 16 prework stops stay independent.
+const stages=['Restore ticketing','Reconstruct the trace','Preview access','Sign the handoff']
+let picks=[],caseChecked=false,verdict=-1,justified=[],signed=false
+const events=[
+ ['Q7','FW-01','P11 ALLOW · 10.8.12.22:51242 → 192.0.2.16:443 · SYN','The firewall sees the first TCP request after the desk has learned its gateway’s hardware address. A permit means forwarding was allowed. It cannot establish which page was returned.'],
+ ['L2','APP','200 OK · GET /timetable · 10.8.12.22:51242','This capture uses a full TLS handshake without early data. The application log supplies the decrypted request. HTTP 200 here confirms a successful timetable response.'],
+ ['V4','FW-01','P20 DROP · 10.8.12.22:51243 → 10.8.30.10:443 · SYN','This is a separate attempt. Its source port is 51243 and the destination is crew records. A shared desk and destination port are insufficient to join two flows.'],
+ ['R8','DESK','ARP reply · 10.8.12.1 is at 02:00:00:12:00:01','Address Resolution Protocol finds a local hardware address. With an empty cache, the desk needs its gateway’s address before it can forward the first packet to a remote subnet.'],
+ ['B3','TLS','Handshake complete · 10.8.12.22:51242 ↔ 192.0.2.16:443','Transport Layer Security establishes the protected channel after TCP connects. This client uses a full handshake with no early data. The success of an application request is still unknown.']
+]
+const findings=[
+ ['Approve the entire pier for unrestricted operation.','The simulated checks cover a specific path and a proposed access change. They cannot certify all services or establish live permissions.'],
+ ['Report restored ticketing and submit the access proposal to Mira.','The desk can reach its timetable while the protected path is denied. A role preview describes proposed permissions. Mira still owns approval and a live retest.'],
+ ['Declare a confirmed passenger data disclosure.','Broad permission creates exposure. None of these records identifies a successful unauthorized read. An access audit would be required to make that claim.']
+]
+const exhibits=[
+ ['Gate E-01 · Badge and fingerprint accepted','Door entry identifies a physical check. It does not verify a web session, service availability or file authorization.'],
+ ['INC-042 · Gateway and HTTPS retest','Use all three results together. A successful request shows availability while the explicit drop distinguishes policy enforcement from a disconnected switch.'],
+ ['MAN-042 · Proposed role tests','Read and update trials show which duties the proposal allows. This is a preview, so approval and production verification remain open.'],
+ ['OPS-22 · SSH command recording','That management session uses another device and service. Concealed command text says nothing about the ticket desk’s web access.']
+]
+const traceOK=()=>caseChecked&&picks.join(',')==='3,0,4,1'
+const networkOK=()=>ticket&&trunk===1&&restricted&&results.join('|')==='2/2 replies|HTTP 200|P20 drop'&&decision.startsWith('Verified')
+const roleOK=()=>rights.join('')==='201'&&audit.startsWith('Preview meets')
+const signedOK=()=>!!(signed&&networkOK()&&roleOK()&&traceOK()&&verdict===1&&justified.slice().sort().join()==='1,2')
+function milestones(){return [networkOK(),traceOK(),roleOK(),signedOK()]}
+function stageNav(){return stages.map((name,i)=>'<button id="lab'+i+'" aria-current="'+(pos===16+i?'step':'false')+'" onclick="go('+(16+i)+')"><span>'+(milestones()[i]?'✓':'0'+(i+1))+'</span>'+name+'</button>').join('')}
+function refreshMilestones(){
+ if($('labs'))$('labs').innerHTML=stageNav()
+ if(pos>=16){
+ const count=milestones().filter(Boolean).length
+ $('bar').max=4;$('bar').value=count;$('count').textContent=count+' / 4 verified'
+ $('bar').ariaLabel='Practitioner records'
+ if($('milestone'))$('milestone').textContent='Record '+(pos-15)+' of 4'
+ }
+}
+function pickEvent(i){
+ if(caseChecked)return
+ if(picks.includes(i))picks.splice(picks.indexOf(i),1)
+ else if(picks.length<4)picks.push(i)
+ else{$('caseMsg').textContent='Remove an entry before adding a different record.';return}
+ signed=false;refreshCase()
+}
+function refreshCase(){const resume=retain($('case'));$('case').innerHTML=caseBoard();resume();refreshMilestones();save()}
+function caseBoard(){
+ return `<div class=port><small>Archived capture · healthy trunk · independent of current settings</small><div class="flowRow traceFlow"><div class=endpoint><b>Desk 22</b><span>10.8.12.22 : 51242</span></div><div class=direction><b>TCP request</b><i aria-hidden=true></i></div><div class=endpoint><b>Timetable</b><span>192.0.2.16 : 443</span></div></div>Known server IP · empty gateway cache · fresh connection · no TLS early data</div>
+ <p>Select the four relevant records in the order they occurred. Remove an entry by selecting it again. One event belongs to a different request.</p>
+ <div class=caseGrid><section><h3>Collected evidence</h3>${events.map(([id,src,msg],i)=>`<button class=event ${caseChecked?'disabled':''} aria-pressed="${picks.includes(i)}" onclick="pickEvent(${i})"><small>${id} · ${src}</small><br>${msg}</button>`).join('')}</section>
+ <section><h3>Your reconstruction</h3>${[0,1,2,3].map((_,i)=>`<div class=slot><small>0${i+1}</small> &nbsp; ${picks[i]==null?'Awaiting event':events[picks[i]][0]+' · '+events[picks[i]][1]+'<span>'+events[picks[i]][2]+'</span>'}</div>`).join('')}
+ <p id=caseMsg role=status>${picks.length} of 4 events placed</p>
+ <button class=primary id=correlate ${picks.length!==4||caseChecked?'disabled':''} onclick="caseChecked=true;refreshCase();jumpTo('caseResult')">Check sequence</button> <button onclick="picks=[];caseChecked=false;signed=false;refreshCase()">Clear sequence</button></section></div>
+ ${caseChecked?'<section id=caseResult tabindex=-1 class="'+(traceOK()?'good':'miss')+'"><h3>'+(traceOK()?'The records agree.':'Recheck the endpoints and event order.')+'</h3><p>Your sequence · '+picks.map(i=>events[i][0]).join(' → ')+'</p>'+[3,0,4,1,2].map((j,i)=>'<p><b>'+(i===4?'Separate flow':i+1)+' · '+events[j][0]+'</b> '+events[j][3]+'</p>').join('')+'<b>Next time</b> &nbsp; Compare both IP addresses, both ports and the protocol before arranging a timeline.</section>':''}`
+}
+function decisionBoard(){
+ const ok=milestones()
+ return `<p>Sol needs a decision limited to what the shift evidence can establish. Review the three records. Select the conclusion you can defend and attach two supporting exhibits.</p>
+ <ul class=evidenceList>${stages.slice(0,3).map((name,i)=>'<li><small>'+(ok[i]?'✓ Verified':'Open')+'</small><b>'+name+'</b><p>'+[esc(decision||'Service tests pending.'),traceOK()?'The timetable request ended with HTTP 200.':'Sequence pending.',esc(audit||'Permissions preview pending.')][i]+'</p><button aria-label="Inspect '+name+'" onclick="go('+(16+i)+')">Inspect record</button></li>').join('')}</ul>
+ <fieldset><legend>Decision for the shift log</legend>${findings.map(([name],i)=>'<label><input type=radio name=judge '+(verdict===i?'checked':'')+' onchange="verdict='+i+';reviseDecision()"> '+name+'</label>').join('')}</fieldset>
+ <fieldset><legend>Supporting exhibits · attach two</legend>${exhibits.map(([name],i)=>'<label><input type=checkbox '+(justified.includes(i)?'checked':'')+' onchange="if(this.checked)justified.push('+i+');else justified=justified.filter(x=>x!=='+i+');reviseDecision()"> '+name+'</label>').join('')}</fieldset>
+ <button class=primary id=sign onclick="signOff()">Review decision</button><p role=status id=signMsg></p>
+ <div id=finalNote tabindex=-1>${signed?'<section class="'+(signedOK()?'good':'miss')+'"><h3>'+(signedOK()?'Handoff ready for Mira':'Revise the scope of your conclusion')+'</h3>'+[findings,exhibits].map((g,z)=>g.map(([name,why],i)=>'<p><b>'+((z?justified.includes(i):verdict===i)?'Your selection · ':'')+name+'</b><br>'+why+'</p>').join('')).join('')+'<p><b>After approval</b> &nbsp; Confirm the live access list, repeat the allowed and denied tests under each role, and keep the audit records. A permission change cannot determine who read the file yesterday.</p></section>':''}</div>`
+}
+function reviseDecision(){signed=false;$('finalNote').innerHTML='';$('signMsg').textContent=justified.length+' of 2 exhibits selected';refreshMilestones();save()}
+function signOff(){
+ if(!milestones().slice(0,3).every(Boolean)){$('signMsg').textContent='Verify the first three records before signing. Your selections are saved.';return}
+ if(verdict<0||justified.length!==2){$('signMsg').textContent='Choose one decision and exactly two exhibits.';return}
+ signed=true;$('case').innerHTML=decisionBoard();refreshMilestones();save();jumpTo('finalNote')
+}
+function practitioner(){
+ const n=pos-16
+ route();$('place').textContent='Practitioner · '+['Operator','Detective','Operator','Judge'][n]
+ let body=[()=>'<div id=bench>'+bench()+'</div><details><summary>Network drawing and traffic replay</summary><div id=instrument>'+topology(2)+'</div></details>',caseBoard,()=>'<div id=roleLab>'+permissionLab()+'</div>',decisionBoard][n]()
+ $('page').innerHTML=`<div class=row><span class=tag>EP-42 · Independent practice</span><b id=milestone></b></div><h1>${stages[n]}</h1>
+ <p class=note>${['Operator · Restore a service and validate isolation.','Detective · Separate two conversations and reconstruct one request.','Operator · Test minimum permissions against job duties.','Judge · Distinguish a verified result from an unsupported claim.'][n]} This extension has separate progress from prework.</p>
+ <div id=case>${body}</div><div class="row actions"><button onclick="go(${pos-1})">← ${n?stages[n-1]:'Prework handoff'}</button><button class=primary onclick="go(${n===3?15:pos+1})">${n===3?'Return to summary':stages[n+1]} →</button></div>`
+ refreshMilestones();save()
+}
+
+const fresh=JSON.parse(JSON.stringify(snapshot()))
+function boot(){
+ let fold=false
+ try{let raw=localStorage.getItem(key);if(raw){const s=JSON.parse(raw);restore(s);fold=s.fold}}catch(e){}
+ initialized=true;render();sidebar(!mobile.matches&&!fold);save()
+}
+
+boot()
+
+function installPageScroll(){
+ const rail=$('pageScroll'),track=$('scrollTrack'),thumb=$('scrollThumb'),root=document.documentElement
+ if(!window.ResizeObserver||!window.PointerEvent)return
+ const buttons=rail.querySelectorAll('button')
+ let distance=0,travel=0,drag=null
+ function paint(){
+  const progress=distance?Math.min(1,Math.max(0,scrollY/distance)):0
+  thumb.style.transform='translateY('+progress*travel+'px)'
+  track.setAttribute('aria-valuenow',Math.round(100*progress))
+ }
+ function measure(){
+  const height=root.clientHeight,total=root.scrollHeight,length=track.clientHeight
+  distance=Math.max(0,total-height)
+  const size=Math.min(length,Math.max(44,length*height/Math.max(1,total)))
+  travel=length-size
+  thumb.style.height=size+'px'
+  track.setAttribute('aria-disabled',String(!distance))
+  paint()
+ }
+ function step(dir){scrollBy(0,dir*Math.max(64,Math.round(root.clientHeight*.15)))}
+ buttons[0].onclick=()=>step(-1)
+ buttons[1].onclick=()=>step(1)
+ track.addEventListener('pointerdown',e=>{
+  if(!e.isPrimary||e.button!==0)return
+  measure()
+  if(!travel||!distance)return
+  e.preventDefault()
+  track.focus({preventScroll:true})
+  const rect=thumb.getBoundingClientRect()
+  if(e.target!==thumb){scrollBy(0,(e.clientY<rect.top?-1:1)*root.clientHeight*.88);return}
+  track.setPointerCapture(e.pointerId)
+  drag={id:e.pointerId,y:e.clientY,offset:scrollY}
+ })
+ track.addEventListener('pointermove',e=>{
+  if(drag&&drag.id===e.pointerId&&travel)scrollTo(0,drag.offset+(e.clientY-drag.y)*distance/travel)
+ })
+ track.addEventListener('lostpointercapture',()=>drag=null)
+ track.addEventListener('keydown',e=>{
+  const page=root.clientHeight*.88
+  const offsets={ArrowDown:50,ArrowUp:-50,PageDown:page,PageUp:-page,Home:-scrollY,End:distance-scrollY,' ':e.shiftKey?-page:page}
+  if(Object.hasOwn(offsets,e.key)){e.preventDefault();scrollBy(0,offsets[e.key])}
+ })
+ addEventListener('scroll',paint,{passive:true})
+ addEventListener('resize',measure)
+ const observer=new ResizeObserver(measure)
+ observer.observe(document.body);observer.observe(track)
+ root.classList.add('pageRail')
+ measure()
+}
+installPageScroll()
+</script></html>
