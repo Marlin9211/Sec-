@@ -1,0 +1,1147 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Soundline • Network Defense</title>
+<style>
+*{box-sizing:border-box}html{overflow-y:scroll;scrollbar-color:#869fa9 #eef3f6;scroll-padding-top:88px}body{margin:0;background:#f3f6f8;color:#142f45;font:16px/1.55 "Segoe UI",Arial,sans-serif;--sea:#006f70;--edge:#d8e2e7}button,input,select,textarea{font:inherit;color:inherit;max-width:100%}button,summary,select{cursor:pointer}button{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-size:15px;font-weight:600;border:1px solid #ccd9df;border-radius:9px;background:white;padding:11px 17px}button:hover:not(:disabled){background:#e9f5f4;border-color:#007d80}button:disabled{cursor:default}button.primary{color:white;background:var(--sea);border-color:transparent}button.primary:hover{background:#005758}button:focus-visible,summary:focus-visible,input:focus,textarea:focus,select:focus{outline:3px solid #e69b34;outline-offset:3px}header,.between,.brand,.tag,.route{display:flex;align-items:center;gap:12px}.between{justify-content:space-between;flex-wrap:wrap}header{position:sticky;top:0;z-index:5;background:#0d293e;height:72px;color:white;padding:0 3%;gap:20px}header button{background:transparent;color:white;border-color:#547081;padding:8px 13px}header button:hover:not(:disabled){background:#214961}header button:first-child{border:0;padding:6px}.brand{font-weight:700;font-size:23px;letter-spacing:-.8px;gap:9px}.course{border-left:1px solid #466071;padding-left:22px;color:#dfedf4;font-size:15px}.push{margin-left:auto}.icon{width:19px;height:19px;flex:none;vertical-align:middle}.layout{display:grid;grid-template-columns:275px minmax(0,1fr)}aside{background:white;border-right:1px solid var(--edge);position:sticky;top:72px;height:calc(100vh - 72px);height:calc(100dvh - 72px);overflow:auto;padding:24px 16px}.closed aside{display:none}.closed{grid-template-columns:1fr}main{width:min(1150px,100%);padding:30px clamp(20px,4vw,64px) 55px;margin:0 auto;min-width:0}.meter{padding:0 10px 16px;font-size:14px;font-weight:600}.track{height:6px;background:#e3ebef;border-radius:20px;margin-top:10px;overflow:hidden}.track div{background:#038783;height:100%}nav small,.eyebrow,.label{display:block;color:#526c7e;font-size:12px;font-weight:700;letter-spacing:1.55px;text-transform:uppercase}nav small{margin:15px 11px 5px}nav button{width:100%;background:none;border:0;text-align:left;justify-content:flex-start;padding:9px 10px;gap:10px;font-weight:500;font-size:14px;line-height:1.4;margin:1px 0}nav button:disabled{color:#607483}nav button[aria-current]{color:#006764;background:#dff4ef;font-weight:700}.dot{border:1px solid #c5d3da;border-radius:50%;width:23px;height:23px;display:grid;place-items:center;font-size:12px;flex:none}.active,.done{background:var(--sea);color:white;border-color:transparent}.crumb{color:#536e81;font-size:14px;margin-bottom:21px}.hero{position:relative;isolation:isolate;background:#102e46;overflow:hidden;border-radius:19px;color:white;box-shadow:0 6px 17px #14304510}.scene{position:absolute;height:100%;width:68%;right:0;bottom:0;z-index:-2}.hero:before{content:"";position:absolute;left:0;top:0;bottom:0;right:0;background:linear-gradient(90deg,#102e46 31%,#102e46e0 41%,transparent 69%);z-index:-1}.intro{padding:clamp(27px,3.3vw,50px);width:61%}.hero h1{font-size:clamp(44px,4.8vw,74px);line-height:1.02;letter-spacing:-.05em;margin:20px 0}.hero p{color:#e4f1fa;max-width:385px;margin-bottom:24px;font-size:17px}.hero .eyebrow{color:#8ee4d6;display:flex;gap:10px;align-items:center}.hero .eyebrow:before{content:'';width:28px;height:2px;background:#66d7c8}.tag{font-size:14px;gap:8px}.tags{display:flex;gap:20px;flex-wrap:wrap}.panel,details{background:white;border:1px solid var(--edge);border-radius:15px;padding:clamp(19px,2.2vw,32px);margin-top:20px;box-shadow:0 3px 6px #10365304;min-width:0}.panel>:first-child,details p:first-child{margin-top:0}.panel>:last-child{margin-bottom:0}h1,h2,h3{line-height:1.2;letter-spacing:-.035em;margin:0 0 14px}h1{font-size:clamp(32px,3.3vw,50px)}h2{font-size:24px}h3{font-size:19px}p{margin:9px 0 16px}p,li{max-width:82ch}p,.muted{color:#435e71}.muted,small{font-size:14px}.lead{font-size:18px}.label{color:#006d6e;margin-bottom:10px}.row{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}.row label{flex:1 1 230px}.row button{min-height:49px}label,legend{display:block;font-weight:600;font-size:15px}input,textarea,select{border:1px solid #aebfc9;background:white;border-radius:8px;padding:11px 13px;width:100%;margin-top:6px;font-weight:400;font-size:16px}textarea{min-height:110px;resize:vertical}select:disabled,input:disabled,textarea:disabled{opacity:1;background:#f2f6f8;color:#244359}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:15px;margin-top:17px}.box,.memo,.coach,.review,.line{padding:18px;border-radius:11px;background:#f1f6f9;min-width:0}.box p,.memo p,.review p,.coach p{margin-bottom:0}.memo,.review{background:#e4f5f0;border-left:4px solid #158a81;margin-top:20px}.memo .label{margin-bottom:4px}.coach{background:#fff3dc;border-left:4px solid #d59128;margin-top:16px}.line{display:flex;align-items:center;gap:14px;margin:10px 0}.line>label{flex:1}.line select{width:46%;margin:0}.actions{margin-top:24px}.route{gap:0;flex-wrap:wrap}.route b{flex:1;padding:12px 6px;text-align:center;background:#e8f2f6;border-radius:8px}.route span{padding:0 7px;color:#1b787a}.issue{color:#a43823;font-weight:600}.issue:empty{display:none}.cycle{display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:14px;margin:16px 0;color:#526c7e}.cycle b{color:#173e52}.cycle span{color:#628797}.thin{margin:20px 0;border:0;border-top:1px solid var(--edge)}summary{font-weight:650}details{padding:15px 19px;margin-top:12px}dialog{border:none;border-radius:16px;width:min(740px,95%);color:inherit;padding:25px;max-height:86dvh}dialog::backdrop{background:#051c30a8}.scroll{overflow:auto;margin:14px 0}table{border-collapse:collapse;text-align:left;font-size:15px;width:100%}td,th{padding:11px;border-bottom:1px solid var(--edge);vertical-align:top}th{background:#edf3f7}tr:last-child td{border-bottom:none}code{font:14px/1.6 monospace}fieldset{border:0;padding:0;margin:15px 0;min-width:0}.option{display:flex;align-items:flex-start;gap:10px;border:1px solid var(--edge);border-radius:9px;padding:13px;margin:8px 0;cursor:pointer;font-weight:500}.option:has(:checked){border-color:#078579;background:#e9faf5}input[type=checkbox],input[type=radio]{accent-color:#007976;width:19px;height:19px;flex:none;margin:2px 0}.line button{padding:6px 10px}.record{white-space:pre-wrap;overflow-wrap:anywhere}.paper{display:none}.pill{font-weight:600;color:#006965;font-size:13px;background:#dff3ef;padding:4px 10px;border-radius:20px}#who{overflow-wrap:anywhere;max-width:65%}#guide summary{color:#155367}
+@media(max-width:1050px){.layout{grid-template-columns:235px minmax(0,1fr)}.closed{grid-template-columns:1fr}aside{padding:19px 9px}main{padding:24px}.intro{width:66%}.scene{width:73%}.hero:before{background:linear-gradient(90deg,#102e46 23%,#102e46de 49%,transparent 81%)}}
+@media(max-width:850px){.layout{display:block}aside{position:fixed;z-index:4;width:270px;box-shadow:0 12px 60px #122b4255;left:0}.course{display:none}}
+@media(max-width:620px){header{gap:8px;height:60px}.brand{font-size:19px}header button{font-size:13px;padding:7px}.brand svg{width:30px}aside{top:60px;height:calc(100vh - 60px);height:calc(100dvh - 60px)}main{padding:17px 14px 50px}.intro{width:100%;padding:24px 21px 185px}.scene{width:100%;height:225px}.hero:before{background:linear-gradient(180deg,#102e46 calc(100% - 225px),transparent calc(100% - 140px))}.hero h1{font-size:43px;margin:12px 0}.hero p{font-size:16px;margin-bottom:14px}.tags{gap:11px}.tag{font-size:13px}.line{flex-wrap:wrap;padding:12px;gap:7px}.line select{width:100%}.line label{min-width:100%}.cycle{gap:6px}.route{display:grid}.route span{text-align:center;transform:rotate(90deg)}.row button{width:100%}.crumb{margin-bottom:12px}.panel{padding:17px}.actions button{font-size:14px;padding:10px}.grid{gap:10px}td,th{padding:8px}dialog{padding:15px}}
+@page{margin:15mm}@media print{body{background:white;color:#132e40;font:11pt/1.4 Arial}header,.layout,dialog{display:none!important}.paper{display:block}.paper h1{font-size:23pt}.paper h2{font-size:16pt;margin-top:15pt}h2,h3{break-after:avoid}tr,.record{break-inside:avoid}.scroll{overflow:visible}td,th{padding:6px}.panel{padding:12px;box-shadow:none}.record{white-space:pre-wrap}}
+@supports not (inset:0){.brand svg,.dot,.tag svg,header .brand,.tag,.cycle span,.option input,button svg{margin-right:8px}.line button,.line span,.row button,button.primary svg{margin-left:9px}.cycle span{margin-left:8px}.row button{margin-top:10px}}
+main:focus{outline:none}.record{word-break:break-word}.testrow{display:grid;grid-template-columns:minmax(105px,1fr) 2fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--edge)}.testrow:last-child{border:0}
+@media(max-width:620px){.row button{margin-left:0}.testrow{grid-template-columns:1fr;gap:4px}}
+#jump{margin:0;width:auto;max-width:100%;font-size:14px;padding:8px 12px;color:#123d52}
+.rack{background:#102e45;color:#eefaff;border-radius:15px;margin:19px 0;overflow:hidden}.racktop,.rackfoot,.terminal div{background:#163b54;padding:15px 20px}.racktop{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}.racktop small,.rackfoot{color:#c8e6ee}.rackfoot{font-size:14px}.map{padding:24px 6%;background-image:radial-gradient(#ffffff1c 1px,transparent 1px);background-size:15px 15px}.branches,.spine{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:relative}.spine{grid-template-columns:1fr .56fr 1fr .56fr 1fr;align-items:center}.device{text-align:center;background:#194562;border:1px solid #508096;border-radius:9px;padding:10px 4px;font-size:15px;z-index:1;overflow-wrap:anywhere}.branches .device{margin:0 5%}.device small{display:block;font-size:13px;color:#b6e9ee}.device svg{height:34px;width:34px;fill:none;stroke:#80e5cf;stroke-width:2;display:block;margin:0 auto 4px}.bus{height:34px;position:relative;margin:0 16.666%;background:linear-gradient(#7ac9c8,#7ac9c8) center top / 2px 50% no-repeat}.bus.downlink{transform:rotate(180deg)}.spine span{font:12px monospace;text-align:center;border-bottom:2px solid #7ac9c8;padding-bottom:5px;color:#cbe8ee}.terminal{background:#0c2435;color:#aff3dd;border-radius:10px;overflow:hidden;margin:14px 0}.terminal div{font:600 14px Arial;color:#e9f6ff}.terminal pre{padding:16px;margin:0;overflow:auto;font:14px/1.65 Consolas,monospace}fieldset{width:100%}.rules select{min-width:112px;margin:0}.scroll table{font-variant-numeric:tabular-nums}.scroll button[aria-pressed=true]{background:#096663;color:white}.scroll button{padding:6px 14px}#pause,#delay{padding:0;accent-color:#006e70}.mini{font-size:13px;margin:12px 0;color:#38576a}.scroll{max-width:100%}
+@media(max-width:650px){.map{padding:15px 5px}.branches .device{margin:0 2px}.device,.device small{font-size:12px}.spine{grid-template-columns:1fr 38px 1fr 38px 1fr}.spine span{font-size:9px}.rackfoot{padding:12px}.device svg{height:27px}.terminal pre{font-size:13px}.device{padding:9px 2px}.memo{padding:13px}}
+.frames td,.frames th{white-space:nowrap;font-size:14px;padding:9px}.frames .scroll{max-height:340px}.frames th{position:sticky;top:0;z-index:1}.frames tr:has([aria-pressed=true]){background:#e2f7f3}.frames td:first-child{position:sticky;left:0;background:white}.frames th:first-child{left:0;z-index:2}
+@media(max-width:650px){
+.rules,.rules tbody,.logs table,.logs tbody,.frames table,.frames tbody{display:block}
+.rules thead,.logs thead,.frames thead{position:absolute;clip:rect(0 0 0 0);width:1px;height:1px;overflow:hidden}
+.rules tr,.logs tr,.frames tr{display:grid;grid-template-columns:auto 1fr;align-items:center;border:1px solid #dce6ec;border-radius:9px;margin:7px 0;padding:8px;column-gap:8px}
+.rules td,.logs td,.frames td{border:0;padding:3px;white-space:normal;overflow-wrap:anywhere;font-size:14px}
+.rules td:first-child:before{content:"Rule "}.rules td:nth-child(2):before{content:"From "}.rules td:nth-child(3):before{content:"To "}.rules td:nth-child(3):after{content:" · TCP 443"}.rules td:nth-child(n+3),.logs td:nth-child(n+3){grid-column:1/-1}
+.logs td:nth-child(3){font-weight:bold}.frames td:first-child{position:static;grid-row:1/3}.frames td:nth-child(2):before{content:"06:32:"}.frames td:nth-child(3){grid-column:2}.frames td:nth-child(4){grid-column:2}.frames td:nth-child(4):before{content:"→ "}.frames .scroll{max-height:315px}
+}
+.trail,.lights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:18px 0}.trail button{display:block;text-align:left;padding:12px 15px}.trail small,.lights strong{display:block;font-size:14px}.trail small{font-weight:400}.trail [aria-current]{background:#123650;color:white}.trail [aria-current]:hover:not(:disabled){background:#16425f}.replay{margin:16px 0;padding:19px;border-radius:12px;background:#102e45;color:#eff8ff}.replay p{color:#e0f1ff;min-height:72px}.lights>div{padding:11px;background:#20435b;border-radius:7px}.lights strong{color:#ffd182;margin-top:4px}.lights .Active,.lights .Online{color:#85ead4}.lights .Offline{color:#ffaea2}.lights strong:before{content:"● ";font-size:11px}#probeOutput pre{white-space:pre-wrap;overflow-wrap:anywhere}#probeRun:disabled{color:#405669;background:#e2ebee}.mini{font-size:14px}#workMeter{margin:10px 0 0;font-weight:600;color:#006b69}
+@media(max-width:620px){.trail button,.lights>div{padding:9px 5px}.trail small,.lights small,.lights strong{font-size:12px}.trail button{font-size:13px}.trail,.lights{gap:5px}.replay{padding:12px}.replay p{min-height:144px}.row button{margin-top:8px}.trail small{overflow-wrap:anywhere}}
+.saving{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 16px;padding:8px 12px;background:#e0f0ed;color:#125959;border-radius:10px;font-size:14px}.saving button,.cmds button{padding:7px 11px;font-size:14px}.cmds{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.cmds button{font-family:monospace;margin:3px;overflow-wrap:anywhere;text-align:left}.patch{background:#12324a;padding:18px;color:#e4f6ff;border-radius:14px}.targets{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:16px 0}.targets button{display:block;background:#1b4862;border:2px dashed #80a5b7;color:white;padding:12px 4px}.targets button[aria-pressed=true],.targets button:hover:not(:disabled),.targets .over{background:#b7f4df;color:#10443d;border:2px solid #3eb99d}.targets small{display:block;font-weight:400}#plug{border:1px solid #79dfce;background:#0a605e;color:white;border-radius:9px;width:fit-content;padding:10px 16px}#plug[draggable=true],[data-event][draggable=true]{cursor:grab}.line.over{outline:3px dashed #007975;background:#d7f6f0}#linkState{font-size:14px}#erase{background:#9f332b;color:white}.terminal pre{white-space:pre;overflow-x:auto}#output pre{max-height:340px}.saving button{flex-shrink:0}#preview{overflow:hidden}.patch small{font-size:13px}.row button{margin-top:5px}
+@media(max-width:560px){.patch{padding:10px}.targets{gap:5px}.targets button,.targets small{font-size:12px}.saving{font-size:12px}.cmds button{font-size:13px}}
+[hidden]{display:none!important}
+.stepper{display:flex;flex-wrap:wrap;gap:5px;padding:6px;background:#dfe9ef;border-radius:13px;margin:18px 0 0;scroll-margin-top:8px}.stepper button{background:transparent;color:#334f62;flex:1 1 auto;border:0;padding:10px 12px}.stepper button[aria-pressed=true]{color:white;background:#006965;box-shadow:0 2px 6px #003f4026}.stepper:focus{outline:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(148px,100%),1fr));gap:10px;margin:17px 0}.facts>div{border-left:3px solid #238884;padding:12px;background:#edf6f7;border-radius:3px 10px 10px 3px}.facts small,.facts strong{display:block}.facts small{color:#47616d;margin-bottom:5px}.facts strong{font-size:19px;line-height:1.28}
+.evidenceRow{display:grid;grid-template-columns:minmax(125px,1fr) 2.4fr;gap:14px;padding:14px 0;border-top:1px solid #dbe5ec}.evidenceRow b{color:#0c5a63}.filterbar{padding:12px;background:#edf3f6;border-radius:9px}.filterbar .row input{flex:1 1 150px;min-width:0}.filterbar .row button{width:auto}.filterbar small{display:block;margin-top:6px}.lanePlan{padding:14px 0}.laneBar{display:flex;margin:10px 0;height:24px;overflow:hidden;border-radius:6px}.laneBar span,.keyline span:first-child:before{background:repeating-linear-gradient(135deg,#b4c7d3 0 5px,#d6e1e7 5px 10px)}.laneBar i,.keyline span:last-child:before{background:#13827d;flex:1}.keyline{font-size:14px;color:#405c6c}.keyline span{margin-right:20px}.keyline span:before{display:inline-block;content:'';width:15px;height:12px;margin-right:6px;border-radius:3px}.gapAlert{background:#fff2dd;border-left:4px solid #b57013;padding:12px;margin:12px 0}.pane .memo{overflow-wrap:anywhere}.actions{gap:8px}.actions button{margin:3px}.briefList{padding-left:22px}.briefList li{margin:8px 0}.record{overflow-wrap:anywhere}.trail{margin:12px 0}.trail button{padding:9px 13px}.label{line-height:1.45}
+@media(max-width:620px){.stepper{display:grid;grid-template-columns:1fr 1fr}.stepper button{font-size:14px;padding:10px 5px}.evidenceRow{grid-template-columns:1fr;gap:5px}.trail button{padding:8px 4px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts strong{font-size:16px}.facts>div{padding:8px;overflow-wrap:anywhere}.actions button{flex:1 1 100px}.actions .primary{flex-basis:100%}.actions{justify-content:stretch}.lanePlan .between{gap:4px}.pane p{line-height:1.52}}
+/* Operational views */
+:root{--rule:#cbdce4;--teal:#006965}
+main,main *,dialog,.paper{min-inline-size:0}
+main,dialog,.paper{overflow-wrap:anywhere}
+main svg,header svg,.option input{flex-shrink:0}
+main .route b{flex:1 1 112px}
+.route{row-gap:8px}
+#jump{flex:none}
+button:disabled:not(.primary):not([aria-pressed=true]){background:#e5edf1;border-color:#d3dfe5;color:#526877}
+.targets button:disabled:not([aria-pressed=true]){background:#13344d;color:#c5dee8;border-color:#638193}
+.stepper button[aria-pressed=true]:hover,.scroll button[aria-pressed=true]:hover{background:#074b50;color:white}
+.stepper button:focus-visible,.scroll button:focus-visible,.targets button:focus-visible{outline-offset:-3px}
+.ledger{border:1px solid var(--rule);border-radius:12px;margin:16px 0;overflow:hidden}
+.ledger .evidenceRow{padding:15px;background:#f5fafb}
+.ledger .evidenceRow:first-child{border:0}
+.ledger .evidenceRow:nth-child(even){background:white}
+.ledger small{display:block;font-weight:500;margin-top:4px}
+#workMeter,#pinState,#linkBadge{font-variant-numeric:tabular-nums;font-size:14px;font-weight:600;padding:9px 12px;border-radius:8px;color:#19475e;background:#e7f0f6;margin:10px 0}
+#linkBadge[data-down=true]{color:#87351d;background:#ffe7d5}
+.terminal pre{tab-size:4;scrollbar-color:#67babe #183b51}
+.terminal pre:focus-visible,.scroll:focus-visible{outline:3px solid #db8d27;outline-offset:-3px}
+.terminal div{font:600 14px/1.45 "Segoe UI",sans-serif;letter-spacing:.02em}
+#cli input,#time,.logs td:nth-child(2),.frames td{font-family:Consolas,"Liberation Mono",monospace;font-variant-numeric:tabular-nums}
+#cli input{font-size:15px}
+#preview{padding:14px}
+#order .line{display:grid;grid-template-columns:auto 1fr auto auto;border:1px solid var(--rule);gap:10px}
+#order b{font-variant-numeric:tabular-nums;color:#105765}
+#order .line button{min-width:40px;min-height:40px;margin:0}
+#order small{display:block;color:#416076;font-variant-numeric:tabular-nums}
+.racktop{gap:8px;align-items:center;flex-wrap:wrap}
+.map{padding:22px 4%}
+.map .device{margin:0;padding:12px 4px}
+.map .branches{gap:10px}
+.map .spine{grid-template-columns:minmax(0,1fr) 15% minmax(0,1fr) 15% minmax(0,1fr)}
+.spine span{font:600 13px/1.6 "Segoe UI",sans-serif}
+.map .bus{margin:0;height:38px;background:none}
+
+.bus svg{width:100%;height:100%;display:block;stroke:#80d6d2;fill:none;stroke-width:2}
+.bus path{vector-effect:non-scaling-stroke}
+.map[data-down=true] .uplink .drop{stroke:#ffad88;stroke-dasharray:4 3}
+.map[data-down=true] #portStatus{color:#ffbd9d}
+.rackfoot{display:grid;gap:10px}
+.rackfoot b{color:#8de7dc}
+.portstrip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:8px;padding:14px;background:#0c2435}
+.portstrip div{padding:9px 11px;border:1px solid #466778;border-radius:7px;background:#16374e}
+.portstrip small{color:#deedf3;display:block;margin-top:3px}
+.portstrip b:before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;background:#79edc9;margin-right:7px}
+.portstrip [data-down=true] b:before{background:#ffb78a}
+.flowtrace{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin:12px 0}
+.flowtrace span{background:#fff;border:1px solid #afcecb;padding:11px;border-radius:9px}
+.flowtrace small{display:block;color:#3c5d70;font-family:monospace}
+#inspect{white-space:normal}
+.replay .lights .Paused,.replay .lights .Retrying{color:#ffce81}
+.replay .lights .Standby{color:#b8dcfc}
+.eventsteps{display:flex;gap:6px;margin:12px 0}
+.eventsteps i{height:6px;background:#45657b;flex:1;border-radius:5px}
+.eventsteps i.seen{background:#7adecc}
+.eventsteps i.now{background:#ffbe79}
+.breakdown{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr));gap:10px;margin:16px 0}
+.breakdown div{border:1px solid var(--rule);border-top:4px solid var(--teal);padding:14px;border-radius:8px;background:white}
+.breakdown b,.breakdown small{display:block}
+.breakdown small{margin-top:5px;color:#405f71}
+#guide{overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
+#guide .between{position:sticky;top:-25px;background:white;padding:10px 0;z-index:1}
+#guide h2{margin:0}
+#guide details{margin-top:10px;padding:15px}
+#guide details p{line-height:1.65}
+@media(max-width:850px){aside{width:min(300px,calc(100vw - 42px));overscroll-behavior:contain}}
+@media(max-width:700px){
+ .route{display:grid;grid-template-columns:1fr;row-gap:0}
+ .route span{text-align:center;transform:rotate(90deg);justify-self:center}
+ .line:not([data-event]){flex-wrap:wrap;gap:6px}
+ .line:not([data-event]) select,.line:not([data-event]) label{width:100%;flex-basis:100%}
+ #order .line{padding:10px;gap:6px;font-size:14px}
+ .flowtrace{grid-template-columns:1fr;gap:4px}
+ .flowtrace i{justify-self:center;transform:rotate(90deg)}
+ .flowtrace small{display:inline;margin-left:8px}
+ .rack .map{padding:15px 8px}
+ .map .branches{gap:4px}
+ .map .device{font-size:13px;padding:9px 2px;line-height:1.38}
+ .map .device small{font-size:12px;margin-top:5px}
+ .map .spine span{font-size:11px}
+ .rackfoot,.racktop{padding:15px}
+ .portstrip{grid-template-columns:1fr 1fr;padding:10px;font-size:14px}
+ .portstrip small{font-size:13px}
+ .testrow{grid-template-columns:1fr;gap:5px}
+ .trail button{font-size:14px;padding:10px 6px}
+ .trail small{font-size:13px}
+ #guide .between{top:-15px}
+ .cmds button{margin:0}
+ #cli label,#probeChoice{max-width:100%}
+}
+@media(max-width:480px){
+ .targets{grid-template-columns:1fr}
+ .targets button{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;font-size:15px}
+ .targets small{font-size:14px}
+ .lights{grid-template-columns:1fr}
+ .lights>div{display:flex;justify-content:space-between;align-items:center;padding:10px}
+ .lights strong,.lights small{font-size:14px;margin:0}
+ .actions button{flex-basis:100%}
+ .cycle{display:grid;grid-template-columns:1fr;text-align:center}
+ .cycle span{transform:rotate(90deg);justify-self:center}
+ .stepper button:last-child:nth-child(odd){grid-column:1/-1}
+ #order .line{grid-template-columns:1fr auto auto}
+ #order .line b{grid-column:1/-1}
+ .patch,.panel details,#preview{padding:10px}
+ .terminal pre{padding:10px}
+ .facts>div{grid-column:1/-1}
+ #guide .between{position:static}
+ .brand svg{display:none}
+ .frames td:nth-child(5){grid-column:1}
+}
+@media(max-width:365px){
+ .map .spine{grid-template-columns:minmax(0,1fr) 41px minmax(0,1fr) 41px minmax(0,1fr)}
+ .map .spine span{font-size:11px;letter-spacing:-.25px}
+ .portstrip{grid-template-columns:1fr}
+ .portstrip div{display:flex;align-items:center;justify-content:space-between;gap:6px}
+ .portstrip small{margin:0}
+ .map .device,.map .device small{font-size:12px}
+ .trail{grid-template-columns:1fr}
+ .trail button{display:flex;justify-content:space-between}
+ .saving{flex-wrap:wrap}
+ .intro{padding-inline:15px}
+}
+@media print{.paper{overflow-wrap:anywhere}.paper h3{break-after:avoid}.paper tr{break-inside:avoid}.paper .record{break-inside:auto}}
+#pinState.pinWarn{background:#ffebd7;color:#883d20}
+.dataTable th{font-weight:650}
+@media screen and (max-width:600px){
+ :where(main) .scroll .dataTable:not(.logs table,.frames table),:where(main) .scroll .dataTable:not(.logs table,.frames table) tbody{display:block}
+ :where(main) .scroll .dataTable:not(.logs table,.frames table) thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ :where(main) .scroll .dataTable:not(.logs table,.frames table) tbody tr{display:block;border:1px solid var(--rule);border-radius:10px;margin:10px 0;padding:10px}
+ :where(main) .scroll .dataTable:not(.logs table,.frames table) td{display:block;padding:5px;border:0}
+ :where(main) .scroll .dataTable:not(.logs table,.frames table) td:before{content:attr(data-heading);display:block;font-size:13px;font-weight:bold;color:var(--teal)}
+ :where(main) .scroll .dataTable:not(.logs table,.frames table) td:first-child{background:#edf4f8;border-radius:5px;font-weight:bold}
+}
+@media(max-width:400px){.row select,.line select{padding-inline:6px;font-size:15px}.cmds button{font-size:13px}#probeChoice{font-size:14px}}
+@media(max-width:650px){.frames thead tr,.rules thead tr,.logs thead tr{display:table-row}.frames thead th{position:static}}
+@media(max-width:460px){#probeChoice{font-size:14px;padding-inline:4px}.portstrip b{font-size:13px}}
+@media(max-width:650px){.frames .scroll{max-height:380px}}
+#probeOutput .mini{font-weight:600}
+#order .line[draggable=false]{background:#edf5f6}
+#signoff textarea:disabled{min-height:145px}
+.terminal .panHint{display:block;padding:8px 14px;color:#d6eafa;background:#1e465e;font-size:13px}</style></head>
+<body>
+<header><button id="menu" aria-label="Toggle lesson menu" aria-controls="side"></button><div class="brand"><svg width="40" height="35" viewBox="0 0 44 36" aria-hidden="true"><path fill="#ffad72" d="M9 18a13 13 0 0 1 26 0Z"/><path d="M2 21q6 5 13 1t14 0 13-1M2 29q6 5 13 1t14 0 13-1" fill="none" stroke="#72dbca" stroke-width="3.7"/></svg>Soundline</div><div class="course">Network Defense</div><button id="book" class="push">Field guide</button></header>
+<div class="layout" id="layout"><aside id="side"><div class="meter"><div class="between">Session progress <span id="percent"></span></div><div class="track"><div id="bar"></div></div></div><nav id="nav" aria-label="Lesson stages"></nav></aside><main><div class="saving"><span id="saveStatus" role="status">Opening shift…</span><button type="button" id="reset">Reset shift</button></div><div id="main" tabindex="-1"></div></main></div>
+<dialog id="resetDialog" aria-labelledby="confirmTitle"><h2 id="confirmTitle">Reset this shift?</h2><p>This clears the name, answers, notes, saved progress, test history and results for this copy. Save the participation summary first if you need a record.</p><div class="between"><button id="keep" autofocus>Keep working</button><button id="erase">Reset shift</button></div></dialog><dialog id="guide" aria-label="Field guide"><div class="between"><h2>Field guide</h2><button id="dismiss">Close ×</button></div><div id="library"></div></dialog>
+<div class="paper" id="paper"></div>
+<template id="art">
+<svg class="scene" viewBox="0 0 650 420" preserveAspectRatio="xMaxYMid slice" role="img" aria-label="Passenger ferry approaching the Soundline terminal under a sunrise sky">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#356c89"/><stop offset=".52" stop-color="#ffb283"/><stop offset=".69" stop-color="#ffe1a3"/></linearGradient>
+<linearGradient id="sea" x2=".1" y2="1"><stop stop-color="#48a3a8"/><stop offset="1" stop-color="#0a3857"/></linearGradient>
+<pattern id="glass" width="19" height="18" patternUnits="userSpaceOnUse"><rect width="15" height="14" fill="#153b56" rx="2"/></pattern>
+<pattern id="light" width="11" height="15" patternUnits="userSpaceOnUse"><rect width="5" height="6" fill="#fdd79f"/></pattern>
+</defs>
+<path fill="url(#sky)" d="M0 0H650V420H0z"/><circle cx="486" cy="148" r="69" fill="#ffe4ad"/>
+<path fill="#ffdbc0" opacity=".52" d="M285 102l80-5 36 2 47 5zM490 76l59-6 49 4 52-3v6zM499 142l75-7 76 3v4z"/>
+<path fill="#687f91" d="M0 200L195 104l53 49 59-26 26 16 38-5 82 59 44-15 62 8 91-66v183H0z"/>
+<path fill="#39617a" d="M0 221l220-62 26 19 42-7 67 35 75 5 69 16 151-70v130H0z"/>
+<path fill="#214760" d="M250 276v-66h41v-23h31v42h22v-20h14v28h40v-16h16v27h80v-39h19v-18h18v-14h25v50h18v-20h29v-41h25v29h22v87z"/>
+<path fill="url(#light)" opacity=".65" d="M504 212h22v47h-22zM537 186h17v58h-17zM605 180h19v68h-19z"/>
+<g stroke="#123953" fill="none"><path stroke-width="6" d="M586 280V117M579 155h14M584 119h5"/><path stroke-width="3" d="M410 232Q555 230 586 121Q610 186 650 194"/><path stroke-width="7" d="M420 234l230-24"/><path d="M540 199v22m14-35v34m13-52v51m10-73v72m20-73v71m14-48v46m14-31v31m12-25v23"/></g>
+<path fill="url(#sea)" d="M0 267H650V420H0z"/>
+<g fill="#ffca91"><path d="M441 270h106l-20 4h-65zM473 280h82l-96 6zM525 295l78 3-66 3zM488 355l108-4-56 8zM488 371l148-4-69 6zM437 390l152-7-59 8z"/></g>
+<g stroke="#b7e2db" stroke-width="2" opacity=".6"><path d="M208 296h102m264-10h47m-369 90h112m180-43h86M377 406h73M562 402h78m-495-54h182"/></g>
+<g transform="translate(239 170) rotate(-3 157 118)">
+<path d="M173 51V-28m-17 21h33m-26-10h21m14 66V4" stroke="#12374d" stroke-width="4"/><path fill="#f9784c" d="M175-26l32 7-32 4z"/>
+<path fill="#12334b" d="M60 90V39h40v48z"/><path fill="#f78553" d="M60 55h40v14H60z"/>
+<path fill="#f8edda" d="M30 126V86h67l22-34h15l-3-26h104l-6 29h12l13 33h39v47z"/>
+<path fill="#0a5663" d="M123 21h116v8H123zM98 54h148v7H98zM22 84h274v9H22z"/>
+<path fill="#16405a" d="M140 32h24v17h-22zM169 32h23v17h-23zM197 32h28l-3 17h-25z"/>
+<path fill="url(#glass)" d="M115 65h119v16H115zM40 95h239v18H40z"/>
+<path fill="#0b2942" d="M3 120h201l115-16-30 54-37 11H47z"/>
+<path fill="#1a5264" d="M204 121l115-17-30 54-37 11z"/><path fill="#ef774e" d="M28 148h202l67-5-8 15-37 11H47z"/>
+<path fill="#08253b" d="M44 164h208l37-6-18 14H54z"/>
+<path d="M6 116v-15h24m250 7V90h31v15m-16-14v16" stroke="#fff3d5" fill="none" stroke-width="2"/>
+<text x="102" y="140" font-family="Arial" font-size="10" font-weight="bold" letter-spacing="2" fill="white">SOUNDLINE</text>
+<path fill="#b5ece5" d="M-21 172l59-8 16 3 178 6 36-9 8-6 8 4 10-13 5 9 34 7-27 4 15 5-83 5-172-3z"/>
+</g>
+<path stroke="#183952" stroke-width="3" stroke-linecap="round" fill="none" d="M333 74q10-2 16 7 1-9 13-12m-3-21q8-1 12 5 4-7 12-7m-70 47q7-1 10 4 3-5 9-6"/>
+<path fill="#09283f" d="M612 348h24v72h-24zM589 376h61v44h-61zM574 395h25v25h-25z"/><path fill="#feac77" d="M612 348h24v6h-24z"/>
+</svg></template>
+<script>
+'use strict';
+// Learner state is saved locally after changes.
+const $=id=>document.getElementById(id);
+const titles=['Welcome','Prework transition','Learning objectives','Mission briefing','Operator brief','Operator workspace','Detective brief','Investigation','Judge brief','Decision desk','Debrief & reflection','Participation summary','Next steps'];
+const groups={0:'Orientation',4:'Operator · Apply',6:'Detective · Analyze',8:'Judge · Evaluate',10:'Closeout'};
+const paths={menu:'M3 6h18M3 12h18M3 18h18',book:'M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14',next:'M4 12h16m-6-6 6 6-6 6',clock:'M21 12a9 9 0 11-18 0 9 9 0 1118 0M12 7v5l4 2',user:'M16 7a4 4 0 11-8 0 4 4 0 118 0M4 21v-2q0-5 8-5t8 5v2',check:'M4 13l5 5L20 6'};
+const icon=k=>'<svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[k]+'"/></svg>';
+const safe=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const state={views:{},name:'',activeMs:0,start:Date.now(),completed:new Set(),page:0,fields:{},tries:{},result:{},order:['F7','P4','A2','L9'],pins:[]};
+const f=state.fields;
+const person=()=>safe(state.name||"Guest analyst");
+const consoleObserver=new ResizeObserver(entries=>{
+ for(const {target} of entries)target.previousElementSibling.hidden=target.scrollWidth<=target.clientWidth+1
+});
+const consolesIn=node=>node.nodeType!==1?[]:node.matches('.terminal pre')?[node]:node.querySelectorAll('.terminal pre');
+new MutationObserver(changes=>{
+ for(const change of changes){
+  for(const node of change.removedNodes)for(const el of consolesIn(node))consoleObserver.unobserve(el);
+  for(const node of change.addedNodes)for(const el of consolesIn(node))consoleObserver.observe(el)
+ }
+}).observe($('main'),{subtree:true,childList:true});
+const narrow=matchMedia('(max-width:850px)');
+function menu(close){$('side').inert=close;document.querySelector('main').inert=narrow.matches&&!close;$('layout').classList.toggle('closed',close);$('menu').setAttribute('aria-expanded',String(!close))}
+menu(narrow.matches);
+narrow.onchange=()=>menu(narrow.matches);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&narrow.matches&&!document.querySelector('dialog[open]')){menu(true);$('menu').focus()}});
+document.addEventListener('pointerdown',e=>{if(narrow.matches&&!e.target.closest('aside,header,dialog')&&!$('layout').classList.contains('closed'))menu(true)});
+$('menu').innerHTML=icon('menu');
+$('menu').onclick=()=>menu(!$('layout').classList.contains('closed'));
+$('book').insertAdjacentHTML('afterbegin',icon('book'));
+$('book').onclick=()=>$('guide').showModal();
+$('dismiss').onclick=()=>$('guide').close();
+const panel=body=>'<section class="panel">'+body+'</section>';
+const memo=(from,body)=>'<div class="memo"><div class="label">'+from+'</div>'+body+'</div>';
+const box=(title,body)=>'<div class="box"><b>'+title+'</b><p>'+body+'</p></div>';
+const grid=(...items)=>'<div class="grid">'+items.join('')+'</div>';
+const fold=(title,body)=>'<details><summary>'+title+'</summary>'+body+'</details>';
+const table=(heads,rows)=>'<div class="scroll" tabindex="0"><table class="dataTable"><thead><tr>'+heads.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map((x,i)=>'<td data-heading="'+safe(heads[i])+'">'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const heading=(tag,title,body)=>'<div class="label">'+tag+'</div><h1>'+title+'</h1><p class="lead">'+body+'</p>';
+const route=arr=>'<div class="route">'+arr.map(x=>'<b>'+x+'</b>').join('<span>→</span>')+'</div>';
+const action=(id,label)=>'<button type="button" class="primary" id="'+id+'">'+label+icon('next')+'</button>';
+const err='<p id="error" class="issue" role="alert" tabindex="-1"></p>';
+function error(message){$('error').textContent=message;$('error').focus()}
+const frozen=()=>state.completed.has(state.page);
+const pending=()=>titles.slice(0,11).filter((title,i)=>!state.completed.has(i));
+const progress=()=>Math.round((11-pending().length)*100/11);
+function complete(n){
+ state.completed.add(n);
+ if(!pending().length&&!state.end){state.activeMs=elapsed();state.end=Date.now()}
+}
+function welcome(){return '<div class="hero">'+$('art').innerHTML+'<div class="intro"><div class="eyebrow">Network defense lab</div><h1>First sailing</h1><p>Take the network defense desk at Soundline Ferries. Can the terminal open boarding for the morning crossing?</p><div class="tags"><span class="tag">'+icon('clock')+'35 minutes</span><span class="tag">'+icon('user')+'Instructor-led</span></div></div></div>'+
+panel('<h2>Join the morning shift</h2><p>Use your prework to configure access, investigate a test run and defend a release decision. Record your reasoning at each handoff.</p><form id="join" class="row"><label>Full name (optional)<input autocomplete="name" maxlength="90" id="name" value="'+safe(state.name)+'" placeholder="Leave blank for guest access"></label><button class="primary">'+(frozen()?'Continue':'Start shift')+icon('next')+'</button></form>'+err+'<div class="cycle"><b>Operator</b><span>→</span><b>Detective</b><span>→</span><b>Judge</b></div><small class="muted">Use Jump to section above to move freely. Reopen this same file in the same browser to resume. On shared devices, reset after saving your summary. Save your participation summary as a PDF before leaving.</small>')}
+// Instructional stages and job aids
+const briefs={
+4:['Operator · Apply · 9 min','Commission Pier 4','A replacement switch and wireless access point are waiting for a profile. Translate the approved service list into a working configuration.','In prework you distinguished addressing, identity and access. Now use the port register, client inventory and policy sheet to configure three separate controls. Trace a request from its source to its destination before you commit.','Record a tested configuration and a Performance Note. Compare a working service and a blocked one to explain whether the policy is effective. The acceptance report identifies any required corrections before the rehearsal.','Ask a partner to describe one service that an overly broad restriction could interrupt.'],
+6:['Detective · Analyze · 9 min','Reconstruct the rehearsal','Inez received a report of a successful connection from a visitor device. The ticket says “passenger data visible.” Operations wants to know what the evidence actually supports.','Compare the accepted configuration with the independent rehearsal records. Line up clocks, link the same transaction across systems and distinguish what a connection proves from what an application returned.','Send an ordered timeline, two supporting records and an Investigation Note. The review board needs both a finding and a limit on what you can claim.','Have one person read the supervisor’s account and another describe a plausible competing explanation.'],
+8:['Judge · Evaluate · 9 min','Chair the release review','Mara needs your recommendation before loading starts at 06:40. You own the trade-off between passenger throughput, confidentiality and recoverability.','Use the investigation, restored service evidence, staffing limit and departure thresholds. Compare every plan against the minimum requirements, then assign a scarce resource to the exposure that matters most.','Submit a release order with a Decision Note. Address an alternative and specify the condition that would change your call. The duty manager will record the operational consequence.','Invite a colleague to argue for a different plan. Which assumption drives the disagreement?']};
+function assignment(n){
+ const rows={4:[['Asset register','Custody and release authority'],['SW04 / AP04','Port and identity settings'],['FW01','Service policy and test evidence']],6:[['FW01','Capture and session endpoints'],['WEB','Device time and request trace'],['C8','Application audit and record count']],8:[['R1 / R2','Restore and service recovery'],['R3 / R4','Access and facility checks'],['Dispatch','Capacity and escalation criteria']]}[n];
+ return '<div class="breakdown">'+rows.map(([a,b])=>'<div><b>'+a+'</b><small>'+b+'</small></div>').join('')+'</div>'
+}
+function brief(n){let [tag,title,intro,method,out,talk]=briefs[n];return heading(tag,title,intro)+memo('Mara Chen · Duty manager',person()+', '+(n===4?'take ownership of change SL-42.':n===6?(state.result[5]?'review the rehearsal against the accepted profile.':'use the supervisor’s reference configuration until SL-42 is submitted.'):(state.result[7]?'bring your signed finding to the board.':'use the independent R3 access test while ticket 71 is pending.')))+panel('<h2>Your assignment</h2><p>'+method+'</p>'+assignment(n)+'<h3>Handoff</h3><p>'+out+'</p>'+box('At the table',talk))}
+function orientation(n){
+ if(n===1)return heading('From prework to practice','You have the vocabulary. Now use it.','As Soundline’s network defense analyst, you will decide whether passenger boarding can proceed.')+panel(grid(box('Reporter · Remember','You identified assets, recalled protocol names and retrieved the purpose of each safeguard.'),box('Translator · Understand','You explained how a device joins a network, reaches a service and receives permission to use it.'))+'<hr class="thin"><h2>Today’s handoffs</h2>'+route(['Configure','Investigate','Decide'])+'<p>You will use those relationships to build a service path, question the evidence it produces and recommend what operations should do next.</p>');
+ if(n===2)return heading('Performance objectives','What you will demonstrate','A passenger can reach the terminal network without gaining the right to read a passenger list. Your job is to show where each decision happens.')+panel(grid(box('Apply','Classify assets, set an enterprise wireless profile, segment devices and restrict services while preserving boarding.'),box('Analyze','Compare a baseline with time-aligned logs. Explain the difference between a permitted connection, a successful login and a data release.'),box('Evaluate','Balance physical access, device policy, recovery evidence and available staff. Justify a departure plan and define a stop condition.'))+'<hr class="thin"><b>Evidence of participation</b><p>Complete three signed handoffs and a final reflection. Your instructor reviews the reasoning in your notes. Use the field guide throughout the shift. You can open any section. Briefings count when opened. Work orders count when submitted, including those sent for supervisor review. A progress percentage measures participation.</p>');
+ return heading('Operations bulletin · 06:25','Pier 4 is opening early','A canceled crossing has moved 180 passengers to the 07:00 ferry. The old check-in desk has reopened beside a public waiting area.')+memo('Mara Chen · Duty manager',person()+', the ferry can hold the passengers. I need to know whether the desk can process them while keeping the manifest private. Send a recommendation by 06:40, when the 20-minute boarding window begins.')+panel('<h2>Shift schedule</h2>'+table(['Pier time','Responsibility'],[['06:25','Stage the replacement equipment.'],['06:32','Investigate the rehearsal.'],['06:35','Compare the release plans.'],['06:40–07:00','Board up to 180 passengers.']])+'<p>The clock follows the story. You have about 35 classroom minutes and can pause for discussion.</p><h2>How a boarding pass moves</h2>'+route(['Staff tablet','Pier network','Boarding service','Manifest'])+'<p>The manifest is the restricted passenger list. Staff tablets check tickets through an application. Visitors check departure times on a public site. Sensors send counts to a separate registration service.</p>'+grid(box('Inez · Privacy','Passenger names stay in the staff workflow. Any confirmed public disclosure stops boarding.'),box('Cal · Dispatch','A missed loading window means a 45-minute delay. A documented fallback is required.'))+'<p>You can change the test network and review simulated logs. Only the duty manager can authorize service.</p>')}
+const guide=[
+['Asset register & risk · M1 pp. 4–17','Inventory information, software, equipment and services. Assign an owner, sensitivity, access rights and retention rule. Track procurement, deployment, use, maintenance and secure disposal. Standard models simplify replacement. A manifest is an asset. The interfaces that expose it form part of the attack surface. A weak permission is a vulnerability. Unauthorized access is a threat event. Estimate likelihood and impact to describe risk.','Layer controls across routers, firewalls, identity, applications and endpoints. Limit privileges, diversify defenses, minimize unnecessary disclosures and keep configurations understandable. The onion assumes successive layers. The artichoke illustrates how a cloud or mobile entry point may reach sensitive information directly.'],
+['Operations & policy · M1 pp. 19–30','A baseline records approved versions, addressing, diagrams and settings. Compare changes with tickets. Collect, transmit, store, analyze and retire logs under policy. OS logs describe device events. Application records show business actions. Packet captures show traffic visible to a particular interface. Encryption limits visible content. Containment requires a separate control.','Policy assigns responsibility. Standards set requirements. Procedures describe steps. Apply acceptable use, remote access, identity, maintenance and incident rules. External obligations depend on the data and jurisdiction. Use unique passwords and change compromised credentials. BYOD rules should define supported devices, employee privacy, company access and removal of work data.'],
+['Facilities & identity · M2 pp. 3–11, 86–90','Use approved entry procedures, visitor records, equipment inventory and environmental monitoring. RFID identifies tagged equipment. Biometrics compare traits such as fingerprints or voice. False acceptance admits an impostor. False rejection turns away an enrolled person. Their equal point is the crossover error rate. Consider throughput, privacy and enrollment quality.','Power loss, high or low voltage and cooling failures can interrupt service. Independent feeds, power conditioning and UPS capacity support continuity. Limit contractor access to the equipment they service.'],
+['Application assurance · M2 pp. 12–25','Separate development, testing, staging and production. Use version control, review reusable components and SDKs, test patches and retire unused access. Database normalization organizes records. Input normalization standardizes representations. Check size, format, consistency, ranges and check digits on the server. Bind query parameters even in stored procedures.','Mask sensitive samples in test data. Code obfuscation only slows inspection. Check a file against a trusted SHA-256 digest or verified signature. A simple checksum catches accidental errors. Authorization determines which records each identity can use. In an OWASP review, connect an application risk to its control and a test case.'],
+['Network services · M2 pp. 26–39','DHCP leases addresses. DHCP snooping restricts server replies on untrusted switch ports. DNS resolves hostnames. DNSSEC authenticates signed DNS data. ICMP reports errors and supports ping. RIP uses hop count with 15 reachable hops maximum. NTP synchronizes clocks for logs and certificates. Authenticate time sources and restrict service exposure.','SSH protects remote administration on TCP 22. Telnet on 23 exposes data. SCP uses SSH. FTP uses a clear control channel by default. FTPS uses TLS. For management, SNMPv3 authPriv adds authentication and encryption. HTTPS normally uses TCP 443 with TLS. Retire SSL. Protect POP and IMAP with TLS. S/MIME signs or encrypts message content.'],
+['Zones & traffic · M2 pp. 40–45','Access ports usually place an endpoint in one VLAN. Trunks carry tagged traffic for several VLANs. A VLAN limits Layer 2 broadcasts. Routing links networks. Access lists or firewall rules determine which routed flows pass. Read each rule as source, destination, service and action.','A DMZ separates public services from private systems. An extranet provides controlled partner access. North–south traffic crosses an organizational boundary. East–west traffic travels between internal systems. Zero Trust requires resource-specific authorization even inside the LAN.'],
+['Wireless & mobile · M2 pp. 46–63','Retire WEP, original WPA and TKIP. Use WPA3 where supported or approved WPA2 with AES-CCMP. Disable WPS. In enterprise 802.1X the client exchanges EAP through an authenticator with an identity server. EAP-TLS uses client and server certificates. PEAP and EAP-TTLS tunnel inner methods. EAP-FAST can use a protected access credential. Check the expected server name and trusted issuer.','NFC, infrared and Bluetooth support short-range communication. USB is wired. GPS supports location services. Manage company devices and personally enabled corporate devices under policy. Separate work data on personal devices. Apply encryption, screen locks, app controls and authorized wipe. Rooting or jailbreaking changes privileges. Sideloading installs through another distribution path.'],
+['Continuity · M2 pp. 64–90','Five nines allows about 5.26 minutes of downtime a year. N+1 means required capacity plus one extra unit. Clusters distribute work or provide standby capacity. Spanning Tree prevents Layer 2 loops and can activate a redundant path. First-hop redundancy lets a standby router assume forwarding for a shared gateway address. Test failover and check shared power dependencies.','RAID 0 stripes without redundancy. RAID 1 mirrors. RAID 5 distributes parity. Synchronous replication waits for the remote write. Asynchronous copies can lag. Both can copy mistakes. Protect independent backups, configuration images and recovery keys. Test a restore. RTO limits recovery time. RPO limits acceptable data loss measured in time.'],
+['Connected equipment · M2 pp. 91–107','Inventory sensors, their firmware, support dates, owners and expected communications. Register each approved device and verify its output. A system on chip integrates functions. A real-time OS prioritizes deadlines. Zigbee is a short-range wireless protocol. Embedded systems may have limited update options. Separate industrial SCADA environments and restrict vendor access.','Voice over IP can run on a private network. Protect signaling, media and management. Medical, automotive and aviation devices need specialist change approval. A honeypot is a decoy, a honeynet groups decoys and honeyfiles signal unexpected access. DNS sinkholes redirect selected names. Investigate alerts in context.']];
+$('library').innerHTML='<p>Network Defense · Lessons 1251.1 and 125.2</p>'+guide.map(([title,a,b])=>fold(title,'<p>'+a+'</p><p>'+b+'</p>')).join('')+fold('Facilitator pacing','<p>35 minutes total · Opening 4 min · Operator 9 min · Detective 9 min · Judge 9 min · Debrief 4 min. Each phase includes its brief and handoff. Review notes for a specific record, a causal link and a consequence.</p>');
+const notes={5:['Performance Note','Explain why your configuration should meet the pier policy.','Which service must survive your change, and what should happen to a different request?','Name a setting, two endpoints and the results you expect.'],7:['Investigation Note','Explain how your interpretation changed as you linked the records.','What can the duty manager say about the visitor session?','Cite the two record IDs you pinned. Explain the clock difference, your inference and one limit.'],9:['Decision Note','Defend the order you are sending to dispatch.','Why does this plan merit approval over a competing plan?','Use a rehearsal record ID, your capacity calculation, a cost to stakeholders and a measurable reason to stop.']};
+function note(n){const [title,what,prompt,include]=notes[n];return panel('<div class="label">Required handoff</div><h2>'+title+'</h2><p>'+what+'</p><label for="note">'+prompt+'</label><p class="muted">'+include+'</p><textarea id="note" data-key="note'+n+'" maxlength="1800" '+(state.result[n]?'disabled':'')+'>'+safe(f['note'+n])+'</textarea><div id="workMeter"></div><small>Write 2–4 sentences in your own words. At least 12 words are required to submit. Your instructor evaluates the reasoning.</small>')}
+function select(key,title,values){return '<div class="line"><label for="'+key+'">'+title+'</label><select id="'+key+'" data-key="'+key+'"><option value="">Choose…</option>'+values.map(x=>'<option '+(f[key]===x?'selected':'')+'>'+x+'</option>').join('')+'</select></div>'}
+function options(key,title,values){return '<fieldset><legend>'+title+'</legend>'+values.map(x=>'<label class="option"><input type="radio" name="'+key+'" data-key="'+key+'" value="'+x+'" '+(f[key]===x?'checked':'')+'>'+x+'</label>').join('')+'</fieldset>'}
+const task=(title,why,how)=>panel('<div class="label">Activity brief</div><h2>'+title+'</h2><p>'+why+'</p>'+box('How to work',how)+fold('Need a starting point?',{5:'Sketch who initiates each connection. A wireless identity, a switch segment and an application permission answer different questions.',7:'Use one time reference. A report may include multiple devices and requests. Compare identifiers before linking two rows.',9:'Work out the number of minutes each lane can actually process people. Test your plan against each constraint independently.'}[state.page]));
+const config={zone:'VLAN 20',wifi:'WPA2 Enterprise',auth:'EAP-TLS',wps:'Off',staff:'Allow',guest:'Deny',sensor:'Allow',admin:'SSH'};
+const names={relay:'Outbound frame',other:'Other session',parallel:'Standard queue',express:'Express queue',asset0:'Privacy',asset1:'Terminal Operations',asset2:'IT Services',zone:'Reader access port',wifi:'Staff wireless profile',auth:'Identity method',wps:'Auxiliary setup SSID · WPS',staff:'Staff → Boarding · HTTPS',guest:'Guest → Boarding · HTTPS',sensor:'IoT → Registry · HTTPS',admin:'Switch management'};
+function register(){
+ return panel('<div class="label">Change control · Custody register</div><h2>Assign the shift assets</h2><p>Route each item to its accountable owner. Match each control to the team authorized to sign it. Several teams use the same assets.</p>'+factStrip([['IT Services','Approves releases'],['Privacy','Authorizes disclosure'],['Terminal Operations','Signs equipment issue']])+'<p>Review the inventory before assigning responsibility.</p>'+
+ table(['Item','Observation','Handling rule'],[['M17 · Manifest','Contains names and ticket numbers','Restricted · approved staff only'],['R04 · Reader','New device at the public desk','Tag, enroll and verify counts'],['C8 · Check-in app','New ticket input form','Test in staging before release']])+
+ '<p>Enter the asset IDs in the custody ledger. Use each ID once.</p>'+
+ grid(...['Privacy','Terminal Operations','IT Services'].map((label,i)=>'<label>'+label+'<input data-key="asset'+i+'" maxlength="8" value="'+safe(f['asset'+i])+'" placeholder="Asset ID"></label>'))+
+ fold('Read the change ticket','<p>R04 travels from procurement to deployment, use, maintenance and eventual disposal. Record its tag at issue and sanitize stored data when retiring it. A lost device is a threat event. Unrestricted access to its local data is a weakness. Encryption reduces that risk.</p><p>The C8 release passed server-side ticket range checks and used parameterized database queries. The release signature was verified and the digest matches staging. Personal phones use a separate guest profile. A personal device never inherits staff permissions from its location.</p>'))
+}
+// Inspect an isolated profile without consuming a signed submission.
+const benchTests=[
+ ['Staff booking','T12','C8','wifi auth staff'],
+ ['Register count','R04','REG','zone sensor'],
+ ['Guest HTTPS','G8','C8 + WEB','guest'],
+ ['Management session','Admin','SW04','admin'],
+ ['Local enrollment','Setup radio','WPS','wps']
+];
+const bench={index:0,history:[]};
+// Save a whole snapshot in one write. A stale tab cannot overwrite a newer revision.
+const storageKey='soundline.shift.v4:'+location.pathname;
+const initial=JSON.stringify({...state,completed:[]});
+let saved=null,conflict=false,opened=Date.now();
+const elapsed=()=>state.activeMs+(state.end||document.hidden?0:Math.max(0,Date.now()-opened));
+function storeStatus(text){$('saveStatus').textContent=text}
+function save(){
+ if(conflict)return;
+ try{
+  if(localStorage.getItem(storageKey)!==saved){
+   conflict=true;
+   storeStatus('Another tab changed this shift. Reload to resume its version.');
+   return
+  }
+  const data=JSON.stringify({state:{...state,completed:[...state.completed],activeMs:elapsed()},bench});
+  localStorage.setItem(storageKey,data);
+  saved=data;
+  storeStatus('Saved in this browser')
+ }catch{storeStatus('Browser storage unavailable · this tab only')}
+}
+function resume(){
+ try{
+  saved=localStorage.getItem(storageKey);
+  if(!saved)return;
+  const data=JSON.parse(saved), prior=data.state;
+  if(!Number.isInteger(prior.page)||!titles[prior.page]||!Array.isArray(prior.completed)||!prior.fields||!prior.result||
+    !prior.order||prior.order.slice().sort().join()!=='A2,F7,L9,P4'||!prior.pins.every(id=>Object.hasOwnProperty.call(logs,id))||
+    !Array.isArray(data.bench.history)||!Number.isInteger(data.bench.index)||!benchTests[data.bench.index]||
+    Object.entries(prior.fields).some(([k,v])=>typeof v!=='string'||(Object.prototype.hasOwnProperty.call(config,k)&&/[<>]/.test(v)))||
+    Object.values(prior.result).some(r=>!Array.isArray(r.miss)||r.miss.some(m=>!/^[a-z0-9]+$/i.test(m))))throw Error('Unexpected shift data');
+  Object.assign(f,prior.fields);
+  Object.assign(state,prior,{completed:new Set(prior.completed),fields:f});
+  Object.assign(bench,data.bench);
+  storeStatus('Resumed on this browser')
+ }catch{conflict=true;storeStatus('Cannot resume · reset to start a new saved shift')}
+}
+function resetShift(){
+ $('resetDialog').close();
+ try{localStorage.removeItem(storageKey)}catch{}
+ for(const key of Object.keys(state))delete state[key];
+ for(const key of Object.keys(f))delete f[key];
+ opened=Date.now();
+ Object.assign(state,JSON.parse(initial),{fields:f,start:opened,completed:new Set()});
+ Object.assign(bench,{history:[],index:0,revisions:{},seq:0});
+ saved=null;conflict=false;
+ $('guide').querySelectorAll('details').forEach(d=>d.open=false);
+ menu(narrow.matches);
+ render();
+ window.scrollTo(0,0)
+}
+$('reset').onclick=()=>$('resetDialog').showModal();
+$('keep').onclick=()=>$('resetDialog').close();
+$('erase').onclick=resetShift;
+document.addEventListener('visibilitychange',()=>{
+ if(document.hidden){
+  if(!state.end)state.activeMs+=Math.max(0,Date.now()-opened);
+  save()
+ }else opened=Date.now()
+});
+window.addEventListener('pagehide',save);
+window.addEventListener('storage',e=>{
+ if(e.key===storageKey&&e.newValue!==saved){
+  conflict=true;
+  storeStatus('Shift updated in another tab · reload to resume')
+ }
+});
+function score(n){
+ const count=n===5?11:6;
+ return state.result[n]?{total:count,points:count-state.result[n].miss.length}:{total:0,points:0}
+}
+function scoreCard(){
+ const graded=[5,7,9].map(score);
+ const total=graded.reduce((sum,item)=>sum+item.total,0);
+ const points=graded.reduce((sum,item)=>sum+item.points,0);
+ return '<h3>Technical accuracy</h3><p>'+(total?'<b>'+points+' / '+total+' checks passed · '+Math.round(points/total*100)+'%</b>':'Awaiting a submitted work order.')+' Each technical check counts once on the final submission. There are 23 checks across the three phases. Notes and reflection receive instructor review.</p>'
+}
+// The topology and switch console operate on the same staging profile.
+function patchPanel(){
+ return panel('<h2>Assign the reader port</h2><p>R04 stays plugged into Gi0/4. Drag its port tile to a VLAN or select a destination below. This changes the port’s logical network. The access controller follows your selection. Pending values indicate an incomplete draft. Switch outputs are selected fields from the simulated profile.</p>'+
+ '<div class="patch"><div id="plug" draggable="'+(!state.result[5])+'">⠿ &nbsp; R04 · Gi0/4</div><div class="targets">'+[10,20,30].map((id,i)=>'<button type="button" data-vlan="VLAN '+id+'" '+(state.result[5]?'disabled':'')+'>VLAN '+id+'<small>'+['Staff','Equipment','Guest'][i]+'</small></button>').join('')+'</div><div id="linkState" role="status"></div></div>')
+}
+function syncPatch(){
+ if(!$('plug'))return;
+ document.querySelectorAll('[data-vlan]').forEach(b=>b.setAttribute('aria-pressed',String(f.zone===b.dataset.vlan)));
+ $('linkState').textContent=(f.zone||'Unassigned')+' · '+(state.offline?'Cable disconnected · no traffic':readerPath())
+}
+function assignPort(value){
+ if(state.result[5])return;
+ $('zone').value=value;
+ $('zone').dispatchEvent(new Event('input',{bubbles:true}))
+}
+function workshop(){
+ return panel('<h2>SW04 diagnostic terminal</h2><p>Use these read-only commands if a test fails. Link status shows whether a cable is connected. The access VLAN determines which network the reader joins.</p>'+
+ '<div class="between"><button type="button" id="cable"></button><small id="linkBadge"></small></div>'+
+ '<div class="cmds">'+['show interfaces status','show interfaces trunk','show interfaces gi0/4 switchport'].map(x=>'<button type="button" data-cmd="'+x+'">'+x+'</button>').join('')+'</div>'+
+ '<form id="cli" class="row"><label>SW04# <input id="command" autocomplete="off" maxlength="64" placeholder="Enter a command or choose one above"></label><button class="primary">Execute</button></form><div id="output" aria-live="polite"></div>'+
+ fold('How to read the evidence','<p>Interface status reports the physical link. Switchport output identifies the access VLAN even when the cable is out. Trunk output lists interfaces currently trunking and the allowed VLANs. A permitted VLAN still needs an active forwarding path. A working link alone cannot prove that the registry accepted a count. Confirm that with the service test.</p>'))
+}
+function runCommand(raw){
+ const cmd=raw.trim().toLowerCase().replace(/\s+/g,' ');
+ const zone=f.zone?.split(' ')[1]||'pending';
+ const lines=switchOutput().split('\n\n');
+ let text;
+ if(cmd==='show interfaces status')text=lines[0];
+ else if(cmd==='show interfaces trunk')text=lines.slice(1).join('\n\n');
+ else if(cmd==='show interfaces gi0/4 switchport')text='SW04# '+cmd+'\nName: Gi0/4\nSwitchport: Enabled\nAdministrative Mode: static access\nOperational Mode: '+(state.offline?'down':zone==='pending'?'pending':'static access')+'\nAccess Mode VLAN: '+zone;
+ else text='SW04# '+cmd+'\n% Unrecognized input in this simulator. Choose one of the three supported show commands.';
+ state.consoleLog=[text,...(state.consoleLog||[])].slice(0,3);
+ printConsole();save()
+}
+function printConsole(){
+ $('output').innerHTML=state.consoleLog?.length?terminal('SW04 / History · newest first · rerun after changes',state.consoleLog.join('\n\n')):'';
+ $('cable').textContent=state.offline?'Reconnect R04':'Disconnect R04';
+ $('cable').disabled=!!state.result[5];
+ $('linkBadge').textContent=state.offline?'Gi0/4 · link down':'Gi0/4 · link up'
+}
+function bindWorkshop(){
+ if(!$('cli'))return;
+ printConsole();syncPatch();
+ $('cli').onsubmit=e=>{e.preventDefault();runCommand($('command').value)};
+ $('cable').onclick=()=>{
+   state.offline=!state.offline;invalidate(1);
+   preview();printConsole();renderProbe();refreshWork();save()
+ };
+ document.querySelectorAll('[data-cmd]').forEach(b=>b.onclick=()=>{
+  $('command').value=b.dataset.cmd;runCommand(b.dataset.cmd)
+ });
+ document.querySelectorAll('[data-vlan]').forEach(b=>b.onclick=()=>assignPort(b.dataset.vlan))
+}
+let dragging='';
+$('main').ondragstart=e=>{
+ const item=e.target.closest('#plug,[data-event]');
+ if(!item)return;
+ dragging=item.id==='plug'?'R04':item.dataset.event;
+ e.dataTransfer.setData('text/plain',dragging);
+ e.dataTransfer.effectAllowed='move'
+};
+function destination(e){
+ return dragging?e.target.closest(dragging==='R04'?'[data-vlan]':'[data-event]'):null
+}
+$('main').ondragover=e=>{
+ const target=destination(e);
+ if(target){e.preventDefault();target.classList.add('over')}
+};
+$('main').ondragleave=e=>destination(e)?.classList.remove('over');
+function clearDrag(){
+ dragging='';
+ document.querySelectorAll('.over').forEach(el=>el.classList.remove('over'))
+}
+$('main').ondragend=clearDrag;
+$('main').ondrop=e=>{
+ const target=destination(e);
+ if(!target)return;
+ e.preventDefault();
+ if(dragging==='R04')assignPort(target.dataset.vlan);
+ else if(!state.result[7]){
+  const to=state.order.indexOf(target.dataset.event);
+  state.order.splice(state.order.indexOf(dragging),1);
+  state.order.splice(to,0,dragging);
+  $('order').innerHTML=orderList();
+  save()
+ }
+ clearDrag()
+};
+
+function invalidate(i){
+ bench.revisions??={};
+ bench.revisions[i]=(bench.revisions[i]||0)+1
+}
+function probeKey(i){
+ return benchTests[i][3].split(' ').map(k=>f[k]||'').join('|')+(i===1&&state.offline?'|down':'')+'#'+(bench.revisions?.[i]||0)
+}
+function testDesk(){
+ return panel('<h2>Test a service path</h2><p>Run Staff booking, Register count and Guest HTTPS. Repeat a check only if its settings change. These checks do not use a submission attempt. Each test starts a new connection. The guest check also requests the public timetable.</p>'+
+ '<div class="row"><label>Source and destination<select id="probeChoice">'+benchTests.map(([label,from,to],i)=>'<option value="'+i+'" '+(bench.index===i?'selected':'')+'>'+label+' · '+from+' → '+to+'</option>').join('')+'</select></label><button id="probeRun" type="button" class="primary">Run test</button></div><div id="probeOutput" aria-live="polite"></div>')
+}
+function renderProbe(){
+ if(!$('probeOutput'))return;
+ const index=bench.index;
+ const keys=benchTests[index][3].split(' ');
+ const missing=keys.filter(k=>!f[k]).map(k=>names[k]);
+ const previous=bench.history.filter(r=>r.index===index);
+ const latest=previous[0];
+ const changed=latest&&latest.key!==probeKey(index);
+ const status=missing.length?'Set '+missing.join(', ')+' to test this path.':!latest?'Test ready':changed?'Settings changed · run again to refresh the observation.':'Result for the current settings';
+ $('probeRun').disabled=missing.length>0;
+ $('probeOutput').innerHTML='<p class="mini">'+status+'</p>'+(latest?terminal((changed?'Earlier test':'Last run')+' · '+benchTests[index][0],latest.text):'')+
+ (previous[1]?fold('Compare previous run',terminal('Earlier settings',previous[1].text)):'')
+}
+function runProbe(){
+ const i=bench.index;
+ const [label,from,to,keys]=benchTests[i];
+ const params=keys.split(' ').map(k=>f[k]);
+ if(params.some(x=>!x))return;
+ // Other paths are independent. Only the selected test is reported.
+ const result=i===1&&state.offline?'Gi0/4 · no carrier. R04 cannot transmit a DHCP request or reach the registry.':simulate({...config,...f,zone:f.zone||config.zone})[i][1];
+ const log=['CHECK '+String(bench.seq=(bench.seq??bench.history.length)+1).padStart(3,'0')+'  '+from+' → '+to,params.join('  /  '),result];
+ bench.history.unshift({index:i,key:probeKey(i),text:log.join('\n')});
+ if(bench.history.length>100)bench.history.pop();
+ renderProbe();refreshWork();save()
+}
+function bindBench(){
+ if(!$('probeRun'))return;
+ $('probeChoice').onchange=e=>{bench.index=Number(e.target.value);renderProbe();save()};
+ $('probeRun').onclick=runProbe;
+ renderProbe();refreshWork()
+}
+// A transcript is frozen when an order is filed, even if earlier work is completed later.
+function basis(n){
+ if(n===5)return 'Change SL-42 · test network';
+ const change=!state.result[5]?'Supervisor reference configuration':state.result[5].miss.length?'Lead-corrected SL-42':'Accepted learner configuration';
+ if(n===7)return change+' · G8 rehearsal';
+ const investigation=state.result[7];
+ if(!investigation)return change+' · independent R3 access test';
+ return change+(investigation.sources?.operator===false&&state.result[5]?' · investigation used the reference rack':'')+' · '+(investigation.miss.length?'reviewed':'accepted')+' ticket 71 · '+state.pins.join(' + ')
+}
+function trail(n){
+ const labels=['SL-42','Ticket 71','Dispatch'];
+ return '<div class="trail">'+[5,7,9].map((k,i)=>{
+ const text=state.result[k]?(state.result[k].miss.length?'Reviewed':'Accepted'):state.tries[k]?'Revision due':k===n?'In progress':'Pending';
+ return '<button type="button" data-stage="'+k+'" '+(k===n?'aria-current="step"':'')+'><span>'+labels[i]+'</span><small>'+text+'</small></button>'
+ }).join('')+'</div>'
+}
+function workProgress(n){
+ const filled=fields[n].filter(k=>f[k]?.trim()).length;
+ const noteWords=f['note'+n]?.trim().split(/\s+/).filter(Boolean).length||0;
+ const more=n===7?' · '+state.pins.length+'/2 exhibits':'';
+ return filled+'/'+fields[n].length+' fields'+more+' · '+noteWords+' words in note (12 minimum)'
+}
+function updateMeter(){
+ if($('workMeter'))$('workMeter').textContent=workProgress(state.page)
+}
+function incidentBridge(){
+ return panel('<h2>Gateway recovery replay</h2><p>Step through the recorded GW-A failure. Both routers participate in the same virtual gateway. This replay is from the bench, where both trunks were enabled. Track the point when a staff member can finish a booking.</p><div class="replay" id="replay" aria-live="polite"></div>'+
+ '<div class="between"><button type="button" id="earlier">← Earlier</button><button type="button" id="later">Next event →</button></div>')
+}
+const recovery=[
+ ['Before loss','Active','Standby','Online','T12 uses 10.4.10.1. The VLAN 10 subinterface addresses are 10.4.10.2 on GW-A and 10.4.10.3 on GW-B. Both trunks are up on the rehearsal bench.'],
+ ['+0 seconds','Offline','Standby','Paused','The active gateway stops forwarding. GW-B is still waiting for its hold timer to expire.'],
+ ['+10 seconds','Offline','Active','Paused','GW-B becomes active for the virtual gateway in this trial. The return route and application session still need verification.'],
+ ['+12 seconds','Offline','Active','Retrying','The network probe succeeds in both directions. The booking client is waiting to retry.'],
+ ['+120 seconds','Offline','Active','Online','A test booking succeeds. This is the first observation that confirms end-to-end recovery.']
+];
+function drawReplay(){
+ const step=state.replay||0;
+ const [time,a,b,c,description]=recovery[step];
+ $('replay').innerHTML='<div class="between"><b>R2 · '+time+'</b><small>Event '+(step+1)+' / 5</small></div><div class="eventsteps" aria-hidden="true">'+recovery.map((_,i)=>'<i class="'+(i===step?'now':i<step?'seen':'')+'"></i>').join('')+'</div><div class="lights">'+[a,b,c].map((v,i)=>'<div><small>'+['GW-A','GW-B','Booking'][i]+'</small><strong class="'+v+'">'+v+'</strong></div>').join('')+'</div><p>'+description+'</p>';
+ $('earlier').disabled=step===0;
+ $('later').disabled=step===recovery.length-1;
+ $('earlier').onclick=()=>{state.replay=step-1;drawReplay()};
+ $('later').onclick=()=>{state.replay=step+1;drawReplay()}
+}
+function dispatchOutcome(){
+ const i=plans.indexOf(f.plan);
+ const tested=f.tech==='Test the standby router';
+ const normal=capacity(i);
+ const trial=capacity(i,2);
+ const impact=i===2?'Deferred to the next window.':!tested?'Gateway test missing. A recovery time cannot be assumed.':'Two-minute interruption · '+trial+' places, '+Math.max(0,180-trial)+' waiting.';
+ return panel('<h2>Dispatch impact</h2>'+grid(box('Scheduled capacity',normal+' places · '+Math.max(0,180-normal)+' waiting.'),box('If GW-A fails during processing',impact))+'<p>Review the remaining boarding time whenever service resumes. Dispatch owns any change to the departure time.</p>')
+}
+
+// Each desk keeps its evidence visible in the same DOM when changing views.
+const desks={
+ 5:['Custody','Network','Controller','Test bench','Sign change'],
+ 7:['Capture','Service logs','Timeline','File finding'],
+ 9:['Requirements','Recovery','Compare plans','Issue order']
+};
+function workPane(title,html){
+ return '<section class="pane" aria-label="'+title+'">'+html+'</section>'
+}
+function switchPane(index,focus=true){
+ const n=state.page;
+ const pages=[...document.querySelectorAll('#work .pane')];
+ const last=pages.length-1;
+ const current=index>=0&&index<=last?index:0;
+ state.views[n]=current;
+ pages.forEach((p,i)=>p.hidden=i!==current);
+ document.querySelectorAll('[data-pane]').forEach((btn,i)=>btn.setAttribute('aria-pressed',String(i===current)));
+ $('signoff').hidden=current!==last;
+ $('next').hidden=current!==last;
+ $('forward').hidden=current===last;
+ $('forward').textContent=current===last?'':'Next · '+desks[n][current+1]+' →';
+ $('prev').textContent=current?'← '+desks[n][current-1]:'← Brief';
+ $('prev').onclick=()=>current?switchPane(current-1):go(n-1);
+ $('forward').onclick=()=>switchPane(current+1);
+ if(n===7&&current===0){
+  const active=document.querySelector('[data-frame][aria-pressed=true]');
+  const list=active.closest('.scroll');
+  list.scrollTop+=active.getBoundingClientRect().top-list.getBoundingClientRect().top-55;
+ }
+ if(focus){
+  $('desks').focus({preventScroll:true});
+  $('desks').scrollIntoView({block:'start'});
+  save()
+ }
+}
+function connectDesk(n,target){
+ const nav=document.createElement('div');
+ nav.className='stepper';
+ nav.id='desks';
+ nav.tabIndex=-1;
+ nav.setAttribute('role','group');
+ nav.setAttribute('aria-label','Work areas');
+ nav.innerHTML=desks[n].map((name,i)=>'<button type="button" data-pane="'+i+'">'+name+'</button>').join('');
+ $('work').before(nav);
+ nav.querySelectorAll('button').forEach((btn,i)=>btn.onclick=()=>switchPane(i));
+ const forward=document.createElement('button');
+ forward.id='forward';forward.className='primary';
+ $('next').before(forward);
+ switchPane(target?desks[n].length-1:state.views[n]||0,false)
+}
+function factStrip(rows){
+ return '<div class="facts">'+rows.map(([label,value])=>'<div><small>'+label+'</small><strong>'+value+'</strong></div>').join('')+'</div>'
+}
+function dataEntry(k,label,length=8){
+ return '<label>'+label+'<input type="text" data-key="'+k+'" maxlength="'+length+'" autocomplete="off" value="'+safe(f[k])+'"></label>'
+}
+function probeRecord(index){
+ if(state.result[5]?.runs?.[index])return {text:state.result[5].runs[index]};
+ const rec=bench.history.find(r=>r.index===index);
+ if(!rec)return null;
+ return rec.key===probeKey(index)?rec:null
+}
+function testLedger(){
+ return [0,1,2].map(i=>{
+ const row=probeRecord(i);
+ return '<div class="evidenceRow"><b>'+benchTests[i][0]+'<small>'+(row?safe(row.text.split('\n')[0]):'Awaiting verification')+'</small></b><span>'+(row?safe(row.text.split('\n').pop()):'Current settings need a test')+'</span></div>'
+ }).join('')
+}
+function evidenceBoard(){
+ return panel('<div class="label">SL-42 · Acceptance file</div><h2>Service observations</h2><p>Collect the staff, reader and guest results with your final settings. A blocked connection can be a successful policy test. Identify which layer explains each outcome.</p><div id="ledger" class="ledger">'+testLedger()+'</div>')
+}
+function logTools(){
+ return '<div class="filterbar"><label for="logQuery">Find an address, trace or session</label><div class="row"><input id="logQuery" placeholder="Filter service records" autocomplete="off"><button type="button" id="clearSearch">Clear</button></div><small id="found" role="status"></small></div>'
+}
+function filterEvents(){
+ const q=$('logQuery').value.trim().toLowerCase();
+ const rows=[...document.querySelectorAll('.logs tbody tr')];
+ rows.forEach(row=>row.hidden=!row.textContent.toLowerCase().includes(q));
+ $('found').textContent=rows.filter(r=>!r.hidden).length+' of '+rows.length+' records'
+}
+function exhibitText(){
+ return state.pins.map(id=>'<div class="evidenceRow"><b>'+id+' · '+logs[id][1]+'</b><span>'+logs[id][2]+'</span></div>').join('')||'<p>Pin two records in Timeline to display their contents here.</p>'
+}
+function caseFile(){
+ return panel('<div class="label">Evidence review · ticket 71</div><h2>Reconcile the competing accounts</h2><div id="exhibitText">'+exhibitText()+'</div><p>Identify the first captured frame sent by the proxy to the boarding service. Enter the single audit record that documents a successful passenger lookup in a different session.</p>'+
+ grid(dataEntry('relay','Outbound frame number',2),dataEntry('other','Separate lookup · record ID',3))+
+ '<p>Write one sentence about a competing explanation for the name on the nearby screen. State what the available evidence cannot establish.</p>'+response('limit','Alternative explanation and limit')+
+ options('finding','Which claim can you sign for G8?',['The lookup returned one record','The edge dropped the request','The application refused G8','The proxy handled it locally']))
+}
+function response(key,title){
+ return '<label>'+title+'<textarea data-key="'+key+'" maxlength="600">'+safe(f[key])+'</textarea></label><small>Use at least eight distinct words. Your instructor reviews this explanation.</small>'
+}
+function planningBoard(){
+ return panel('<div class="label">Dispatch · 06:40–07:00</div><h2>Compare the two operating plans</h2><p>Both use two attendants. Standard lanes run in parallel. For express, one attendant pre-sorts passes while the other scans. All 180 passes are eligible. Each bar covers the same 20 minutes. Capacity means available processing slots. Actual boarding is capped at 180 people.</p>'+
+ [0,1].map(i=>'<div class="lanePlan"><div class="between"><b>'+plans[i]+'</b><small>'+lanes[i]+' × '+rates[i]+' passengers/min</small></div><div class="laneBar" role="img" aria-label="'+setup[i]+' minutes setup then processing"><span style="width:'+setup[i]*5+'%"></span><i></i></div><div class="between"><small>Setup · '+setup[i]+' min</small><small>Closes 07:00</small></div></div>').join('')+
+ '<div class="keyline"><span>Setup</span><span>Boarding</span></div><p>Calculate the passengers still waiting after the R2 interruption. Use the time until a booking succeeds. Assume every lane is processing when the interruption starts.</p>'+
+ grid(dataEntry('parallel','Standard · passengers waiting',3),dataEntry('express','Express · passengers waiting',3))+
+ fold('Calculation reference','<p>Available places = lanes × per-lane rate × remaining active minutes. Subtract setup once, then subtract the service interruption once. The queue cannot fall below zero. Use the 20-minute window for both plans.</p>'))
+}
+function signOrder(){
+ return panel('<div class="label">Order for Mara Chen</div><h2>Authorize a plan or defer</h2><p>Reread the operating limits before signing. Record scheduled capacity with no interruption. Use your separate R2 estimates to defend your choice.</p>'+
+ '<div id="comparison"></div>'+
+ options('plan','Dispatch plan',plans)+options('tech','Assign the one available technician',['Verify the storage mirror','Test the standby router','Stage a replacement reader'])+
+ dataEntry('capacity','Scheduled capacity · passengers',3)+
+ '<h3 style="margin-top:22px">Access watch</h3><p>G8 is a guest session. S3 is an authorized ticket agent. Each entry shows the session, HTTP status and data returned.</p>'+
+ select('stop','Which new event requires an immediate privacy hold?',['G8 · 200 · 12 sailings','S3 · 200 · 1 passenger','G8 · 200 · 1 passenger'])+
+ response('trade','What advantage would the competing plan offer, and why does it carry less weight?')+'<div class="memo" id="ticket"></div>')
+}
+function refreshWork(){
+ if($('ledger'))$('ledger').innerHTML=testLedger();
+ if($('exhibitText'))$('exhibitText').innerHTML=exhibitText();
+ if($('comparison'))$('comparison').innerHTML=factStrip([['Standard queue',safe(f.parallel)||'Pending'],['Express queue',safe(f.express)||'Pending']]);
+ if($('pinnedRows'))$('pinnedRows').innerHTML=exhibitText()
+}
+function readyToFile(n){
+ const key=fields[n].find(k=>!f[k]?.trim());
+ if(key){
+  const field=[...document.querySelectorAll('#work [data-key]')].find(el=>el.dataset.key===key);
+  if(field){
+   const i=[...document.querySelectorAll('#work .pane')].indexOf(field.closest('.pane'));
+   switchPane(i);
+   field.focus();
+   showGap(field,'Complete this entry before signing.');
+  }else error('Complete all entries before signing.');
+  return false
+ }
+ if(n===5&&state.offline){switchPane(3);showGap($('cable'),'Reconnect R04 and repeat the reader test.');return false}
+ if(n===5&&[0,1,2].some(i=>!probeRecord(i))){
+  switchPane(3);
+  const missing=[0,1,2].find(i=>!probeRecord(i));
+  bench.index=missing;$('probeChoice').value=missing;renderProbe();save();
+  showGap($('probeRun'),'Run the selected test with your current settings.');return false
+ }
+ if(n===7&&state.pins.length!==2){switchPane(2);showGap($('pinState'),'Pin exactly two exhibits.');return false}
+ if(n===7&&!/^[1-8]$/.test(f.relay.trim())){error('Enter a captured frame number from 1 to 8.');return false}
+ if(n===9&&['parallel','express'].some(k=>!/^\d{1,3}$/.test(f[k])||Number(f[k])>180)){
+  switchPane(2);showGap(document.querySelector('[data-key=parallel]'),'Use whole passenger counts from 0 to 180.');return false
+ }
+ const text=n===7?f.limit:n===9?f.trade:null;
+ if(text!==null&&new Set(text.trim().toLowerCase().split(/\s+/)).size<8){error('Develop the supporting explanation using at least eight distinct words.');return false}
+ return true
+}
+function showGap(el,text){
+ document.querySelector('.gapAlert')?.remove();
+ const msg=document.createElement('div');msg.className='gapAlert';msg.setAttribute('role','alert');msg.textContent=text;
+ const parent=el.closest('table')?.closest('.scroll')||el.closest('label,.line')||el;parent.before(msg);
+ msg.scrollIntoView({block:'center'})
+}
+
+function operator(){
+ return workPane('Custody',task('Stage change SL-42','Pier 4 needs both wired and wireless access. The counting reader sends totals to the registry. Staff tablets validate tickets. Guests need public timetables. Each device needs its own permitted path.','Assign owners, stage access and collect results for staff, the reader and the guest. If you change a setting, repeat its test. Sign with two observed outcomes and explain the difference.')+
+ register())+workPane('Network',topology()+patchPanel()+panel('<h2>Pier inventory</h2>'+table(['Segment','Assigned assets','Approved use'],[['VLAN 10','Managed tablets','Staff bookings and public site'],['VLAN 20','Readers and sensors','Registry uploads only'],['VLAN 30','Personal devices','Public timetable only']])))+workPane('Controller',panel('<h2>Staff profile W4</h2>'+factStrip([['Oldest tablet','T12 · WPA2 only'],['Encryption','AES-CCMP'],['Identity','Client certificate']])+
+ '<p>The tablets validate the identity server and each has a unique certificate. No tablet holds a password or shared key. Enterprise modes are single-mode. Enrollment is managed centrally. The separate personal-mode onboarding network must have local pairing disabled. Network administrators require encrypted terminal access.</p>'+fold('Why these settings interact','<p>A device first joins a network, then requests a destination and service. For an off-subnet destination, it also needs a route, usually through its default gateway. A policy decides whether the attempt passes. The application still checks permission for each passenger record.</p>'))+
+ panel('<h2>Access controller</h2><p>Port Gi0/4 connects the reader. Select the staff radio mode and client identity method. WPS controls push-button or PIN pairing on the separate setup network. That network has its own isolated path outside this diagram. Management is restricted to the authorized admin workstation.</p>'+select('zone',names.zone,['VLAN 30','VLAN 20','VLAN 10'])+select('wifi',names.wifi,['WPA3 Enterprise','WPA2 Personal','WPA2 Enterprise'])+select('auth',names.auth,['EAP-TLS','PEAP password','Shared key'])+select('wps',names.wps,['On','Off'])+
+ '<hr class="thin"><h3>Service policy</h3><p>FW01 · Read top to bottom. The first matching rule handles a new connection. This table covers TCP 443 only. FW01 tracks sessions and allows matching replies. Set the three editable actions. Infrastructure services such as DHCP and DNS have separate policies. The public proxy serves timetables locally and forwards restricted requests to C8. C8 checks the user’s role. WEB and C8 are in separate firewall zones.</p>'+policyGrid()+select('admin',names.admin,['Telnet','SSH','HTTPS'])+'<details><summary>Inspect staged switch output</summary><div id="preview" class="memo"></div></details>'))+workPane('Test bench',testDesk()+workshop())+workPane('Sign change',evidenceBoard())}
+// A diagram of the test rack. Port and policy data share the same staged profile.
+const equipment={
+ radio:'<path d="M6 15Q20 1 34 15M11 20q9-9 18 0M16 25q4-4 8 0"/><circle cx="20" cy="30" r="2"/>',
+ switch:'<rect x="2" y="10" width="36" height="19" rx="3"/><path d="M6 16h4m3 0h4m3 0h4m3 0h5M6 22h4m3 0h4m3 0h4m3 0h5"/>',
+ router:'<circle cx="20" cy="20" r="17"/><path d="M6 20h28M20 6v28M11 15l-5 5 5 5m18-10 5 5-5 5M15 11l5 5 5-5M15 29l5-5 5 5"/>',
+ firewall:'<rect x="2" y="6" width="36" height="28" rx="2"/><path d="M2 15h36M2 25h36M15 6v9m12-9v9M9 15v10m13-10v10m9-10v10M15 25v9m12-9v9"/>',
+ server:'<rect x="6" y="3" width="28" height="34" rx="3"/><path d="M6 14h28M6 25h28M11 9h3m-3 11h3m-3 11h3"/>',
+ reader:'<rect x="9" y="3" width="22" height="34" rx="3"/><path d="M13 9h14v11H13zM15 26h2m4 0h4M15 31h2m4 0h4"/>'
+};
+function device(type,name,sub){
+ return '<div class="device"><svg aria-hidden="true" viewBox="0 0 40 40">'+equipment[type]+'</svg><div><b>'+name+'</b><small>'+sub+'</small></div></div>'
+}
+function wiring(server=false){
+ const feeder=server?'M50 0V19':'';
+ return '<div class="bus '+(server?'downlink':'uplink')+'"><svg aria-hidden="true" viewBox="0 0 100 38" preserveAspectRatio="none"><path d="M16.66 0V19H83.33V0 M11.67 38V19H16.66 '+feeder+'"/>'+(server?'':'<path class="drop" d="M50 0V19"/>')+'</svg></div>'
+}
+function ports(){
+ return '<div class="portstrip" aria-label="SW04 interface monitor">'+[['1','AP04','Up · trunk'],['4','R04',state.offline?'Link down':'Up · '+(f.zone||'VLAN pending')],['23','GW-B','Disabled'],['24','GW-A','Up · trunk']].map(([id,label,status])=>'<div data-down="'+(id==='23'||(id==='4'&&!!state.offline))+'"><b>Gi0/'+id+' · '+label+'</b><small>'+status+'</small></div>').join('')+'</div>'
+}
+function topology(){
+ return '<section class="rack"><div class="racktop"><b>Pier 4 / Logical topology</b><small>SL-42 · Test rack</small></div><div class="map" id="networkMap">'+
+ '<div class="branches">'+device('radio','T12 · Staff','AP04 · VLAN 10<br>10.4.10.12')+device('reader','R04 · Reader','<span id="portStatus">Gi0/4 · '+(f.zone||'Unassigned')+'</span>')+device('radio','G8 · Guest','AP04 · VLAN 30<br>10.4.30.18')+'</div>'+
+ wiring()+'<div class="spine">'+device('switch','SW04','Layer 2')+'<span>802.1Q</span>'+device('router','GW-A','Active')+'<span>Transit</span>'+device('firewall','FW01','Zone policy')+'</div>'+wiring(true)+
+ '<div class="branches">'+device('server','REG · Registry','10.4.60.9')+device('server','C8 · Boarding','10.4.50.8')+device('server','WEB · DMZ','10.4.40.5')+'</div></div>'+
+ '<div id="monitor">'+ports()+'</div><div class="rackfoot"><div><b>Access</b> · AP04 bridges both wireless networks to Gi0/1. The reader uses a dedicated access port. Lines show logical paths, with separate VLANs and server zones.</div><div><b>Addressing</b> · Each client subnet uses /24 and a .1 gateway. Tablet and guest addresses are reservations. The simulator requests a new DHCP lease after a VLAN change or reconnection. It reserves .44 for R04 in each test subnet.</div><div><b>Routing</b> · GW-A blocks traffic between client VLANs. FW01 controls access to each server zone. VLAN 99 carries tagged management traffic. Both ends use unused native VLAN 999, excluded from the allowed lists. GW-B is staged on a disabled port.</div></div></section>'
+}
+function terminal(title,body){
+ return '<div class="terminal"><div>'+title+'</div><small class="panHint">Scroll sideways for more columns · use touch or arrow keys</small><pre tabindex="0" aria-label="'+safe(title)+'">'+safe(body)+'</pre></div>'
+}
+function readerPath(){
+ if(state.offline)return 'Physical link down';
+ if(!f.zone)return 'Port assignment pending';
+ if(f.zone!=='VLAN 20')return f.zone+' → REG · default deny';
+ return 'VLAN 20 → REG · '+(f.sensor||'rule pending')
+}
+function switchOutput(){
+ const zone=f.zone?.split(' ')[1];
+ return [
+ 'SW04# show interfaces status',
+ 'Port     Name        Status       Vlan',
+ 'Gi0/1    AP04        connected    trunk',
+ 'Gi0/4    R04         '+(state.offline?'notconnect   ':'connected    ')+(zone||'—'),
+ 'Gi0/23   GW-B        disabled     trunk',
+ 'Gi0/24   GW-A        connected    trunk',
+ '',
+ 'SW04# show interfaces trunk',
+ 'Port     Mode     Encapsulation  Status     Native vlan',
+ 'Gi0/1    on       802.1q         trunking   999',
+ 'Gi0/24   on       802.1q         trunking   999',
+ '',
+ 'Port     Vlans allowed on trunk',
+ 'Gi0/1    10,30,99',
+ 'Gi0/24   10,20,30,99'
+ ].join('\n')
+}
+function preview(){
+ if(!$('preview'))return;
+ syncPatch();
+ $('monitor').innerHTML=ports();
+ $('networkMap').dataset.down=String(!!state.offline);
+ $('linkBadge').dataset.down=String(!!state.offline);
+ $('portStatus').textContent='Gi0/4 · '+(state.offline?'Link down':f.zone||'Unassigned');
+ $('preview').innerHTML='<div class="label">Proposed configuration · simulated CLI</div>'+
+ terminal('SW04 / Selected interface fields', switchOutput())+
+ '<p><b>R04</b> · '+readerPath()+'</p><p><b>Staff radio</b> · '+(f.wifi||'Unset')+' / '+(f.auth||'Unset')+'</p>'+
+ '<small>Connected means the cable link is up. Actual service access also depends on addressing, routing and the selected rules.</small>'
+}
+function policyGrid(){
+ return '<div class="scroll" tabindex="0" aria-label="Firewall rules"><table class="rules"><thead><tr><th>Rule</th><th>Source</th><th>Destination · TCP 443</th><th>Action</th></tr></thead><tbody>'+
+ [['staff','10.4.10.0/24','C8 · 10.4.50.8'],['guest','10.4.30.0/24','C8 · 10.4.50.8'],['sensor','10.4.20.0/24','REG · 10.4.60.9']].map(([k,src,dst],i)=>
+ '<tr><td>'+[110,120,130][i]+'</td><td>'+src+'</td><td>'+dst+'</td><td><select id="'+k+'" aria-label="'+names[k]+'" data-key="'+k+'"><option value="">Set rule</option>'+['Allow','Deny'].map(v=>'<option '+(f[k]===v?'selected':'')+'>'+v+'</option>').join('')+'</select></td></tr>').join('')+
+ '<tr><td>140</td><td>Staff, Guest</td><td>WEB · 10.4.40.5</td><td>Allow</td></tr><tr><td>150</td><td>WEB proxy</td><td>C8 · 10.4.50.8</td><td>Allow</td></tr><tr><td>999</td><td>Any</td><td>Any unmatched flow</td><td>Deny</td></tr></tbody></table></div>'
+}
+// Evaluate connection prerequisites in order. Unsupported radio pairs fail at validation.
+function simulate(p){
+ const personal=p.wifi==='WPA2 Personal';
+ const incompatible=personal!==(p.auth==='Shared key');
+ let staff;
+ if(incompatible)staff='Invalid profile · Personal mode uses a shared key. Enterprise mode requires an EAP method. The controller rejects this pair.';
+ else if(p.wifi==='WPA3 Enterprise')staff='Association failed · T12 supports WPA2 only. No IP lease or application test on this radio.';
+ else if(personal)staff='Key exchange failed · T12 has no pre-shared key. No staff lease.';
+ else if(p.auth==='PEAP password')staff='Authentication failed · the identity server requires password credentials for this profile. T12 has a certificate only.';
+ else staff=p.staff==='Allow'?'10.4.10.12 → C8 · TCP 443 allowed by 110. Staff test booking returned HTTP 200.':'10.4.10.12 → C8 · rule 110 dropped the connection. Login to Wi-Fi succeeded.';
+ const vlan=p.zone.split(' ')[1];
+ const reg=vlan!=='20'?'No matching registry exception. Rule 999 drops the request.':p.sensor==='Allow'?'Rule 130 permits HTTPS. Registry acknowledged count 12.':'Rule 130 dropped the registry upload.';
+ const guest=p.guest==='Allow'?'Rule 120 allows a direct TLS session. Test stopped before requesting a record. Rule 140 permits the timetable.':'Rule 120 drops the direct connection. Rule 140 still permits the timetable.';
+ return [['Staff tablet T12',staff],['Reader R04','10.4.'+vlan+'.44 → REG · '+reg],['Guest G8',guest+' Public check · GET /departures via WEB returned HTTP 200.'],['Management',{SSH:'TCP 22 · encrypted terminal established.',HTTPS:'TCP 443 · web dashboard only. No shell on this switch.',Telnet:'TCP 23 · terminal established without encryption.'}[p.admin]],['Pairing',p.wps==='Off'?'WPS disabled · local PIN and push-button pairing unavailable. The setup SSID remains enabled.':'WPS enabled · local pairing available. Managed enrollment policy violated.']]
+}
+function testReport(){
+ return panel('<div class="label">Acceptance bench · submitted profile</div><h2>Observed results</h2><p>Each service runs in isolation against the signed settings. A rejected radio profile stops the tablet test. Wired and guest checks still run.</p>'+simulate(f).map(([name,result])=>'<div class="testrow"><b>'+name+'</b><span>'+result+'</span></div>').join(''))
+}
+function handoff(){
+ const result=state.result[state.page]?.sources?.operator===false?null:state.result[5];
+ if(!result)return memo('Reference run · SL-42','This review uses the approved reference rack because SL-42 was unsigned. '+safe(simulate(config)[2][1]));
+ const changes=result.miss.map(k=>names[k]+' · '+safe(f[k])+' → '+(config[k]||{asset0:'M17',asset1:'R04',asset2:'C8'}[k]));
+ return memo('SL-42 · '+(changes.length?'Corrected and retested':'Accepted as submitted'),changes.length?'The lead recorded these corrections and reran acceptance before the rehearsal.<ul>'+changes.map(x=>'<li>'+x+'</li>').join('')+'</ul>':'Your submission passed the reader, staff, guest and management tests.')+
+ (result.runs?'<p class="record"><b>Signed guest test</b> · '+safe(result.runs[2].split('\n')[0])+'<br>'+safe(result.runs[2].split('\n').pop())+'</p>':'')+
+ (result.miss.includes('guest')?'<p><b>After correction</b> · '+safe(simulate(config)[2][1])+'</p>':'')+
+ fold('Operator record · original test results','<p class="record">'+safe(f.note5)+'</p>'+simulate(f).map(([name,result])=>'<p><b>'+name+'</b> · '+result+'</p>').join(''))
+}
+// Packet metadata is separate from the HTTP records produced by the proxy and application.
+const frames=[
+ ['02.014','10.4.30.18','10.4.40.5','TCP','51422 → 443 [SYN]','G8 requests a connection to the public proxy.'],
+ ['02.018','10.4.40.5','10.4.30.18','TCP','443 → 51422 [SYN, ACK]','The proxy replies to the client’s source port.'],
+ ['02.021','10.4.30.18','10.4.40.5','TCP','51422 → 443 [ACK]','TCP is established. The application still has to authorize a request.'],
+ ['02.024','10.4.30.18','10.4.40.5','TLS','Client Hello','The client offers TLS parameters. This excerpt contains no passenger identity.'],
+ ['04.011','10.4.30.18','10.4.40.5','TLS','Application Data','Encrypted bytes reached WEB. Consult the proxy log to identify the requested resource.'],
+ ['04.042','10.4.40.5','10.4.50.8','TLS','Application Data','This encrypted record belongs to an established connection. Compare both endpoints with the preceding record. The application logs identify the request.'],
+ ['05.081','10.4.50.8','10.4.40.5','TLS','Application Data','These bytes are encrypted. Compare the application audit event with the proxy trace.'],
+ ['05.094','10.4.40.5','10.4.30.18','TLS','Application Data','The proxy sends an encrypted record to G8. Confirm its meaning using the service logs.']
+];
+function capture(){
+ return panel('<div class="between"><h2>Packet inspector</h2><span class="pill">FW01 · 06:32</span></div><p>Select a frame number to update the interpretation below the table. This simulated capture on FW01 combines the client and DMZ paths. Intermediate frames are omitted. Times are seconds within the reference minute. The capture has no TLS keys.</p>'+
+ '<div class="frames">'+table(['Frame','Seconds','Source','Destination','Protocol','Info'],frames.map((r,i)=>['<button type="button" data-frame="'+i+'" aria-pressed="'+(i===(state.frame||0))+'">'+(i+1)+'</button>',...r.slice(0,5)]))+'</div>'+
+ '<div class="memo record" id="inspect" aria-live="polite">'+frameDetail(state.frame||0)+'</div>')
+}
+function frameDetail(i){
+ const row=frames[i];
+ const endpoint=(ip,port)=>'<span><b>'+({'10.4.30.18':'G8','10.4.40.5':'WEB','10.4.50.8':'C8'})[ip]+'</b><small>'+ip+':'+port+'</small></span>';
+ return '<div class="label">Frame '+(i+1)+' · 06:32:'+row[0]+' · '+row[3]+'</div><div class="flowtrace">'+endpoint(row[1],[51422,443,51422,51422,51422,48308,443,443][i])+'<i aria-label="to">→</i>'+endpoint(row[2],[443,51422,443,443,443,443,48308,51422][i])+'</div><b>'+row[4]+'</b><p>'+row[5]+'</p>' 
+}
+function findingRecord(){
+ if(!state.result[7]||state.result[9]?.sources?.ticket===false)return memo('Ticket 71 · independent review','This review uses the independent R3 check because ticket 71 was unavailable. Limit your conclusion to the observed test.');
+ return memo('Ticket 71 · '+(state.result[7].miss.length?'Lead review':'Analyst sign-off'),'<b>'+safe(f.finding)+'</b><p>Submitted order · '+state.order.join(' → ')+' · Proxy '+safe(f.time)+'</p><p class="record">'+safe(f.note7)+'</p>'+
+ (state.result[7].miss.length?'<p>Lead reconciliation · P4 and A2 establish a refused request with zero returned records. Use that finding for release.</p>':'')+
+ table(['Pinned ID','Record'],state.pins.map(id=>[id,logs[id][2]])))
+}
+const setup=[4,1,20],lanes=[2,1,0],rates=[6,10,0];
+function capacity(index,pause=0){return lanes[index]*rates[index]*Math.max(0,20-setup[index]-pause)}
+function resilience(){
+ return panel('<div class="label">Continuity monitor · R2</div><h2>What if the gateway fails?</h2><p>Model a service pause after commissioning GW-B. The gateway outage pauses every active lane. This forecast assumes the standby is commissioned and tested before loading.</p>'+
+ '<label for="pause">Pause during active boarding · '+(state.pause??2)+' min</label><input type="range" min="0" max="6" id="pause" value="'+(state.pause??2)+'" step="1"><div id="forecast" aria-live="polite">'+forecast()+'</div>'+
+ fold('View R2 failover trace',terminal('GW-A / Recorded bench state','GW-A# show standby brief\nInterface   Grp Pri P State   Active  Standby    Virtual IP\nGi0/0.10    10  110 P Active  local   10.4.10.3  10.4.10.1')+
+ terminal('End-to-end probe · reference run','+00 s   GW-A offline\n+10 s   GW-B active · gateway 10.4.10.1\n+12 s   Route and return path verified\n+120 s  Booking client reconnected · test sale confirmed')+
+ '<p>Hot Standby Router Protocol (HSRP) keeps a shared gateway IP. The ten-second changeover is specific to this recorded trial. The observed 120-second interval includes application retry and recovery. The gateway changed roles earlier. A shared switch or firewall could still interrupt both lanes.</p>'))
+}
+function forecast(){
+ const pause=state.pause??2;
+ const runs=[0,1].map(i=>{
+ const lost=capacity(i)-capacity(i,pause);
+ return box(plans[i],'<strong>'+lost+' places lost</strong><br>'+lanes[i]+' × '+rates[i]+' × '+pause+' min')
+ });
+ return grid(...runs)+'<p><b>Recovery target</b> · '+(pause<=5?'Within 5 minutes':'Exceeded 5 minutes')+'. Compare this loss with the margin you calculate for the normal window. Submit the no-outage capacity.</p>'
+}
+
+const logs={
+F7:['06:32:02','Edge firewall','G8 · 10.4.30.18:51422 → 10.4.40.5:443 · TCP · ALLOW'],
+B6:['06:32:07','Staff service','S3 · T12 · 10.4.10.12 · booking 301 · 200 · 1 passenger'],
+P4:['06:31:44','Web proxy','G8 · 10.4.30.18:51422 · GET /passengers · forwarded · trace 71'],
+L9:['06:31:50','Address lease','G8 · visitor VLAN 30 · 10.4.30.18'],
+A2:['06:32:05','Boarding app','trace 71 · guest role · HTTP 403 · 0 records'],
+D1:['06:31:43','Web proxy','G8 · GET /departures · local cache · trace 70'],
+S2:['06:32:03','Identity','S3 · T12 · staff session renewed · 0 records read'],
+W8:['06:32:04','Web audit','G8 · trace 70 · timetable · HTTP 200 · 12 sailings'],
+C5:['06:32:00','Clock monitor','Web proxy is 20 seconds slow. All other clocks agree.']};
+function orderList(){return state.order.map((id,i)=>'<div class="line" draggable="'+(!state.result[7])+'" data-event="'+id+'"><b>'+(i+1)+' · '+id+'</b><span>'+logs[id][1]+'<small>'+logs[id][0]+' · device time</small></span><button class="push" data-move="'+i+'" data-dir="-1" aria-label="Move '+id+' earlier" '+(!i?'disabled':'')+'>↑</button><button data-move="'+i+'" data-dir="1" aria-label="Move '+id+' later" '+(i===3?'disabled':'')+'>↓</button></div>').join('')}
+function detective(){
+ return workPane('Capture',task('Resolve ticket 71','During the 06:32 rehearsal, visitor G8 saw a green connection indicator at the public portal. A nearby screen displayed one name. Can those observations be linked to the same request?','Inspect the packet excerpt and compare it with the service logs. Correct the proxy time, arrange the four events for ticket 71, then pin two records that link the requested resource to its outcome. File one finding. Include both pinned IDs in your note.')+
+ handoff()+factStrip([['Visitor G8','10.4.30.18'],['Proxy WEB','10.4.40.5'],['Boarding C8','10.4.50.8']])+capture())+workPane('Service logs',panel('<h2>Correlate the service logs</h2>'+'<p>Reference path · Direct guest access to Boarding is blocked. Public HTTPS reaches the web proxy in the demilitarized zone (DMZ). Its separate service connection can forward a request to the application for authorization.</p>'+route(['G8 · 10.4.30.18','WEB · 10.4.40.5','C8 · 10.4.50.8'])+
+ logTools()+'<div class="logs">'+table(['ID','Device time','Origin','Event'],Object.entries(logs).map(([id,row])=>['<b>'+id+'</b>',...row]))+'</div>'+
+ fold('Read a transaction','<p>A proxy relays a request. A trace number links the relay to processing downstream. HTTP 200 indicates successful handling. HTTP 403 means the server refused the action. The record count states how many passenger entries the app returned. A lease shows which address was assigned.</p>')))+workPane('Timeline',
+ panel('<h2>Build the visitor timeline</h2><p>Drag each event to its position or use the arrows. Start with the earliest event. Device times are uncorrected. The other records remain in the evidence bundle. Pin the two records that connect a resource to its outcome.</p><div id="order">'+orderList()+'</div><label>Corrected proxy time · HH:MM:SS<input id="time" data-key="time" maxlength="8" placeholder="00:00:00" value="'+safe(f.time)+'"></label><h3 style="margin-top:22px">Pin two exhibits</h3><div id="pinState" role="status">'+state.pins.length+' of 2 pinned · '+state.pins.join(' + ')+'</div><div class="grid">'+Object.keys(logs).map(id=>'<label class="option"><input type="checkbox" data-pin="'+id+'" '+(state.pins.includes(id)?'checked':'')+'>'+id+' · '+logs[id][1]+'</label>').join('')+'</div>'+
+ '<div id="pinnedRows"></div>'))+workPane('Finding',caseFile())}
+const plans=['Two standard lanes','One express lane','Defer one sailing'];
+function judge(){return workPane('Requirements',task('Issue the departure order','It is 06:35. Dispatch needs an order before the 06:40 boarding window. Both lanes share a gateway. A bench trial measured recovery with a second router. Dispatch can spare one technician before loading.','Compare two plans, reconstruct the impact of the R2 test and assign one technician. Dispatch needs the smallest stranded queue if the failure repeats.')+
+ handoff()+findingRecord()+panel('<h2>Release criteria</h2>'+factStrip([['Passengers','180'],['Window','20 min'],['Recovery target','5 min'],['Max. data gap','10 min']])+
+ '<ol class="briefList"><li>Meet demand in normal operation. Commission and test a gateway fallback before opening any lane.</li><li>If more than one plan qualifies, choose the one leaving fewer passengers waiting after a repeat of R2 during active boarding.</li><li>Hold for confirmed disclosure of passenger information. A hold moves the scheduled departure from 07:00 to 07:45.</li></ol>'+
+ table(['Record','Observed result'],[['R1 · Restore','Offline encrypted snapshot restored in 4 min. Data gap 7 min.'],['R2 · Gateway','GW-A serves both lanes. GW-B is available but uncommissioned. A bench test restored the gateway in 10 seconds and ticket processing in 2 minutes.'],['R3 · Access','Independent access check · Staff can validate tickets. Guests can load schedules. A guest test on a restricted record returned zero rows.'],['R4 · Facilities','One approved attendant per lane available. Readers are registered. Guest devices remain outside staff Wi-Fi.']])+
+ '<p>GW-B is preconfigured on disabled port Gi0/23. The standby test includes commissioning GW-B and confirming a test booking. One technician can complete one task before 06:40. Lane setup takes place during the boarding window.</p>'))+
+ workPane('Recovery',incidentBridge()+resilience())+workPane('Compare plans',planningBoard())+workPane('Issue order',signOrder())}
+function ticket(){if($('ticket'))$('ticket').textContent=(state.result[9]?'Filed · ':'Draft · ')+(f.plan||'Plan pending')+' / '+(f.tech||'Resource pending')+' / '+(f.capacity||'0')+' places declared'}
+// Each work order gets one guided revision before the instructor model opens.
+const fields={5:[...Object.keys(config),'asset0','asset1','asset2'],7:['time','finding','relay','other','limit'],9:['plan','tech','capacity','stop','parallel','express','trade']};
+function check(n){
+ if(n===5)return fields[5].filter(k=>f[k].trim().toUpperCase()!==({...config,asset0:'M17',asset1:'R04',asset2:'C8'})[k].toUpperCase());
+ if(n===7)return [f.relay.trim()!=='6'&&'relay',f.other.trim().toUpperCase()!=='B6'&&'other',state.order.join()!=='L9,F7,P4,A2'&&'timeline',f.time.trim()!=='06:32:04'&&'clock',!['P4','A2'].every(id=>state.pins.includes(id))&&'exhibits',f.finding!=='The application refused G8'&&'finding'].filter(Boolean);
+ return [Number(f.parallel)!==12&&'parallel',Number(f.express)!==10&&'express',f.plan!==plans[1]&&'plan',f.tech!=='Test the standby router'&&'tech',Number(f.capacity)!==capacity(plans.indexOf(f.plan))&&'capacity',f.stop!=='G8 · 200 · 1 passenger'&&'stop'].filter(Boolean)
+}
+function snapshot(n){return JSON.stringify([...fields[n].filter(k=>!['limit','trade'].includes(k)).map(k=>f[k]),...(n===7?[...state.order,...state.pins.slice().sort()]:[])])}
+function submit(n){
+ if(!readyToFile(n))return;
+ let words=f['note'+n]?.trim().split(/\s+/)||[];
+ if(words.length<12||new Set(words).size<6)return error('Develop the note with a specific observation and its consequence. Use at least 12 words.');
+ if(n===7&&state.pins.some(id=>!new RegExp('\\b'+id+'\\b','i').test(f.note7)))return error('Reference both pinned exhibit IDs in your Investigation Note.');
+ if(n===9&&!/^\d{1,3}$/.test(f.capacity))return error('Enter the scheduled capacity as a whole number from 0 to 999.');
+ const evidencePattern=state.result[7]?/\b(R[1-4]|P4|A2|F7|L9|71|C5|B6)\b/i:/\bR[1-4]\b/i;
+ if(n===9&&(!evidencePattern.test(f.note9)||!new RegExp('\\b'+f.capacity+'\\b').test(f.note9)))return error('Cite a visible release record, such as R1 or R2, and include your declared capacity as a number in the Decision Note.');
+ let miss=check(n),draft=snapshot(n);
+ if(state.tries[n]?.draft===draft)return error('Revise your work order before submitting another attempt.');
+ if(miss.length&&!state.tries[n]){
+   const hint=miss.some(k=>['parallel','express'].includes(k))?'Check the difference between a gateway becoming active and the ticket service becoming usable. Compare the lane rates and subtract processed passengers from demand.':miss.some(k=>['relay','other'].includes(k))?'Read both ends of each connection. Separate the session that authenticated from the event that actually returned data.':miss.some(k=>k.startsWith('asset'))?'Compare the asset itself with the information it handles. Who has authority to approve changes to each?':n===5?(miss.some(k=>['auth','wifi','wps'].includes(k))?'Check how each device proves its identity and which devices have to join. A compatible radio and a usable credential are separate requirements.':'Compare the intended endpoints and direction of each request. Which service needs an interactive terminal?'):n===7?(miss.includes('clock')||miss.includes('timeline')?'Imagine two clocks at the same moment. Which reads earlier? Reconcile them before comparing events.':'Identify where each observation was made. Can you follow the same transaction through the two records you chose?'):(miss.includes('capacity')||miss.includes('plan')?'Work backward from the passenger count. How many minutes does each lane spend processing people after setup?':'Separate data recovery from service continuity. Which dependency remains shared and what event invokes the privacy rule?');
+   state.tries[n]={draft,hint};render('coach');return
+ }
+ const sources={operator:!!state.result[5],ticket:!!state.result[7]};
+ const runs=n===5?[0,1,2].map(i=>probeRecord(i).text):null;
+ complete(n);state.result[n]={miss,sources,runs,basis:basis(n),attempts:state.tries[n]?2:1};render('outcome')
+}
+function deliverable(n){
+ if(n===5)return fields[n].map(k=>names[k]+' · '+f[k]).join(' | ');
+ if(n===7)return 'Frame '+f.relay+' · Other lookup '+f.other+' · '+state.order.join(' → ')+' · Proxy '+f.time+' · Exhibits '+state.pins.join(' + ')+' · '+f.finding+' · '+f.limit;
+ return f.plan+' · '+f.tech+' · '+f.capacity+' places · Hold trigger · '+f.stop+' · Waiting after R2 · standard '+f.parallel+', express '+f.express+' · '+f.trade
+}
+function corrections(n){
+ const misses=state.result[n].miss;
+ if(!misses.length)return '';
+ const index=plans.indexOf(f.plan);
+ const answer={relay:6,other:'B6',parallel:12,express:10,...config,asset0:'M17',asset1:'R04',asset2:'C8',timeline:'L9 → F7 → P4 → A2',clock:'06:32:04',exhibits:'P4 + A2',finding:'The application refused G8',plan:plans[1],tech:'Test the standby router',capacity:capacity(index),stop:'G8 · 200 · 1 passenger'};
+ const submitted={...f,timeline:state.order.join(' → '),clock:f.time,exhibits:state.pins.join(' + ')};
+ return '<h3>Corrections for this submission</h3>'+table(['Check','Your entry','Expected'],misses.map(k=>[names[k]||k,safe(submitted[k]),safe(answer[k])]))+
+ (n===9&&misses.includes('capacity')?'<p>The capacity check follows the plan you entered. '+lanes[index]+' lane(s) × '+rates[index]+' passengers/min × '+(20-setup[index])+' operating minutes.</p>':'')
+}
+function review(n){
+ const misses=state.result[n].miss;
+ const impact=n===5?(misses.length?'Change held. The lead applied the approved baseline before rehearsal. Your submitted settings remain in the record.':'Change accepted. A staff ticket and reader upload succeeded. A direct visitor request was blocked. The public timetable remained available.'):n===7?(misses.length?'The shift lead reconciled the timeline before forwarding it. Your original finding remains on file.':'Ticket 71 is closed for this request. The review board can now evaluate operational readiness.'):(misses.length?(f.plan===plans[2]?'Standby requested. Dispatch reserves the next crossing, moving departure to 07:45.':'Dispatch holds this order for a revised plan. The current loading window is at risk.'):'Mara conditionally approves express service pending a successful GW-B test and privacy clearance. The normal margin is ten places. If the R2 outage repeats, ten people still need an alternative. Escalate the projected delay to dispatch.');
+ const lessons={
+ 5:[['Custody','Privacy owns M17 because its contents identify passengers. R04 is physical equipment assigned to Terminal Operations. IT Services manages the C8 software release. A person using an asset may differ from the owner accountable for its protection.'],['Reader placement','VLAN 20 carries equipment traffic. VLAN 10 would mix a reader with trusted tablets. VLAN 30 assigns it the public device policy. Neither supplies the approved registry path.'],['Identity and radio','WPA2 Enterprise with AES and EAP-TLS supports every tablet and uses the issued certificates. WPA3-only mode excludes this older device. Personal mode and a shared key require a common secret. PEAP password requires credentials the tablets lack. WPS stays off on the separate setup network because local enrollment is outside the approved workflow.'],['Service checks','Allow staff HTTPS to validate passes and IoT HTTPS to register counts. Denying either breaks boarding or monitoring. Deny direct guest access because the public portal has a separate path. Allowing it expands exposure. SSH gives administrators an encrypted terminal. Telnet exposes the session and HTTPS serves a web interface.']],
+ 7:[['Reconciled timeline','L9 at 06:31:50 assigns an address. F7 accepts public HTTPS at 06:32:02. P4 reads 20 seconds behind, so add 20 seconds to place it at 06:32:04. A2 follows one second later. Sorting the raw times makes the relay appear before the address lease.'],['What the records establish','P4 identifies the passenger request and trace 71. A2 joins on 71 and records a refusal with zero rows. F7 and the completed TCP handshake rule out a perimeter block for this session. A failed relay conflicts with the application response. B6 belongs to staff session S3, so that one name cannot establish a disclosure to G8. C5 corrects timing and L9 connects an address, but neither describes the returned data.'],['Separate the connections','Rule 120 controls direct guest access to C8. Rule 140 permits G8 to reach WEB. Rule 150 permits WEB to open its own connection to C8. Frame 6 leaves WEB for C8. Frame 5 still terminates at WEB and frame 7 travels in the reverse direction. Trace 70 returned a timetable. Its successful status does not establish that trace 71 returned a person. S2 shows authentication. B6 records a lookup, but the records cannot prove who saw the screen.'],['Scope of the finding','The application refused this one request. Other sessions remain outside the finding. A firewall allowance and a later application refusal are compatible because they evaluate different permissions.']],
+ 9:[['Compare the windows','Two lanes × 6 × 16 minutes gives 192 places. Express processes 10 × 19 = 190. Both cover 180. The two-minute interruption cuts standard capacity to 168 and express to 170. Express leaves 10 waiting instead of 12, so it wins on the required contingency measure despite having less normal capacity. Deferral gives zero places and moves departure to 07:45. It becomes appropriate if a mandatory stop condition appears.'],['Choose the independent safeguard','R1 meets the 5-minute recovery and 10-minute data-gap limits. R2 shows both operating plans depend on one gateway. Test the standby router before release. Checking the disk mirror helps protect data availability. Staging a reader helps with a failed endpoint. Neither restores a lost route.'],['Define the boundary','The independent R3 check returned zero records. It covers only that test. All three new requests succeeded. G8 may see sailing times and S3 may retrieve a passenger for check-in. Returning a passenger to G8 crosses the access boundary and requires a hold. Even a two-minute service interruption on the standard plan could cost 24 places, leaving only 168. Meeting the recovery target alone cannot guarantee departure.']]};
+ return '<div id="outcome" tabindex="-1" class="review"><div class="label">'+(misses.length?'Supervisor review · revised attempt':'Checks passed')+'</div><h2>'+['Change receipt','Finding receipt','Dispatch response'][(n-5)/2]+'</h2><div class="mini">Technical checks · '+score(n).points+' / '+score(n).total+' · Filed against · '+safe(state.result[n].basis)+'</div>'+impact+'</div>'+(n===5?testReport():n===9?dispatchOutcome():'')+panel('<h2>Review the evidence</h2><p class="record"><b>Your submission</b> · '+safe(deliverable(n))+'</p>'+(misses.length?'<p><b>Review required</b> · '+misses.map(k=>names[k]||k).join(', ')+'</p>':'')+corrections(n)+lessons[n].map(([t,p])=>'<h3>'+t+'</h3><p>'+p+'</p>').join('')+box('Discuss with your partner',['What could still fail after the wireless login succeeds?','What other record would you request before making a claim about all visitors?','Would a three-minute interruption change your recommendation? Use the available margin.'][(n-5)/2]))
+}
+function workspace(n){
+ const done=state.result[n],hint=state.tries[n]?.hint;
+ return heading({5:'Change SL-42',7:'Case 71',9:'07:00 sailing'}[n],titles[n],{5:'Configure the replacement network for the morning rehearsal.',7:'Establish what happened to one visitor request.',9:'Recommend an operating plan to the duty manager.'}[n])+
+ (hint&&!done?'<div class="coach" id="coach" tabindex="-1"><b>Review before revising</b><p>'+hint+'</p><p>Revise the work and check your note. Change at least one work order field before submitting again. Your next submission closes the review.</p></div>':'')+
+ trail(n) + (done&&done.basis!==basis(n)?memo('Evidence updated','Later work is available in the debrief. This signed record retains the evidence available when you submitted.'):'')+'<div id="work">'+({5:operator,7:detective,9:judge}[n])()+'</div><div id="signoff">'+note(n)+(done?review(n):err)+'</div>'
+}
+function debrief(){
+ return heading('Shift handoff · Reflection','What changed your mind?','Review your signed record with a colleague. Identify one assumption the evidence challenged.')+
+ [5,7,9].map(n=>!state.result[n]?box(notes[n][0],'Awaiting submission. Use Jump to section to revisit '+titles[n]+'.'):fold(notes[n][0]+' · '+(state.result[n].miss.length?'Supervisor review':'Checks passed'),'<p>'+safe(deliverable(n))+'</p>'+(state.result[n].runs?'<p class="record">'+safe(state.result[n].runs.join('\n'))+'</p>':'')+'<p class="record">'+safe(f['note'+n])+'</p>')).join('')+
+ (state.result[9]?dispatchOutcome():'')+panel('<h2>From connectivity to confidence</h2><p>'+([5,7,9].every(i=>state.result[i])?'You set a boundary, followed a transaction across it and weighed the cost of losing service. A successful connection and a refused request can both be accurate. A tested fallback can still consume the entire boarding margin.':'Review the available handoffs. Return to any pending workspace when you are ready. Use the reflection to distinguish observed results from assumptions.')+'</p><label for="reflection">What did you configure, what did the evidence change, and how did that shape your order?</label><textarea id="reflection" data-key="reflection" maxlength="2200" '+(frozen()?'disabled':'')+'>'+safe(f.reflection)+'</textarea><label>What would you check differently on another shift, or ask your instructor to clarify?<textarea data-key="transfer" maxlength="1200" '+(frozen()?'disabled':'')+'>'+safe(f.transfer)+'</textarea></label><small>Record both responses before closing your shift.</small>'+err)
+}
+function summary(){
+ const time=state.end||Date.now();
+ const secs=Math.floor(elapsed()/1000);
+ const submitted=[5,7,9].filter(n=>state.result[n]);
+ const status=pending().length?'In progress':'Participation completed';
+ return '<div class="label">Soundline Ferries · Network Defense · 1251.1 & 125.2</div><h1>Participation summary</h1><h2 class="record">'+person()+'</h2><p>'+new Date(time).toLocaleDateString()+' · '+Math.floor(secs/60)+' min '+secs%60+' sec in the active tab · '+submitted.length+' of 3 work orders submitted</p><b>'+status+' · '+progress()+'%</b><p>'+(pending().length?'Remaining sections · '+pending().join(', '):'All required stages completed.')+'</p><p>Written reasoning is for instructor review.</p>'+
+ scoreCard()+table(['Phase','Status','Attempts','Final checks'],[5,7,9].map((n,i)=>{
+ const result=state.result[n];
+ return [['Operator · Apply','Detective · Analyze','Judge · Evaluate'][i],result?'Submitted':'Pending',result?.attempts||(state.tries[n]?1:0),result?(score(n).points+'/'+score(n).total+(result.miss.length?' · Review':' · Passed')):'—']
+ }))+
+ submitted.map(n=>'<h3>'+notes[n][0]+'</h3><div class="mini">'+safe(state.result[n].basis)+'</div><p class="record">'+safe(deliverable(n))+'</p>'+(state.result[n].runs?'<p class="record">'+safe(state.result[n].runs.join('\n'))+'</p>':'')+'<p class="record">'+safe(f['note'+n])+'</p>'+(state.result[n].miss.length?'<p>Review · '+state.result[n].miss.map(k=>names[k]||k).join(', ')+'</p>':'')).join('')+(state.completed.has(10)?'<h3>Reflection & transfer</h3><p class="record">'+safe(f.reflection)+'</p><p class="record">'+safe(f.transfer)+'</p>':'<p>Reflection pending.</p>')
+}
+// Keep the evidence available when the learner follows a later section first.
+const nextLabels=['Start shift','Review objectives','Read mission','Open Operator brief','Enter workspace','Open Detective brief','Open investigation','Open Judge brief','Enter decision desk','Debrief the shift','Submit reflection','View next steps','Return to summary'];
+function pageBody(n){
+ if(n===0)return welcome();
+ if(n<=3)return orientation(n);
+ if(briefs[n])return brief(n);
+ if(notes[n])return workspace(n);
+ if(n===10)return debrief();
+ if(n===11)return panel(summary()+'<button class="primary" id="print">Print / Save Results</button>');
+ return heading('Professional next steps','Carry the method forward','At the next service change, ask what result would prove that access works and what would prove a boundary holds.')+panel('<h2>Your learning progression</h2>'+table(['Role','Transfer to professional practice'],[['Reporter · Remember','Recall the purpose of a service before changing it.'],['Translator · Understand','Explain the path in everyday language to a service owner.'],['Operator · Apply','Document a baseline, make one approved change and test both outcomes.'],['Detective · Analyze','Align clocks and follow a shared identifier across logs.'],['Judge · Evaluate','Document a trade-off, its owner and a measurable stop condition.']])+'<h3>Your next check</h3><p class="record">'+safe(f.transfer||'Complete your reflection to add a personal next step.')+'</p>'+memo('Before you leave','Return to your summary and choose Print / Save Results. Select Save as PDF in the print dialog for submission. Use Reset shift to clear this browser’s saved copy after submission.'))
+}
+// Free navigation from launch. Only submitted work counts for the practical stages.
+function go(n){
+ if(!Number.isInteger(n)||n<0||n>=titles.length)return;
+ if(state.page===0){
+   state.name=$('name').value.trim();
+   if(n!==0)complete(0);
+ }
+ if([1,2,3,4,6,8].includes(n))complete(n);
+ state.page=n;if(narrow.matches)menu(true);render();window.scrollTo(0,0);$('main').focus({preventScroll:true})
+}
+function advance(){
+ const n=state.page;
+ if(n===12)return go(11);
+ if(frozen())return go(n+1);
+ if(notes[n]&&!state.result[n])return submit(n);
+ if(n===10){
+ if(!f.reflection?.trim()||!f.transfer?.trim())return error('Complete both reflection fields before closing your shift.');
+ complete(10)
+ }
+ complete(n);go(n+1)
+}
+function render(target){
+ let n=state.page,pct=progress();
+ $('percent').textContent=pct+'%';$('bar').style.width=pct+'%';
+ $('nav').innerHTML=titles.map((t,i)=>(groups[i]?'<small>'+groups[i]+'</small>':'')+'<button data-go="'+i+'" '+(i===n?' aria-current="step"':'')+'><span class="dot '+(i===n?'active':state.completed.has(i)?'done':'')+'">'+(state.completed.has(i)?icon('check'):i+1)+'</span>'+t+'</button>').join('');
+ $('main').innerHTML='<div class="between crumb"><span>Network Defense &nbsp; / &nbsp; '+titles[n]+'</span><span id="who">'+(n?person():'Lessons 1251.1 & 125.2')+'</span></div>'+pageBody(n)+(n?'<div class="between actions"><button id="prev">← Back</button>'+action('next',notes[n]&&!state.result[n]?(state.tries[n]?'Submit revision':{5:'Run acceptance',7:'File finding',9:'Send order'}[n]):nextLabels[n])+'</div>':'');
+ if(n===0)$('join').onsubmit=e=>{e.preventDefault();advance()};
+ else{$('next').onclick=advance;$('prev').onclick=()=>go(n-1)}
+ if((notes[n]||n===10)&&!frozen()){
+   const skip=document.createElement('button');
+   skip.textContent='Skip for now →';
+   skip.onclick=()=>go(n+1);
+   $('next').before(skip);
+ }
+ const jump=document.createElement('select');
+ jump.id='jump';
+ jump.setAttribute('aria-label','Jump to section');
+ jump.innerHTML='<option value="">Jump to section…</option>'+titles.map((t,i)=>'<option value="'+i+'">'+(i+1)+' · '+t+'</option>').join('');
+ jump.onchange=()=>{if(jump.value!=='')go(Number(jump.value))};
+ $('main').querySelector('.crumb').append(jump);
+ $('paper').innerHTML=summary();
+ if(n===11)$('print').onclick=()=>window.print();
+ if(notes[n]){
+   bindBench();bindWorkshop();
+   if(n===9)drawReplay();
+   updateMeter();
+   if(state.result[n])document.querySelectorAll('#work [data-key],#work [data-pin],#work [data-move]').forEach(el=>el.disabled=true);
+   connectDesk(n,target);
+   if(n===7){
+    $('logQuery').oninput=filterEvents;
+    $('clearSearch').onclick=()=>{$('logQuery').value='';filterEvents()};
+    filterEvents()
+   }
+   refreshWork()
+ }
+ preview();ticket();save();
+ if(target){$(target).focus({preventScroll:true});$(target).scrollIntoView({block:'start'})}
+ const current=$('nav').querySelector('[aria-current]');
+ if(current.offsetTop+current.offsetHeight>$('side').scrollTop+$('side').clientHeight||current.offsetTop<$('side').scrollTop)$('side').scrollTop=Math.max(0,current.offsetTop-120)
+}
+$('nav').onclick=e=>{const btn=e.target.closest('button');if(btn)go(+btn.dataset.go)};
+$('main').oninput=e=>{
+ const el=e.target,k=el.dataset.key,id=el.dataset.pin;
+ document.querySelector('.gapAlert')?.remove();
+ if(el.id==='name')state.name=el.value;
+ if(el.id==='pause'){
+   state.pause=Number(el.value);
+   el.previousElementSibling.textContent='Pause during active boarding · '+state.pause+' min';
+   $('forecast').innerHTML=forecast();
+   return
+ }
+ if(k&&f[k]!==el.value){
+   benchTests.forEach((test,i)=>{if(test[3].split(' ').includes(k))invalidate(i)});
+   f[k]=el.value
+ }
+ if(id){
+ $('pinState').classList.remove('pinWarn');
+ if(el.checked&&state.pins.length===2){el.checked=false;$('pinState').classList.add('pinWarn');$('pinState').textContent='Two exhibits pinned. Unpin one before adding another.';return}
+ state.pins=el.checked?[...state.pins,id]:state.pins.filter(x=>x!==id);$('pinState').textContent=state.pins.length+' of 2 pinned · '+state.pins.join(' + ')
+ }
+ if($('error'))$('error').textContent='';
+ if(k&&Object.hasOwnProperty.call(config,k)){
+   preview();renderProbe()
+ }
+ updateMeter();refreshWork();ticket()
+};
+$('main').onclick=e=>{
+ const stage=e.target.closest('[data-stage]');
+ if(stage)return go(Number(stage.dataset.stage));
+ const frame=e.target.closest('[data-frame]');
+ if(frame){
+   state.frame=Number(frame.dataset.frame);
+   document.querySelectorAll('[data-frame]').forEach(b=>b.setAttribute('aria-pressed',String(b===frame)));
+   $('inspect').innerHTML=frameDetail(state.frame);
+   return
+ }
+ const btn=e.target.closest('[data-move]');if(!btn||state.result[7])return;
+ const i=+btn.dataset.move,j=i+Number(btn.dataset.dir);
+ if(j<0||j>3)return;
+ [state.order[i],state.order[j]]=[state.order[j],state.order[i]];
+ $('order').innerHTML=orderList();
+ const arrows=$('order').querySelectorAll('button');
+ arrows[j*2+(j===0?1:j===3?0:Number(btn.dataset.dir)>0?1:0)].focus()
+};
+// Save after delegated handlers have applied their changes.
+for(const type of ['input','change','click'])document.addEventListener(type,e=>{
+ if(e.target.id!=='command'&&e.target.id!=='erase')save()
+});
+window.addEventListener('beforeprint',()=>{$('paper').innerHTML=summary()});
+resume();
+render();
+</script><style>
+#pageRail{display:none}
+@media screen{
+ html.railReady{scrollbar-width:none}
+ html.railReady::-webkit-scrollbar{width:0}
+ .railReady body{padding-right:18px}
+ .railReady #pageRail{display:block;position:fixed;inset:0 0 0 auto;width:18px;background:#dce7ed;border-left:1px solid #b3c6cf;z-index:100;touch-action:none;user-select:none;cursor:pointer}
+ #pageRail:focus-visible{outline:3px solid #007575;outline-offset:-3px}
+ #pageRail span{position:absolute;inset:0 2px auto;background:#12666d;border-radius:10px;cursor:grab}
+ #pageRail span:hover,#pageRail:active span{background:#10364c;cursor:grabbing}
+ @media(forced-colors:active){#pageRail span{background:ButtonText;forced-color-adjust:none}}
+}
+</style>
+<div role="region" aria-label="Page navigation"><div id="pageRail" tabindex="0" role="scrollbar" aria-controls="main" aria-label="Scroll application" aria-orientation="vertical" aria-valuenow="0"><span></span></div></div>
+<script>
+(()=>{
+ const rail=document.getElementById('pageRail'),thumb=rail.firstElementChild,root=document.documentElement;
+ let limit,travel,offset;
+ function sync(){
+   limit=Math.max(0,root.scrollHeight-root.clientHeight);
+   const h=rail.clientHeight,size=Math.min(h,Math.max(44,h*root.clientHeight/root.scrollHeight));
+   travel=h-size;
+   const fraction=limit?Math.max(0,Math.min(1,scrollY/limit)):0;
+   thumb.style.height=size+'px';
+   thumb.style.transform='translateY('+fraction*travel+'px)';
+   rail.setAttribute('aria-valuenow',Math.round(fraction*100));
+   rail.setAttribute('aria-disabled',String(!limit));
+   rail.tabIndex=limit?0:-1;
+ }
+ function move(y){if(travel)window.scrollTo(0,(y-offset)*limit/travel)}
+ rail.addEventListener('pointerdown',e=>{
+   if(e.button!==0||!limit||!e.isPrimary)return;
+   rail.setPointerCapture(e.pointerId);
+   offset=e.target===thumb?e.clientY-thumb.getBoundingClientRect().top:thumb.offsetHeight/2;
+   move(e.clientY);
+ });
+ rail.addEventListener('pointermove',e=>{if(rail.hasPointerCapture(e.pointerId))move(e.clientY)});
+ rail.addEventListener('keydown',e=>{
+   const step=innerHeight*.85;
+   const deltas={ArrowDown:48,ArrowUp:-48,PageDown:step,PageUp:-step,Home:-limit,End:limit};
+   if(e.key in deltas){e.preventDefault();window.scrollBy(0,deltas[e.key])}
+ });
+ const observer=new ResizeObserver(sync);observer.observe(document.body);observer.observe(rail);
+ window.addEventListener('scroll',sync,{passive:true});
+ window.addEventListener('resize',sync);
+ root.classList.add('railReady');
+ sync();
+})();
+</script>
+</body></html>
